@@ -54,7 +54,7 @@ A base é própria. As APIs públicas de Ben 10 que existiam saíram do ar quand
 - `suprema: true` marca uma forma Suprema, e `base` aponta para o `id` do alien original.
 - `imagemComFundo: true` indica uma imagem que não é recortada (com cenário). Ela aparece colorida no cartão, sem o efeito de silhueta.
 - `rank` aponta para um `id` da lista `ranks` (`X`, `S+`, `S`, `A`, `B`, `C`, `D` ou `E`). A lista `ranks` define a ordem, o título, a descrição e a cor de cada faixa. O ranking é uma opinião baseada no poder de cada alien na série: para mudar um alien de faixa, basta trocar o `rank` dele.
-- `imagem` aponta para a arte do alien no Ben 10 Fandom Wiki (as imagens não ficam no repositório). `creditoImagem` é a página de origem, exibida como crédito na ficha. Se a imagem não carregar, a ficha mostra só a inicial do nome.
+- `imagem` aponta para a arte do alien no Ben 10 Fandom Wiki no estilo da série em que ele estreou: Diamante com o traço da série clássica, Eco Eco Supremo com o de Supremacia Alienígena (as imagens não ficam no repositório). `creditoImagem` é a página de origem, exibida como crédito na ficha. Se a imagem não carregar, a ficha mostra só a inicial do nome.
 - O campo opcional `origem` explica casos especiais sem planeta (ex.: Way Big, cuja espécie nasce em tempestades cósmicas).
 
 Para adicionar um alien, inclua um objeto novo em `aliens` seguindo o formato acima.
