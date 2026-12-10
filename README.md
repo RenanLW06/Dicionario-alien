@@ -23,7 +23,7 @@ Depois acesse http://localhost:8000. Também funciona direto no GitHub Pages.
 
 ## Dados (`data/aliens.json`)
 
-A base é própria. As APIs públicas de Ben 10 que existiam saíram do ar quando o plano gratuito do Heroku acabou.
+A base é própria. As APIs públicas de Ben 10 que existiam saíram do ar quando o plano gratuito do Heroku acabou. Espécie, planeta natal, série de estreia e nomes brasileiros foram conferidos no [Ben 10 Fandom Wiki](https://ben10.fandom.com/) (versões em inglês e português); descrições, poderes e fraquezas são resumos próprios.
 
 ```json
 {
@@ -41,9 +41,10 @@ A base é própria. As APIs públicas de Ben 10 que existiam saíram do ar quand
 }
 ```
 
-- `nomeBR` é `null` quando o nome da dublagem brasileira ainda não foi confirmado; nesse caso o site mostra o nome original.
+- `nomeBR` é o nome da dublagem brasileira. Quando é `null`, o site mostra o nome original.
+- `especie` e `planeta` são `null` quando não são conhecidos. O site mostra "Espécie desconhecida" e "Planeta desconhecido".
 - `estreia` aponta para um `id` da lista `series`.
-- `planeta` é `null` quando o planeta natal não é conhecido. O campo opcional `origem` explica casos especiais (ex.: Way Big, cuja espécie nasce em tempestades cósmicas); sem ele, o site mostra "Planeta desconhecido".
+- O campo opcional `origem` explica casos especiais sem planeta (ex.: Way Big, cuja espécie nasce em tempestades cósmicas).
 
 Para adicionar um alien, inclua um objeto novo em `aliens` seguindo o formato acima.
 

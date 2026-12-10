@@ -48,7 +48,7 @@
     {
       "id": "wildmutt",
       "nome": "Wildmutt",
-      "nomeBR": "Fera",
+      "nomeBR": "Besta",
       "especie": "Vulpimancer",
       "planeta": "Vulpin",
       "corpo": "Quadrúpede de pelagem laranja, sem olhos, com guelras no pescoço.",
@@ -274,7 +274,7 @@
       "id": "upchuck",
       "nome": "Upchuck",
       "nomeBR": "Glutão",
-      "especie": "Gourmand",
+      "especie": "Gourmand (Perk)",
       "planeta": "Peptos XI",
       "corpo": "Pequeno ser verde com língua longa e estômago enorme.",
       "descricao": "Come praticamente qualquer coisa, até metal, e cospe de volta como bolas de energia explosivas.",
@@ -293,7 +293,7 @@
     {
       "id": "ditto",
       "nome": "Ditto",
-      "nomeBR": null,
+      "nomeBR": "Idem",
       "especie": "Splixson",
       "planeta": "Hathor",
       "corpo": "Pequeno humanoide branco e preto.",
@@ -333,7 +333,7 @@
     {
       "id": "swampfire",
       "nome": "Swampfire",
-      "nomeBR": null,
+      "nomeBR": "Fogo Fátuo",
       "especie": "Methanosian",
       "planeta": "Methanos",
       "corpo": "Ser vegetal com corpo verde e cabeça em forma de bulbo.",
@@ -353,7 +353,7 @@
     {
       "id": "humungousaur",
       "nome": "Humungousaur",
-      "nomeBR": "Humungossauro",
+      "nomeBR": "Enormossauro",
       "especie": "Vaxasaurian",
       "planeta": "Terradino",
       "corpo": "Dinossauro humanoide com placas nas costas, capaz de crescer ainda mais.",
@@ -373,7 +373,7 @@
     {
       "id": "big-chill",
       "nome": "Big Chill",
-      "nomeBR": null,
+      "nomeBR": "Friagem",
       "especie": "Necrofriggian",
       "planeta": "Kylmyys",
       "corpo": "Ser semelhante a uma mariposa azul, com asas que viram um manto.",
@@ -394,7 +394,7 @@
     {
       "id": "jetray",
       "nome": "Jetray",
-      "nomeBR": "Arraia-a-Jato",
+      "nomeBR": "Arraia-à-Jato",
       "especie": "Aerophibian",
       "planeta": "Aeropela",
       "corpo": "Ser vermelho semelhante a uma arraia, com asas largas.",
@@ -434,7 +434,7 @@
     {
       "id": "brainstorm",
       "nome": "Brainstorm",
-      "nomeBR": null,
+      "nomeBR": "Artrópode",
       "especie": "Cerebrocrustacean",
       "planeta": "Encephalonus IV",
       "corpo": "Crustáceo com um enorme cérebro exposto sob a carapaça.",
@@ -454,9 +454,9 @@
     {
       "id": "spidermonkey",
       "nome": "Spidermonkey",
-      "nomeBR": "Aranha Macaco",
-      "especie": "Arachnichimp",
-      "planeta": "Aranhaschimmia",
+      "nomeBR": "Macaco-Aranha",
+      "especie": "Arachnachimp",
+      "planeta": "Aranhascimmia",
       "corpo": "Macaco azul com quatro braços, seis olhos e cauda que dispara teias.",
       "descricao": "Extremamente ágil, sobe por qualquer superfície e prende os inimigos em teias.",
       "poderes": [
@@ -474,7 +474,7 @@
     {
       "id": "chromastone",
       "nome": "Chromastone",
-      "nomeBR": null,
+      "nomeBR": "Cromático",
       "especie": "Crystalsapien",
       "planeta": "Petropia",
       "corpo": "Ser de cristal roxo com placas pretas.",
@@ -532,10 +532,10 @@
     },
     {
       "id": "water-hazard",
-      "nome": "Water Hazard",
-      "nomeBR": null,
+      "nome": "Waterhazard",
+      "nomeBR": "Ameaça Aquática",
       "especie": "Orishan",
-      "planeta": "Orisha",
+      "planeta": "Kiusana",
       "corpo": "Humanoide com armadura de carapaça vermelha e furos nas palmas das mãos.",
       "descricao": "Dispara jatos de água de alta pressão pelas mãos e usa a armadura natural para aguentar golpes pesados.",
       "poderes": [
@@ -551,7 +551,7 @@
     {
       "id": "nrg",
       "nome": "NRG",
-      "nomeBR": null,
+      "nomeBR": "NRG",
       "especie": "Prypiatosian-B",
       "planeta": "Prypiatos",
       "corpo": "Pequeno ser de pura radiação, contido dentro de uma armadura de metal.",
@@ -569,9 +569,9 @@
     {
       "id": "armodrillo",
       "nome": "Armodrillo",
-      "nomeBR": null,
+      "nomeBR": "Armatu",
       "especie": "Talpaedan",
-      "planeta": null,
+      "planeta": "Poiana Lüncas",
       "corpo": "Gigante de armadura amarela com britadeiras nos braços.",
       "descricao": "Escava o chão com facilidade e provoca tremores de terra batendo os braços.",
       "poderes": [
@@ -588,10 +588,10 @@
     },
     {
       "id": "ampfibian",
-      "nome": "AmpFibian",
-      "nomeBR": null,
+      "nome": "Ampfibian",
+      "nomeBR": "Anfíbio",
       "especie": "Amperi",
-      "planeta": null,
+      "planeta": "Tesslos",
       "corpo": "Ser semelhante a uma água-viva azul, com tentáculos.",
       "descricao": "Controla a eletricidade, atravessa objetos e se move tanto no ar quanto debaixo da água.",
       "poderes": [
@@ -607,8 +607,8 @@
     {
       "id": "terraspin",
       "nome": "Terraspin",
-      "nomeBR": null,
-      "especie": "Geochelone Aerio",
+      "nomeBR": "Tartagira",
+      "especie": "Geochelone Aerios",
       "planeta": "Aldabra",
       "corpo": "Tartaruga humanoide com hélices dentro do casco.",
       "descricao": "Recolhe-se no casco e gira como uma turbina, gerando ventos fortes e conseguindo voar.",
@@ -624,9 +624,9 @@
     {
       "id": "juryrigg",
       "nome": "Juryrigg",
-      "nomeBR": null,
+      "nomeBR": "Diabrete",
       "especie": "Planchaküle",
-      "planeta": "Planchaküle",
+      "planeta": "Aul-Turrhen",
       "corpo": "Pequeno ser vermelho com chifres e dentes afiados.",
       "descricao": "Desmonta qualquer máquina em segundos e a remonta de outro jeito, às vezes melhor que a original.",
       "poderes": [
@@ -643,9 +643,9 @@
     {
       "id": "eatle",
       "nome": "Eatle",
-      "nomeBR": null,
+      "nomeBR": "Besouro",
       "especie": "Oryctini",
-      "planeta": "Coleopterra",
+      "planeta": "Coleop Terra",
       "corpo": "Besouro humanoide grande com um chifre na cabeça.",
       "descricao": "Come quase qualquer coisa e transforma o que comeu em raios de energia disparados pelo chifre.",
       "poderes": [
@@ -661,7 +661,7 @@
     {
       "id": "clockwork",
       "nome": "Clockwork",
-      "nomeBR": null,
+      "nomeBR": "Contra-Tempo",
       "especie": "Chronosapien",
       "planeta": null,
       "corpo": "Humanoide mecânico de bronze, com uma chave de corda nas costas.",
@@ -680,7 +680,7 @@
     {
       "id": "chamalien",
       "nome": "Chamalien",
-      "nomeBR": null,
+      "nomeBR": "ChamAlien",
       "especie": "Merlinisapien",
       "planeta": null,
       "corpo": "Réptil humanoide de pele escura, com olhos grandes e cauda.",
@@ -698,7 +698,7 @@
     {
       "id": "fasttrack",
       "nome": "Fasttrack",
-      "nomeBR": null,
+      "nomeBR": "Acelerado",
       "especie": "Citrakayah",
       "planeta": "Chalybeas",
       "corpo": "Humanoide esguio e musculoso, preto e azul, com uma máscara.",
@@ -715,7 +715,7 @@
     {
       "id": "feedback",
       "nome": "Feedback",
-      "nomeBR": null,
+      "nomeBR": "Feedback",
       "especie": "Conductoid",
       "planeta": "Teslavorr",
       "corpo": "Ser preto com um olho só, antenas e cauda terminadas em plugues.",
@@ -732,7 +732,7 @@
     {
       "id": "bloxx",
       "nome": "Bloxx",
-      "nomeBR": null,
+      "nomeBR": "Bloxx",
       "especie": "Segmentasapien",
       "planeta": "Polyominus",
       "corpo": "Corpo feito de blocos coloridos encaixados.",
@@ -750,9 +750,9 @@
     {
       "id": "gravattack",
       "nome": "Gravattack",
-      "nomeBR": null,
+      "nomeBR": "Gravattack",
       "especie": "Galilean",
-      "planeta": null,
+      "planeta": "Keplorr's Orbit",
       "corpo": "Ser rochoso e esférico com um núcleo planetário no centro do corpo.",
       "descricao": "Controla a gravidade: faz objetos flutuarem, orbitarem ao seu redor ou ficarem pesados demais para se mover.",
       "poderes": [
@@ -769,9 +769,9 @@
     {
       "id": "whampire",
       "nome": "Whampire",
-      "nomeBR": null,
+      "nomeBR": "Vompiro",
       "especie": "Vladat",
-      "planeta": "Anur Vladias",
+      "planeta": "Anur Transyl",
       "corpo": "Humanoide preto e cinza parecido com um morcego, com asas.",
       "descricao": "Hipnotiza inimigos, voa e lança criaturas de sombra que tomam controle de quem atingem.",
       "poderes": [
@@ -787,9 +787,9 @@
     {
       "id": "bullfrag",
       "nome": "Bullfrag",
-      "nomeBR": null,
+      "nomeBR": "Bullfrag",
       "especie": "Incursean",
-      "planeta": null,
+      "planeta": "Incursia",
       "corpo": "Sapo humanoide grande e musculoso, da mesma espécie dos vilões Incurseanos.",
       "descricao": "Força bruta de sapo: língua longa que agarra inimigos e saltos enormes.",
       "poderes": [
@@ -805,26 +805,26 @@
     {
       "id": "shocksquatch",
       "nome": "Shocksquatch",
-      "nomeBR": null,
+      "nomeBR": "Shocksquatch",
       "especie": "Gimlinopithecus",
-      "planeta": null,
+      "planeta": "Pattersonea",
       "corpo": "Criatura peluda e grande, parecida com um pé-grande, com o corpo carregado de eletricidade.",
-      "descricao": "Combina força bruta com eletricidade, disparando raios e golpes eletrificados.",
+      "descricao": "Estreou no especial Ben 10/Generator Rex: Heroes United. Combina força bruta com eletricidade, disparando raios e golpes eletrificados.",
       "poderes": [
         "Eletrocinese",
         "Superforça",
         "Resistência"
       ],
       "fraquezas": [],
-      "estreia": "omniverse",
+      "estreia": "supremacia",
       "cor": "#e8e05a"
     },
     {
       "id": "pesky-dust",
       "nome": "Pesky Dust",
-      "nomeBR": null,
+      "nomeBR": "Pesky Dust",
       "especie": "Nemuina",
-      "planeta": null,
+      "planeta": "Nemunimos IV",
       "corpo": "Pequena fada alienígena com asas e antenas.",
       "descricao": "Faz os inimigos dormirem e entra nos sonhos deles, podendo controlá-los.",
       "poderes": [
@@ -838,6 +838,415 @@
       ],
       "estreia": "omniverse",
       "cor": "#e07ad9"
+    },
+    {
+      "id": "arctiguana",
+      "nome": "Arctiguana",
+      "nomeBR": "Iguana Ártica",
+      "especie": "Polar Manzardill",
+      "planeta": "X'Nelli",
+      "corpo": "Réptil parecido com uma iguana, com barbatanas nas costas e o sangue literalmente gelado.",
+      "descricao": "Dispara raios congelantes e cria estruturas de gelo, além de ter um sopro gélido.",
+      "poderes": [
+        "Raios congelantes",
+        "Construções de gelo",
+        "Sopro congelante",
+        "Imunidade ao frio",
+        "Escalada de paredes"
+      ],
+      "fraquezas": [],
+      "estreia": "classico",
+      "cor": "#7fd3e8"
+    },
+    {
+      "id": "blitzwolfer",
+      "nome": "Blitzwolfer",
+      "nomeBR": "Blitzwolfer",
+      "especie": "Loboan",
+      "planeta": "Luna Lobo",
+      "corpo": "Lobisomem de pelo cinza, garras afiadas e uma boca que se abre em quatro partes.",
+      "descricao": "Solta uivos sônicos capazes de derrubar paredes, além de ter força, velocidade e sentidos aguçados.",
+      "poderes": [
+        "Uivos sônicos",
+        "Visão noturna",
+        "Olfato e audição aguçados",
+        "Superforça",
+        "Garras e dentes afiados"
+      ],
+      "fraquezas": [
+        "Não consegue uivar com o focinho fechado",
+        "Audição sensível a sons muito altos"
+      ],
+      "estreia": "classico",
+      "cor": "#8a9bb0"
+    },
+    {
+      "id": "buzzshock",
+      "nome": "Buzzshock",
+      "nomeBR": "Chocante",
+      "especie": "Nosedeenian",
+      "planeta": "Nosideen",
+      "corpo": "Pequeno ser preto, em forma de pilha, com um raio estampado no corpo.",
+      "descricao": "Pura eletricidade viva: dispara descargas, entra em aparelhos eletrônicos e se multiplica.",
+      "poderes": [
+        "Eletrocinese",
+        "Entrar e controlar eletrônicos",
+        "Autoduplicação",
+        "Voo",
+        "Absorção de energia"
+      ],
+      "fraquezas": [
+        "Pode ser isolado com borracha ou preso em vidro",
+        "Tamanho pequeno"
+      ],
+      "estreia": "classico",
+      "cor": "#3ad97a"
+    },
+    {
+      "id": "eye-guy",
+      "nome": "Eye Guy",
+      "nomeBR": "Mega Olhos",
+      "especie": "Opticoid",
+      "planeta": "Sightra",
+      "corpo": "Humanoide coberto por cerca de 20 olhos verdes e sem olhos no rosto.",
+      "descricao": "Enxerga em 360 graus e dispara raios pelos olhos: de energia, fogo, gelo e eletricidade.",
+      "poderes": [
+        "Visão em 360 graus",
+        "Raios oculares",
+        "Raios de fogo e de gelo",
+        "Olho gigante no peito"
+      ],
+      "fraquezas": [
+        "Irritantes nos olhos o cegam",
+        "Multiplica a visão do que ele teme"
+      ],
+      "estreia": "classico",
+      "cor": "#c8a86a"
+    },
+    {
+      "id": "frankenstrike",
+      "nome": "Frankenstrike",
+      "nomeBR": "Frankenstrike",
+      "especie": "Transylian",
+      "planeta": "Anur Transyl",
+      "corpo": "Gigante parecido com o monstro de Frankenstein, com geradores nos ombros.",
+      "descricao": "Gera eletricidade pelos geradores e a usa em socos e descargas poderosas.",
+      "poderes": [
+        "Eletrocinese",
+        "Socos eletrificados",
+        "Superforça",
+        "Regeneração",
+        "Controle de tecnologia"
+      ],
+      "fraquezas": [
+        "Tamanho grande",
+        "A energia pode ser drenada pelos geradores"
+      ],
+      "estreia": "classico",
+      "cor": "#5f8f6a"
+    },
+    {
+      "id": "snare-oh",
+      "nome": "Snare-Oh",
+      "nomeBR": "Snare-oh",
+      "especie": "Thep Khufan",
+      "planeta": "Anur Khufos",
+      "corpo": "Múmia alienígena com olhos verdes brilhando entre as faixas.",
+      "descricao": "Suas faixas são, na verdade, uma pele elástica que ele controla para prender inimigos e mudar de forma.",
+      "poderes": [
+        "Controle das faixas",
+        "Elasticidade",
+        "Mudança de forma",
+        "Regeneração",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Calor intenso",
+        "Pode se enrolar nas próprias faixas"
+      ],
+      "estreia": "classico",
+      "cor": "#c9b37a"
+    },
+    {
+      "id": "spitter",
+      "nome": "Spitter",
+      "nomeBR": "Cuspidor",
+      "especie": "Sphoeroid",
+      "planeta": "Scalpasc",
+      "corpo": "Alien verde parecido com um baiacu com pernas, de boca enorme e cheia de dentes.",
+      "descricao": "Cospe uma gosma que gruda e derruba os inimigos, e infla o corpo como um baiacu.",
+      "poderes": [
+        "Cusparada de gosma",
+        "Inflar o corpo",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "classico",
+      "cor": "#7cbf4a"
+    },
+    {
+      "id": "lodestar",
+      "nome": "Lodestar",
+      "nomeBR": "Estrela Polar",
+      "especie": "Biotsavartian",
+      "planeta": "Maxwell",
+      "corpo": "Ser de metal vivo cuja cabeça flutua magneticamente entre os ombros.",
+      "descricao": "Controla o magnetismo: atrai, repele e desmonta objetos de metal e cria campos de força.",
+      "poderes": [
+        "Magnetismo",
+        "Campos de força",
+        "Levitação",
+        "Remontar o próprio corpo",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Inútil contra materiais não metálicos",
+        "A cabeça solta é um ponto fraco"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#d9b23a"
+    },
+    {
+      "id": "nanomech",
+      "nome": "Nanomech",
+      "nomeBR": "Nanomech",
+      "especie": "Meio humano, meio microchip",
+      "planeta": null,
+      "corpo": "Inseto robótico minúsculo, com um olho só e asas verdes.",
+      "descricao": "Nasceu da fusão do DNA de Ben com um nanochip, no filme Ben 10: Alien Swarm. Encolhe até o tamanho de um inseto e dispara energia.",
+      "poderes": [
+        "Encolher",
+        "Voo",
+        "Rajadas de bioeletricidade",
+        "Laser ocular"
+      ],
+      "fraquezas": [
+        "Tamanho minúsculo"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#3ae0b0"
+    },
+    {
+      "id": "rath",
+      "nome": "Rath",
+      "nomeBR": "Rath",
+      "especie": "Appoplexian",
+      "planeta": "Appoplexia",
+      "corpo": "Tigre humanoide laranja e branco, musculoso, com uma garra saindo de cada pulso.",
+      "descricao": "Força bruta movida a raiva. Luta como um lutador de luta livre e não pensa antes de agir.",
+      "poderes": [
+        "Superforça",
+        "Ondas de choque",
+        "Fica mais forte com raiva",
+        "Luta livre",
+        "Garras retráteis"
+      ],
+      "fraquezas": [
+        "Pouca inteligência",
+        "Raiva descontrolada",
+        "Medo de água"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#e8742a"
+    },
+    {
+      "id": "astrodactyl",
+      "nome": "Astrodactyl",
+      "nomeBR": "Astrodáctilo",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Pterossauro vermelho com asas que lembram uma asa-delta e bico amarelo.",
+      "descricao": "Voa em alta velocidade e cria chicotes e projéteis de energia estelar.",
+      "poderes": [
+        "Voo",
+        "Chicotes de energia",
+        "Projéteis de energia",
+        "Sobrevive no espaço"
+      ],
+      "fraquezas": [
+        "Eletricidade"
+      ],
+      "estreia": "omniverse",
+      "cor": "#d94a3a"
+    },
+    {
+      "id": "atomix",
+      "nome": "Atomix",
+      "nomeBR": "Atômico",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Humanoide robótico verde e branco, com cilindros de energia nos braços.",
+      "descricao": "Controla energia nuclear: dispara raios atômicos poderosos e voa com jatos nos pés.",
+      "poderes": [
+        "Energia nuclear",
+        "Raios atômicos",
+        "Voo",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Resistência limitada",
+        "Excesso de confiança"
+      ],
+      "estreia": "omniverse",
+      "cor": "#4fe85a"
+    },
+    {
+      "id": "ball-weevil",
+      "nome": "Ball Weevil",
+      "nomeBR": "Escarábola",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Pequeno inseto amarelo de quatro patas, com bico e uma antena grande.",
+      "descricao": "Cria bolas de plasma explosivas que crescem conforme absorvem matéria.",
+      "poderes": [
+        "Bolas de plasma",
+        "Absorção de matéria",
+        "Escalada de paredes",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Pode ser atingido pelo próprio plasma",
+        "Tamanho pequeno"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e8d23a"
+    },
+    {
+      "id": "crashhopper",
+      "nome": "Crashhopper",
+      "nomeBR": "Crashhopper",
+      "especie": "Orthopterran",
+      "planeta": null,
+      "corpo": "Mistura de gafanhoto e louva-a-deus com pernas traseiras enormes.",
+      "descricao": "Dá saltos gigantescos e usa a cabeça dura para causar ondas de choque ao cair.",
+      "poderes": [
+        "Grandes saltos",
+        "Ondas de choque",
+        "Cabeça resistente",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Corpo menos resistente do que parece"
+      ],
+      "estreia": "omniverse",
+      "cor": "#7bcf3a"
+    },
+    {
+      "id": "gutrot",
+      "nome": "Gutrot",
+      "nomeBR": "Podrão",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Humanoide mecânico com cabeça roxa e bicos pelo corpo que soltam gases.",
+      "descricao": "Cria e libera qualquer gás que imaginar, do gás do riso ao gás tóxico.",
+      "poderes": [
+        "Controle de gases",
+        "Absorção de gases",
+        "Imunidade a gases",
+        "Conhecimento de química"
+      ],
+      "fraquezas": [
+        "O vento pode espalhar o gás sobre aliados"
+      ],
+      "estreia": "omniverse",
+      "cor": "#8a6ad9"
+    },
+    {
+      "id": "kickin-hawk",
+      "nome": "Kickin' Hawk",
+      "nomeBR": "Cocorocóide",
+      "especie": "Spurianthrope",
+      "planeta": "Solumbra",
+      "corpo": "Mistura de galo e gavião, de penas marrons, com garras nos braços e nos pés.",
+      "descricao": "Lutador corpo a corpo habilidoso, que usa garras e chutes poderosos.",
+      "poderes": [
+        "Combate corpo a corpo",
+        "Garras extensíveis",
+        "Superforça",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Eletricidade",
+        "Distrai-se com alpiste"
+      ],
+      "estreia": "omniverse",
+      "cor": "#b0702f"
+    },
+    {
+      "id": "mole-stache",
+      "nome": "Mole-Stache",
+      "nomeBR": "Bigotóide",
+      "especie": "Pagonoclastian",
+      "planeta": null,
+      "corpo": "Roedor parecido com uma toupeira, com um enorme bigode loiro.",
+      "descricao": "Controla o próprio bigode, que estica, vira ferramenta e até o faz voar.",
+      "poderes": [
+        "Controle do bigode",
+        "Voo com o bigode",
+        "Combate corpo a corpo",
+        "Superforça"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#d9b86a"
+    },
+    {
+      "id": "toepick",
+      "nome": "Toepick",
+      "nomeBR": "Espantoide",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Ogro amarelo-esverdeado com uma gaiola de metal cobrindo o rosto.",
+      "descricao": "Ao abrir a gaiola, mostra um rosto tão assustador que paralisa os inimigos de medo.",
+      "poderes": [
+        "Rosto aterrorizante",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Enxerga mal",
+        "Alguns seres não se assustam com ele"
+      ],
+      "estreia": "omniverse",
+      "cor": "#a8b03a"
+    },
+    {
+      "id": "walkatrout",
+      "nome": "Walkatrout",
+      "nomeBR": "Walkatruta",
+      "especie": "Ickthyperambuloid",
+      "planeta": "Gilli-Perambulous Promenade",
+      "corpo": "Pequeno peixe azul com nadadeiras no lugar dos braços e duas perninhas finas.",
+      "descricao": "Considerado um dos aliens mais fracos do Omnitrix: escorregadio e resistente, mas pouco útil em combate.",
+      "poderes": [
+        "Corpo escorregadio",
+        "Resistência",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [
+        "Muito pequeno e fraco para lutar"
+      ],
+      "estreia": "omniverse",
+      "cor": "#4a8fd9"
+    },
+    {
+      "id": "the-worst",
+      "nome": "The Worst",
+      "nomeBR": "O Pior",
+      "especie": "Atrocian",
+      "planeta": "Atrocius 0",
+      "corpo": "Bolha amarela, gorda e redonda, de pés de elefante.",
+      "descricao": "Praticamente indestrutível, mas sem nenhum ataque: serve como escudo ou distração.",
+      "poderes": [
+        "Resistência extrema",
+        "Imunidade a lava",
+        "Resistência a veneno"
+      ],
+      "fraquezas": [
+        "Sente toda a dor",
+        "Não tem ataques"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e8c84a"
     }
   ]
 }
