@@ -16,10 +16,12 @@ Depois acesse http://localhost:8000. Também funciona direto no GitHub Pages.
 
 ## Recursos
 
-- Busca por nome (português ou original), espécie ou planeta, ignorando acentos
-- Filtro pela série de estreia
-- Verbetes em ordem alfabética com atalho por letra
-- Ficha detalhada de cada alien, com link próprio (`#heatblast`, `#xlr8`...)
+- **Omnitrix interativo**: gire o seletor com a roda do mouse, arrastando o anel, pelas setas do teclado ou pelos botões. "Transformar!" dispara o clarão verde e abre a ficha; "Aleatório" gira o seletor e sorteia um alien
+- **Arquivo de DNA**: cada alien aparece como silhueta; ao passar o mouse, uma varredura revela as cores e o cartão se inclina em 3D (no celular, as cores aparecem ao rolar)
+- **Ficha imersiva** com anéis animados na cor do alien, navegação para o anterior e o próximo (inclusive com ← e →) e link próprio (`#heatblast`, `#xlr8`...)
+- Busca por nome (português ou original), espécie ou planeta, ignorando acentos, e filtro pela série de estreia; o Omnitrix acompanha os filtros
+- Efeitos sonoros sintetizados opcionais (botão "Som", desligado por padrão)
+- Respeita a preferência do sistema por menos animação e funciona pelo teclado
 
 ## Dados (`data/aliens.json`)
 
