@@ -494,6 +494,47 @@ a { color: var(--omni); }
 .fact--rank { border-color: color-mix(in srgb, var(--t) 45%, transparent) !important; background: color-mix(in srgb, var(--t) 8%, transparent) !important; }
 .fact--rank b { font-family: var(--font-display); font-weight: 400; color: var(--t); margin-right: var(--s1); }
 
+/* ---------- Formas Supremas ---------- */
+.card--suprema { border-color: rgba(255, 210, 90, .35); background: linear-gradient(180deg, #1c1a10, var(--panel)); }
+.card--suprema:hover, .card--suprema:focus-visible { border-color: #ffd25a; }
+.card__suprema {
+  position: absolute; left: 8px; top: 8px; z-index: 2;
+  font-family: var(--font-display); font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  color: #1a1300; background: linear-gradient(120deg, #fff2a8, #ffc43a);
+  border-radius: 6px; padding: 3px 8px;
+  box-shadow: 0 0 12px rgba(255, 196, 58, .6);
+  transform: translateZ(40px);
+}
+.chip--suprema[aria-pressed="true"] { background: linear-gradient(120deg, #fff2a8, #ffc43a); border-color: #ffc43a; color: #1a1300; box-shadow: 0 0 14px rgba(255, 196, 58, .55); }
+
+.evolve {
+  width: 100%; display: flex; align-items: center; gap: var(--s4); text-align: left;
+  margin: 0 0 var(--s5); padding: var(--s3);
+  border: 1px solid color-mix(in srgb, var(--c2) 55%, transparent); border-radius: 16px;
+  background: linear-gradient(110deg, color-mix(in srgb, var(--c2) 18%, transparent), rgba(255, 255, 255, .02));
+  cursor: pointer;
+  transition: transform .25s var(--spring), box-shadow .25s, border-color .25s;
+}
+.evolve--up { border-color: rgba(255, 196, 58, .6); background: linear-gradient(110deg, rgba(255, 196, 58, .16), rgba(255, 255, 255, .02)); }
+.evolve:hover { transform: translateY(-2px); box-shadow: 0 0 26px color-mix(in srgb, var(--c2) 40%, transparent); }
+.evolve--up:hover { box-shadow: 0 0 26px rgba(255, 196, 58, .45); }
+.evolve__img {
+  flex: none; width: 72px; height: 72px; border-radius: 12px; overflow: hidden; display: grid; place-items: center;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c2) 45%, transparent), var(--bg) 70%);
+}
+.evolve__img img { width: 90%; height: 90%; object-fit: contain; }
+.evolve__txt { display: grid; gap: 2px; }
+.evolve__txt small { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.evolve--up .evolve__txt small { color: #ffc43a; }
+.evolve__txt strong { font-family: var(--font-display); font-weight: 400; font-size: 22px; line-height: 1.1; }
+.evolve__txt span { font-size: 14px; color: var(--muted); }
+
+/* Imagem com fundo (sem arte recortada): mostra colorida, sem silhueta */
+.card__media--fundo img, .card:hover .card__media--fundo img, .card.is-revealed .card__media--fundo img {
+  width: 100%; height: 100%; object-fit: cover; filter: saturate(1.1); transform: none;
+}
+.card:hover .card__media--fundo img { transform: scale(1.06); }
+
 /* ---------- Clarão de transformação ---------- */
 .flash {
   position: fixed; inset: 0; z-index: 100; pointer-events: none;
