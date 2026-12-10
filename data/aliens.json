@@ -1,0 +1,1376 @@
+{
+  "versao": 1,
+  "series": [
+    {
+      "id": "classico",
+      "nome": "Ben 10",
+      "ano": 2005
+    },
+    {
+      "id": "forca-alienigena",
+      "nome": "Ben 10: Força Alienígena",
+      "ano": 2008
+    },
+    {
+      "id": "supremacia",
+      "nome": "Ben 10: Supremacia Alienígena",
+      "ano": 2010
+    },
+    {
+      "id": "omniverse",
+      "nome": "Ben 10: Omniverse",
+      "ano": 2012
+    }
+  ],
+  "aliens": [
+    {
+      "id": "heatblast",
+      "nome": "Heatblast",
+      "nomeBR": "Chama",
+      "especie": "Pyronite",
+      "planeta": "Pyros",
+      "corpo": "Humanoide feito de rocha magmática, envolto em chamas.",
+      "descricao": "Um dos primeiros aliens usados por Ben. Controla o fogo e o calor com precisão, sendo ideal tanto para ataque quanto para derreter obstáculos.",
+      "poderes": [
+        "Piroquinese",
+        "Geração de calor",
+        "Bolas de fogo",
+        "Voo usando jatos de fogo",
+        "Imunidade a calor"
+      ],
+      "fraquezas": [
+        "Água",
+        "Frio intenso"
+      ],
+      "estreia": "classico",
+      "cor": "#ff6a2b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/20/Heatblast_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814111634",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Heatblast_(Classic)"
+    },
+    {
+      "id": "wildmutt",
+      "nome": "Wildmutt",
+      "nomeBR": "Besta",
+      "especie": "Vulpimancer",
+      "planeta": "Vulpin",
+      "corpo": "Quadrúpede de pelagem laranja, sem olhos, com guelras no pescoço.",
+      "descricao": "Não enxerga, mas percebe o ambiente pelas guelras, que funcionam como um sonar. Ágil e feroz, é ótimo para rastrear e caçar.",
+      "poderes": [
+        "Olfato e audição aguçados",
+        "Percepção do ambiente pelas guelras",
+        "Agilidade",
+        "Garras e dentes afiados",
+        "Grandes saltos"
+      ],
+      "fraquezas": [
+        "Não enxerga",
+        "Não consegue falar"
+      ],
+      "estreia": "classico",
+      "cor": "#e8892c",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4f/Wildmutt_OV.png/revision/latest/scale-to-width-down/480?cb=20200509204106",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildmutt"
+    },
+    {
+      "id": "diamondhead",
+      "nome": "Diamondhead",
+      "nomeBR": "Diamante",
+      "especie": "Petrosapien",
+      "planeta": "Petropia",
+      "corpo": "Humanoide de cristal verde, quase indestrutível.",
+      "descricao": "Seu corpo de cristal resiste a impactos e reflete feixes de energia. Pode moldar cristais em lâminas, escudos e projéteis.",
+      "poderes": [
+        "Manipulação de cristais",
+        "Corpo extremamente resistente",
+        "Disparo de estilhaços",
+        "Reflexão de lasers"
+      ],
+      "fraquezas": [
+        "Vibrações sonoras de alta frequência"
+      ],
+      "estreia": "classico",
+      "cor": "#3fd9a0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Diamondhead_OV.png/revision/latest/scale-to-width-down/480?cb=20230814094606",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"
+    },
+    {
+      "id": "xlr8",
+      "nome": "XLR8",
+      "nomeBR": "XLR8",
+      "especie": "Kineceleran",
+      "planeta": "Kinet",
+      "corpo": "Réptil bípede com viseira e bolas nos pés no lugar de dedos.",
+      "descricao": "Um dos seres mais rápidos do universo. Usa a velocidade para correr sobre a água, subir paredes e criar redemoinhos.",
+      "poderes": [
+        "Supervelocidade",
+        "Reflexos acelerados",
+        "Corrida em paredes e na água",
+        "Criação de tornados"
+      ],
+      "fraquezas": [
+        "Superfícies sem atrito",
+        "Pouca força física"
+      ],
+      "estreia": "classico",
+      "cor": "#3a8dff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/57/XLR8_OV2.png/revision/latest/scale-to-width-down/480?cb=20240223125033",
+      "creditoImagem": "https://ben10.fandom.com/wiki/XLR8_(Classic)"
+    },
+    {
+      "id": "grey-matter",
+      "nome": "Grey Matter",
+      "nomeBR": "Massa Cinzenta",
+      "especie": "Galvan",
+      "planeta": "Galvan Prime",
+      "corpo": "Anfíbio minúsculo de pele cinza e olhos grandes.",
+      "descricao": "Pequeno no tamanho e gigante no intelecto. Entende máquinas complexas em segundos e passa por lugares onde ninguém mais cabe.",
+      "poderes": [
+        "Inteligência extraordinária",
+        "Tamanho minúsculo",
+        "Agilidade",
+        "Pele aderente"
+      ],
+      "fraquezas": [
+        "Fisicamente frágil"
+      ],
+      "estreia": "classico",
+      "cor": "#9aa3ad",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/02/OmniverseGreyMatter.png/revision/latest/scale-to-width-down/480?cb=20140722160610",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"
+    },
+    {
+      "id": "four-arms",
+      "nome": "Four Arms",
+      "nomeBR": "Quatro Braços",
+      "especie": "Tetramand",
+      "planeta": "Khoros",
+      "corpo": "Humanoide vermelho com quatro braços e quatro olhos, com mais de 3 metros.",
+      "descricao": "Pura força bruta. Levanta toneladas e gera ondas de choque batendo as quatro mãos ao mesmo tempo.",
+      "poderes": [
+        "Superforça",
+        "Resistência",
+        "Ondas de choque com palmas",
+        "Grandes saltos"
+      ],
+      "fraquezas": [
+        "Alvo grande",
+        "Pouca agilidade"
+      ],
+      "estreia": "classico",
+      "cor": "#e23b3b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/b/bc/Four_Arms_OV_Model.png/revision/latest/scale-to-width-down/480?cb=20210515171133",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"
+    },
+    {
+      "id": "stinkfly",
+      "nome": "Stinkfly",
+      "nomeBR": "Insectóide",
+      "especie": "Lepidopterran",
+      "planeta": "Lepidopterra",
+      "corpo": "Inseto voador com quatro asas e olhos em hastes.",
+      "descricao": "Voa com facilidade e dispara gosma pegajosa e gases fedorentos para imobilizar e afastar inimigos.",
+      "poderes": [
+        "Voo",
+        "Disparo de gosma",
+        "Gás malcheiroso",
+        "Ferrão na cauda"
+      ],
+      "fraquezas": [
+        "Asas frágeis",
+        "Asas molhadas ou grudadas impedem o voo"
+      ],
+      "estreia": "classico",
+      "cor": "#a8d93b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/Stinkfly_OV.png/revision/latest/scale-to-width-down/480?cb=20200409100222",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"
+    },
+    {
+      "id": "ripjaws",
+      "nome": "Ripjaws",
+      "nomeBR": "Aquático",
+      "especie": "Piscciss Volann",
+      "planeta": "Piscciss",
+      "corpo": "Criatura marinha de pele clara com mandíbula enorme e cauda de peixe.",
+      "descricao": "Domina o fundo do mar: nada em alta velocidade, enxerga no escuro e morde com força suficiente para rasgar metal.",
+      "poderes": [
+        "Respiração subaquática",
+        "Natação veloz",
+        "Mordida poderosa",
+        "Visão no escuro"
+      ],
+      "fraquezas": [
+        "Desidrata rapidamente fora da água"
+      ],
+      "estreia": "classico",
+      "cor": "#2fb3c8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/Ripjaws_OV.png/revision/latest/scale-to-width-down/480?cb=20150925140842",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"
+    },
+    {
+      "id": "upgrade",
+      "nome": "Upgrade",
+      "nomeBR": "Ultra T",
+      "especie": "Galvanic Mechamorph",
+      "planeta": "Galvan B",
+      "corpo": "Ser tecnorgânico preto com linhas verdes e um único olho.",
+      "descricao": "Funde-se com qualquer máquina e a aprimora. Um carro comum vira um veículo de corrida, e uma arma simples vira um canhão.",
+      "poderes": [
+        "Fusão com tecnologia",
+        "Aprimoramento de máquinas",
+        "Corpo maleável",
+        "Disparo de energia"
+      ],
+      "fraquezas": [
+        "Pouco útil sem tecnologia por perto"
+      ],
+      "estreia": "classico",
+      "cor": "#2ee86b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/75/OV_Upgrade.png/revision/latest/scale-to-width-down/480?cb=20210105173649",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upgrade_(Classic)"
+    },
+    {
+      "id": "ghostfreak",
+      "nome": "Ghostfreak",
+      "nomeBR": "Fantasmático",
+      "especie": "Ectonurite",
+      "planeta": "Anur Phaetos",
+      "corpo": "Ser fantasmagórico de pele pálida e um olho só.",
+      "descricao": "Fica invisível e atravessa paredes. Sua consciência acabou se libertando do Omnitrix, tornando-se um vilão da série.",
+      "poderes": [
+        "Invisibilidade",
+        "Intangibilidade",
+        "Possessão",
+        "Flutuação"
+      ],
+      "fraquezas": [
+        "Luz do sol"
+      ],
+      "estreia": "classico",
+      "cor": "#8e7ccf",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6d/Ghostfreak_ov_official.png/revision/latest/scale-to-width-down/480?cb=20261029053852",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ghostfreak"
+    },
+    {
+      "id": "cannonbolt",
+      "nome": "Cannonbolt",
+      "nomeBR": "Bala de Canhão",
+      "especie": "Arburian Pelarota",
+      "planeta": "Arburia",
+      "corpo": "Corpanzil arredondado com placas de carapaça que se fecham numa esfera.",
+      "descricao": "Enrola-se numa bola blindada e rola em alta velocidade, derrubando tudo pelo caminho e ricocheteando nas superfícies.",
+      "poderes": [
+        "Forma de esfera blindada",
+        "Rolagem em alta velocidade",
+        "Resistência",
+        "Ricochete"
+      ],
+      "fraquezas": [
+        "Difícil de controlar e parar"
+      ],
+      "estreia": "classico",
+      "cor": "#e0c23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f0/Cannonbolt_true_colors.png/revision/latest/scale-to-width-down/480?cb=20240930175154",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Cannonbolt_(Classic)"
+    },
+    {
+      "id": "wildvine",
+      "nome": "Wildvine",
+      "nomeBR": "Cipó Selvagem",
+      "especie": "Florauna",
+      "planeta": "Flors Verdance",
+      "corpo": "Planta humanoide verde com um olho e sementes nas costas.",
+      "descricao": "Estica os membros como cipós, enraíza-se no chão e lança sementes explosivas.",
+      "poderes": [
+        "Elasticidade",
+        "Sementes explosivas",
+        "Regeneração",
+        "Movimento pelo subsolo"
+      ],
+      "fraquezas": [
+        "Fogo"
+      ],
+      "estreia": "classico",
+      "cor": "#4caf50",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/23/OmniverseWildvine.png/revision/latest/scale-to-width-down/480?cb=20231208212714",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildvine_(Classic)"
+    },
+    {
+      "id": "upchuck",
+      "nome": "Upchuck",
+      "nomeBR": "Glutão",
+      "especie": "Gourmand (Perk)",
+      "planeta": "Peptos XI",
+      "corpo": "Pequeno ser verde com língua longa e estômago enorme.",
+      "descricao": "Come praticamente qualquer coisa, até metal, e cospe de volta como bolas de energia explosivas.",
+      "poderes": [
+        "Digestão de quase qualquer matéria",
+        "Disparo de energia",
+        "Língua extensível"
+      ],
+      "fraquezas": [
+        "Fisicamente fraco",
+        "Alguns materiais são indigestos"
+      ],
+      "estreia": "classico",
+      "cor": "#6ccf3f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/71/Upchuck_tabber.png/revision/latest/scale-to-width-down/480?cb=20141129033205",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upchuck"
+    },
+    {
+      "id": "ditto",
+      "nome": "Ditto",
+      "nomeBR": "Idem",
+      "especie": "Splixson",
+      "planeta": "Hathor",
+      "corpo": "Pequeno humanoide branco e preto.",
+      "descricao": "Cria cópias de si mesmo, mas todos os clones compartilham a mesma mente e a mesma dor.",
+      "poderes": [
+        "Autoduplicação",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Dor compartilhada entre os clones",
+        "Cada clone é fisicamente fraco"
+      ],
+      "estreia": "classico",
+      "cor": "#d8d8d8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/Ditto_16_year_old.png/revision/latest/scale-to-width-down/480?cb=20230918131411",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ditto"
+    },
+    {
+      "id": "way-big",
+      "nome": "Way Big",
+      "nomeBR": "Gigante",
+      "especie": "To'kustar",
+      "planeta": null,
+      "corpo": "Humanoide gigantesco vermelho e branco com uma crista na cabeça.",
+      "descricao": "Os To'kustar nascem de tempestades cósmicas. Do tamanho de um prédio, Way Big é um dos aliens mais poderosos do Omnitrix.",
+      "poderes": [
+        "Tamanho colossal",
+        "Superforça",
+        "Raio cósmico",
+        "Resistência extrema"
+      ],
+      "fraquezas": [
+        "Tamanho dificulta ações em espaços pequenos"
+      ],
+      "estreia": "classico",
+      "cor": "#c9302c",
+      "origem": "Nasce em tempestades cósmicas",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d4/Way_Big_OV_Artwork.PNG/revision/latest/scale-to-width-down/480?cb=20231206011944",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Way_Big_(Classic)"
+    },
+    {
+      "id": "swampfire",
+      "nome": "Swampfire",
+      "nomeBR": "Fogo Fátuo",
+      "especie": "Methanosian",
+      "planeta": "Methanos",
+      "corpo": "Ser vegetal com corpo verde e cabeça em forma de bulbo.",
+      "descricao": "Libera metano pelo corpo e o incendeia. Por ser planta, regenera partes do corpo e controla vegetação.",
+      "poderes": [
+        "Pirocinese com metano",
+        "Regeneração",
+        "Controle de plantas",
+        "Sementes explosivas"
+      ],
+      "fraquezas": [
+        "Frio intenso"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#5fa83a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fb/Swampfire_ov2.png/revision/latest/scale-to-width-down/480?cb=20230627075405",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Swampfire"
+    },
+    {
+      "id": "humungousaur",
+      "nome": "Humungousaur",
+      "nomeBR": "Enormossauro",
+      "especie": "Vaxasaurian",
+      "planeta": "Terradino",
+      "corpo": "Dinossauro humanoide com placas nas costas, capaz de crescer ainda mais.",
+      "descricao": "Força descomunal e couro resistente. Pode aumentar de tamanho, ganhando placas ósseas e uma cauda com espinhos.",
+      "poderes": [
+        "Superforça",
+        "Aumento de tamanho",
+        "Couro resistente",
+        "Cauda com espinhos"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#b07a4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/41/Humungousaur_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052611",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Humungousaur_(Classic)"
+    },
+    {
+      "id": "big-chill",
+      "nome": "Big Chill",
+      "nomeBR": "Friagem",
+      "especie": "Necrofriggian",
+      "planeta": "Kylmyys",
+      "corpo": "Ser semelhante a uma mariposa azul, com asas que viram um manto.",
+      "descricao": "Congela tudo com seu sopro, fica intangível e invisível, e voa com facilidade, inclusive no espaço.",
+      "poderes": [
+        "Sopro congelante",
+        "Intangibilidade",
+        "Invisibilidade",
+        "Voo",
+        "Sobrevive no espaço"
+      ],
+      "fraquezas": [
+        "Calor intenso"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#5fc4ff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/9/9e/OV_BigChill.png/revision/latest/scale-to-width-down/480?cb=20200601030925",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Big_Chill_(Classic)"
+    },
+    {
+      "id": "jetray",
+      "nome": "Jetray",
+      "nomeBR": "Arraia-à-Jato",
+      "especie": "Aerophibian",
+      "planeta": "Aeropela",
+      "corpo": "Ser vermelho semelhante a uma arraia, com asas largas.",
+      "descricao": "Voa em velocidades altíssimas, tanto no ar quanto debaixo da água, e dispara rajadas neurais.",
+      "poderes": [
+        "Voo em alta velocidade",
+        "Natação veloz",
+        "Rajadas neurais",
+        "Ferrão na cauda"
+      ],
+      "fraquezas": [
+        "Pouca resistência física"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#e8435a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/61/JetrayProfilePicture.png/revision/latest/scale-to-width-down/480?cb=20200921154751",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Jetray_(Classic)"
+    },
+    {
+      "id": "echo-echo",
+      "nome": "Echo Echo",
+      "nomeBR": "Eco Eco",
+      "especie": "Sonorosian",
+      "planeta": "Sonorosia",
+      "corpo": "Pequeno ser branco que vive dentro de um traje com alto-falantes.",
+      "descricao": "Emite gritos sônicos devastadores e cria cópias de si mesmo para amplificar o ataque.",
+      "poderes": [
+        "Gritos sônicos",
+        "Autoduplicação",
+        "Ecolocalização"
+      ],
+      "fraquezas": [
+        "Traje frágil",
+        "Não consegue voar"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#f0f0f0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/FullEchoEchoArt1.png/revision/latest/scale-to-width-down/480?cb=20210515172155",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Echo_Echo"
+    },
+    {
+      "id": "brainstorm",
+      "nome": "Brainstorm",
+      "nomeBR": "Artrópode",
+      "especie": "Cerebrocrustacean",
+      "planeta": "Encephalonus IV",
+      "corpo": "Crustáceo com um enorme cérebro exposto sob a carapaça.",
+      "descricao": "Genial como Massa Cinzenta, mas com poder de ataque: controla eletricidade e cria campos de força.",
+      "poderes": [
+        "Inteligência extraordinária",
+        "Eletrocinese",
+        "Campos de força",
+        "Pinças fortes"
+      ],
+      "fraquezas": [
+        "Pouca agilidade"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#d98a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6c/Brainstorm_ov.png/revision/latest/scale-to-width-down/480?cb=20200531230656",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Brainstorm"
+    },
+    {
+      "id": "spidermonkey",
+      "nome": "Spidermonkey",
+      "nomeBR": "Macaco-Aranha",
+      "especie": "Arachnachimp",
+      "planeta": "Aranhascimmia",
+      "corpo": "Macaco azul com quatro braços, seis olhos e cauda que dispara teias.",
+      "descricao": "Extremamente ágil, sobe por qualquer superfície e prende os inimigos em teias.",
+      "poderes": [
+        "Disparo de teias",
+        "Escalada de paredes",
+        "Agilidade",
+        "Força acima da média"
+      ],
+      "fraquezas": [
+        "Pouca resistência física"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#4a6cd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/Spidermonkey_omniverse_profile.png/revision/latest/scale-to-width-down/480?cb=20250228082305",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spidermonkey_(Classic)"
+    },
+    {
+      "id": "chromastone",
+      "nome": "Chromastone",
+      "nomeBR": "Cromático",
+      "especie": "Crystalsapien",
+      "planeta": "Petropia",
+      "corpo": "Ser de cristal roxo com placas pretas.",
+      "descricao": "Absorve energia, inclusive ataques inimigos, e a dispara de volta como raios coloridos.",
+      "poderes": [
+        "Absorção de energia",
+        "Rajadas de energia",
+        "Corpo cristalino resistente",
+        "Voo"
+      ],
+      "fraquezas": [
+        "Excesso de energia pode sobrecarregá-lo"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#b05ce0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/3/3b/Chromastone_OV.png/revision/latest/scale-to-width-down/480?cb=20200912071313",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chromastone_(Classic)"
+    },
+    {
+      "id": "goop",
+      "nome": "Goop",
+      "nomeBR": "Gosma",
+      "especie": "Polymorph",
+      "planeta": "Viscosia",
+      "corpo": "Massa de gosma verde controlada por um pequeno disco antigravidade.",
+      "descricao": "Muda de forma livremente e dispara ácido. Seu corpo depende do disco antigravitacional para se manter.",
+      "poderes": [
+        "Mudança de forma",
+        "Corpo maleável",
+        "Ácido",
+        "Imunidade a golpes físicos"
+      ],
+      "fraquezas": [
+        "Se o disco for danificado, perde a forma"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#8be03a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Goop_art.png/revision/latest/scale-to-width-down/480?cb=20250228082031",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Goop_(Classic)"
+    },
+    {
+      "id": "alien-x",
+      "nome": "Alien X",
+      "nomeBR": "Alien X",
+      "especie": "Celestialsapien",
+      "planeta": "Forja da Criação",
+      "corpo": "Humanoide negro com estrelas pelo corpo, como um céu noturno.",
+      "descricao": "Praticamente onipotente, capaz de alterar a realidade. Porém só age quando suas personalidades internas, Bellicus e Serena, concordam com Ben.",
+      "poderes": [
+        "Alteração da realidade",
+        "Manipulação do tempo e do espaço",
+        "Quase onipotência"
+      ],
+      "fraquezas": [
+        "Fica paralisado até suas personalidades chegarem a um acordo"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#c9cbe8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/3/38/OV_AlienX.png/revision/latest/scale-to-width-down/480?cb=20250402070958",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
+    },
+    {
+      "id": "water-hazard",
+      "nome": "Waterhazard",
+      "nomeBR": "Ameaça Aquática",
+      "especie": "Orishan",
+      "planeta": "Kiusana",
+      "corpo": "Humanoide com armadura de carapaça vermelha e furos nas palmas das mãos.",
+      "descricao": "Dispara jatos de água de alta pressão pelas mãos e usa a armadura natural para aguentar golpes pesados.",
+      "poderes": [
+        "Hidrocinese",
+        "Jatos de água de alta pressão",
+        "Armadura natural",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#2f7fd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Water_hazard_ov_crop.png/revision/latest/scale-to-width-down/480?cb=20200526123253",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Waterhazard"
+    },
+    {
+      "id": "nrg",
+      "nome": "NRG",
+      "nomeBR": "NRG",
+      "especie": "Prypiatosian-B",
+      "planeta": "Prypiatos",
+      "corpo": "Pequeno ser de pura radiação, contido dentro de uma armadura de metal.",
+      "descricao": "Fora da armadura, é uma fonte de radiação intensa. Dentro dela, ainda dispara rajadas de energia e calor.",
+      "poderes": [
+        "Geração de radiação",
+        "Rajadas de energia",
+        "Calor extremo",
+        "Armadura de contenção resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#ff8a1f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/NRG_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20200515103605",
+      "creditoImagem": "https://ben10.fandom.com/wiki/NRG"
+    },
+    {
+      "id": "armodrillo",
+      "nome": "Armodrillo",
+      "nomeBR": "Armatu",
+      "especie": "Talpaedan",
+      "planeta": "Poiana Lüncas",
+      "corpo": "Gigante de armadura amarela com britadeiras nos braços.",
+      "descricao": "Escava o chão com facilidade e provoca tremores de terra batendo os braços.",
+      "poderes": [
+        "Escavação",
+        "Tremores de terra",
+        "Superforça",
+        "Armadura resistente"
+      ],
+      "fraquezas": [
+        "Pouca agilidade"
+      ],
+      "estreia": "supremacia",
+      "cor": "#e6b422",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/10/OV_Armodrillo_Stand.png/revision/latest/scale-to-width-down/480?cb=20250228082219",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Armodrillo"
+    },
+    {
+      "id": "ampfibian",
+      "nome": "Ampfibian",
+      "nomeBR": "Anfíbio",
+      "especie": "Amperi",
+      "planeta": "Tesslos",
+      "corpo": "Ser semelhante a uma água-viva azul, com tentáculos.",
+      "descricao": "Controla a eletricidade, atravessa objetos e se move tanto no ar quanto debaixo da água.",
+      "poderes": [
+        "Eletrocinese",
+        "Intangibilidade",
+        "Levitação",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#3ac8e8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2b/OV_AmpFibian.png/revision/latest/scale-to-width-down/480?cb=20210515173746",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ampfibian_(Classic)"
+    },
+    {
+      "id": "terraspin",
+      "nome": "Terraspin",
+      "nomeBR": "Tartagira",
+      "especie": "Geochelone Aerios",
+      "planeta": "Aldabra",
+      "corpo": "Tartaruga humanoide com hélices dentro do casco.",
+      "descricao": "Recolhe-se no casco e gira como uma turbina, gerando ventos fortes e conseguindo voar.",
+      "poderes": [
+        "Geração de ventos",
+        "Voo",
+        "Casco resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#7fb86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/88/OV_Terraspin_Stand.PNG/revision/latest/scale-to-width-down/480?cb=20210515162353",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Terraspin"
+    },
+    {
+      "id": "juryrigg",
+      "nome": "Juryrigg",
+      "nomeBR": "Diabrete",
+      "especie": "Planchaküle",
+      "planeta": "Aul-Turrhen",
+      "corpo": "Pequeno ser vermelho com chifres e dentes afiados.",
+      "descricao": "Desmonta qualquer máquina em segundos e a remonta de outro jeito, às vezes melhor que a original.",
+      "poderes": [
+        "Desmontar e remontar máquinas",
+        "Agilidade",
+        "Força acima do tamanho"
+      ],
+      "fraquezas": [
+        "Impulso incontrolável de desmontar coisas"
+      ],
+      "estreia": "supremacia",
+      "cor": "#d9452f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Jury_rigg_ov_official.png/revision/latest/scale-to-width-down/480?cb=20260430134040",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Juryrigg"
+    },
+    {
+      "id": "eatle",
+      "nome": "Eatle",
+      "nomeBR": "Besouro",
+      "especie": "Oryctini",
+      "planeta": "Coleop Terra",
+      "corpo": "Besouro humanoide grande com um chifre na cabeça.",
+      "descricao": "Come quase qualquer coisa e transforma o que comeu em raios de energia disparados pelo chifre.",
+      "poderes": [
+        "Digestão de quase qualquer matéria",
+        "Raio de energia pelo chifre",
+        "Superforça",
+        "Carapaça resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#5a7a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/9/95/Eatle_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052438",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eatle"
+    },
+    {
+      "id": "clockwork",
+      "nome": "Clockwork",
+      "nomeBR": "Contra-Tempo",
+      "especie": "Chronosapien",
+      "planeta": null,
+      "corpo": "Humanoide mecânico de bronze, com uma chave de corda nas costas.",
+      "descricao": "Manipula o tempo: volta segundos, mostra o passado e até viaja no tempo.",
+      "poderes": [
+        "Manipulação do tempo",
+        "Viagem no tempo",
+        "Raios temporais"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "supremacia",
+      "cor": "#c99a4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6e/Clocky.png/revision/latest/scale-to-width-down/480?cb=20210515172447",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Clockwork"
+    },
+    {
+      "id": "chamalien",
+      "nome": "Chamalien",
+      "nomeBR": "ChamAlien",
+      "especie": "Merlinisapien",
+      "planeta": null,
+      "corpo": "Réptil humanoide de pele escura, com olhos grandes e cauda.",
+      "descricao": "Mestre da furtividade: fica invisível e se camufla no ambiente para se infiltrar sem ser notado.",
+      "poderes": [
+        "Invisibilidade",
+        "Camuflagem",
+        "Agilidade",
+        "Garras afiadas"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#6a5ab0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d3/UltimateAlienChamAlien.png/revision/latest/scale-to-width-down/480?cb=20261011125557",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chamalien"
+    },
+    {
+      "id": "fasttrack",
+      "nome": "Fasttrack",
+      "nomeBR": "Acelerado",
+      "especie": "Citrakayah",
+      "planeta": "Chalybeas",
+      "corpo": "Humanoide esguio e musculoso, preto e azul, com uma máscara.",
+      "descricao": "Corre em velocidade altíssima, como o XLR8, mas com muito mais força física.",
+      "poderes": [
+        "Supervelocidade",
+        "Superforça",
+        "Agilidade"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#2f9e8f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f4/FasttrackUAOfficial.png/revision/latest/scale-to-width-down/480?cb=20240512052124",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Fasttrack"
+    },
+    {
+      "id": "feedback",
+      "nome": "Feedback",
+      "nomeBR": "Feedback",
+      "especie": "Conductoid",
+      "planeta": "Teslavorr",
+      "corpo": "Ser preto com um olho só, antenas e cauda terminadas em plugues.",
+      "descricao": "Absorve qualquer tipo de energia pelas antenas e pela cauda e a devolve em rajadas.",
+      "poderes": [
+        "Absorção de energia",
+        "Redirecionamento de energia",
+        "Eletrocinese"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#7a8cff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f3/Teen_Feedback_Stand.png/revision/latest/scale-to-width-down/480?cb=20200522083458",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Feedback"
+    },
+    {
+      "id": "bloxx",
+      "nome": "Bloxx",
+      "nomeBR": "Bloxx",
+      "especie": "Segmentasapien",
+      "planeta": "Polyominus",
+      "corpo": "Corpo feito de blocos coloridos encaixados.",
+      "descricao": "Rearranja os próprios blocos para virar paredes, pontes, catapultas e qualquer outra forma.",
+      "poderes": [
+        "Mudança de forma com blocos",
+        "Elasticidade",
+        "Regeneração dos blocos",
+        "Resistência"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#e8c83a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5b/Bloxx.png/revision/latest/scale-to-width-down/480?cb=20230814040045",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bloxx_(Classic)"
+    },
+    {
+      "id": "gravattack",
+      "nome": "Gravattack",
+      "nomeBR": "Gravattack",
+      "especie": "Galilean",
+      "planeta": "Keplorr's Orbit",
+      "corpo": "Ser rochoso e esférico com um núcleo planetário no centro do corpo.",
+      "descricao": "Controla a gravidade: faz objetos flutuarem, orbitarem ao seu redor ou ficarem pesados demais para se mover.",
+      "poderes": [
+        "Controle da gravidade",
+        "Levitação de objetos",
+        "Corpo rochoso resistente"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "omniverse",
+      "cor": "#b8743a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ed/Gravattack_Pose.png/revision/latest/scale-to-width-down/480?cb=20220802065601",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gravattack"
+    },
+    {
+      "id": "whampire",
+      "nome": "Whampire",
+      "nomeBR": "Vompiro",
+      "especie": "Vladat",
+      "planeta": "Anur Transyl",
+      "corpo": "Humanoide preto e cinza parecido com um morcego, com asas.",
+      "descricao": "Hipnotiza inimigos, voa e lança criaturas de sombra que tomam controle de quem atingem.",
+      "poderes": [
+        "Hipnose",
+        "Voo",
+        "Criaturas de sombra que controlam alvos",
+        "Absorção de energia vital"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#9a2f5a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/7a/Whampire_facebook_profileT.png/revision/latest/scale-to-width-down/480?cb=20171022040815",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Whampire"
+    },
+    {
+      "id": "bullfrag",
+      "nome": "Bullfrag",
+      "nomeBR": "Bullfrag",
+      "especie": "Incursean",
+      "planeta": "Incursia",
+      "corpo": "Sapo humanoide grande e musculoso, da mesma espécie dos vilões Incurseanos.",
+      "descricao": "Força bruta de sapo: língua longa que agarra inimigos e saltos enormes.",
+      "poderes": [
+        "Língua longa e preênsil",
+        "Grandes saltos",
+        "Superforça",
+        "Couro resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#4f9a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/26/Bullfrag_OV_4.png/revision/latest/scale-to-width-down/480?cb=20141129043410",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bullfrag"
+    },
+    {
+      "id": "shocksquatch",
+      "nome": "Shocksquatch",
+      "nomeBR": "Shocksquatch",
+      "especie": "Gimlinopithecus",
+      "planeta": "Pattersonea",
+      "corpo": "Criatura peluda e grande, parecida com um pé-grande, com o corpo carregado de eletricidade.",
+      "descricao": "Estreou no especial Ben 10/Generator Rex: Heroes United. Combina força bruta com eletricidade, disparando raios e golpes eletrificados.",
+      "poderes": [
+        "Eletrocinese",
+        "Superforça",
+        "Resistência"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#e8e05a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a6/Shocksquatch_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20210515162700",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Shocksquatch"
+    },
+    {
+      "id": "pesky-dust",
+      "nome": "Pesky Dust",
+      "nomeBR": "Pesky Dust",
+      "especie": "Nemuina",
+      "planeta": "Nemunimos IV",
+      "corpo": "Pequena fada alienígena com asas e antenas.",
+      "descricao": "Faz os inimigos dormirem e entra nos sonhos deles, podendo controlá-los.",
+      "poderes": [
+        "Indução de sono",
+        "Entrar e controlar sonhos",
+        "Voo",
+        "Tamanho minúsculo"
+      ],
+      "fraquezas": [
+        "Fisicamente frágil"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e07ad9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Pesky_Dust_2.png/revision/latest/scale-to-width-down/480?cb=20210730163745",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Pesky_Dust"
+    },
+    {
+      "id": "arctiguana",
+      "nome": "Arctiguana",
+      "nomeBR": "Iguana Ártica",
+      "especie": "Polar Manzardill",
+      "planeta": "X'Nelli",
+      "corpo": "Réptil parecido com uma iguana, com barbatanas nas costas e o sangue literalmente gelado.",
+      "descricao": "Dispara raios congelantes e cria estruturas de gelo, além de ter um sopro gélido.",
+      "poderes": [
+        "Raios congelantes",
+        "Construções de gelo",
+        "Sopro congelante",
+        "Imunidade ao frio",
+        "Escalada de paredes"
+      ],
+      "fraquezas": [],
+      "estreia": "classico",
+      "cor": "#7fd3e8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e6/OV_Teen_Arctiguana.png/revision/latest/scale-to-width-down/480?cb=20200518004848",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Arctiguana"
+    },
+    {
+      "id": "blitzwolfer",
+      "nome": "Blitzwolfer",
+      "nomeBR": "Blitzwolfer",
+      "especie": "Loboan",
+      "planeta": "Luna Lobo",
+      "corpo": "Lobisomem de pelo cinza, garras afiadas e uma boca que se abre em quatro partes.",
+      "descricao": "Solta uivos sônicos capazes de derrubar paredes, além de ter força, velocidade e sentidos aguçados.",
+      "poderes": [
+        "Uivos sônicos",
+        "Visão noturna",
+        "Olfato e audição aguçados",
+        "Superforça",
+        "Garras e dentes afiados"
+      ],
+      "fraquezas": [
+        "Não consegue uivar com o focinho fechado",
+        "Audição sensível a sons muito altos"
+      ],
+      "estreia": "classico",
+      "cor": "#8a9bb0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/Wolfy.png/revision/latest/scale-to-width-down/480?cb=20200522084648",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Blitzwolfer"
+    },
+    {
+      "id": "buzzshock",
+      "nome": "Buzzshock",
+      "nomeBR": "Chocante",
+      "especie": "Nosedeenian",
+      "planeta": "Nosideen",
+      "corpo": "Pequeno ser preto, em forma de pilha, com um raio estampado no corpo.",
+      "descricao": "Pura eletricidade viva: dispara descargas, entra em aparelhos eletrônicos e se multiplica.",
+      "poderes": [
+        "Eletrocinese",
+        "Entrar e controlar eletrônicos",
+        "Autoduplicação",
+        "Voo",
+        "Absorção de energia"
+      ],
+      "fraquezas": [
+        "Pode ser isolado com borracha ou preso em vidro",
+        "Tamanho pequeno"
+      ],
+      "estreia": "classico",
+      "cor": "#3ad97a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/17/Buzzshock_official.png/revision/latest/scale-to-width-down/480?cb=20141129095705",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Buzzshock_(Classic)"
+    },
+    {
+      "id": "eye-guy",
+      "nome": "Eye Guy",
+      "nomeBR": "Mega Olhos",
+      "especie": "Opticoid",
+      "planeta": "Sightra",
+      "corpo": "Humanoide coberto por cerca de 20 olhos verdes e sem olhos no rosto.",
+      "descricao": "Enxerga em 360 graus e dispara raios pelos olhos: de energia, fogo, gelo e eletricidade.",
+      "poderes": [
+        "Visão em 360 graus",
+        "Raios oculares",
+        "Raios de fogo e de gelo",
+        "Olho gigante no peito"
+      ],
+      "fraquezas": [
+        "Irritantes nos olhos o cegam",
+        "Multiplica a visão do que ele teme"
+      ],
+      "estreia": "classico",
+      "cor": "#c8a86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/OmniverseEyeGuy.png/revision/latest/scale-to-width-down/480?cb=20230814031513",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eye_Guy"
+    },
+    {
+      "id": "frankenstrike",
+      "nome": "Frankenstrike",
+      "nomeBR": "Frankenstrike",
+      "especie": "Transylian",
+      "planeta": "Anur Transyl",
+      "corpo": "Gigante parecido com o monstro de Frankenstein, com geradores nos ombros.",
+      "descricao": "Gera eletricidade pelos geradores e a usa em socos e descargas poderosas.",
+      "poderes": [
+        "Eletrocinese",
+        "Socos eletrificados",
+        "Superforça",
+        "Regeneração",
+        "Controle de tecnologia"
+      ],
+      "fraquezas": [
+        "Tamanho grande",
+        "A energia pode ser drenada pelos geradores"
+      ],
+      "estreia": "classico",
+      "cor": "#5f8f6a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/OmniverseFrankenstrike.png/revision/latest/scale-to-width-down/480?cb=20140404172804",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Frankenstrike"
+    },
+    {
+      "id": "snare-oh",
+      "nome": "Snare-Oh",
+      "nomeBR": "Snare-oh",
+      "especie": "Thep Khufan",
+      "planeta": "Anur Khufos",
+      "corpo": "Múmia alienígena com olhos verdes brilhando entre as faixas.",
+      "descricao": "Suas faixas são, na verdade, uma pele elástica que ele controla para prender inimigos e mudar de forma.",
+      "poderes": [
+        "Controle das faixas",
+        "Elasticidade",
+        "Mudança de forma",
+        "Regeneração",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Calor intenso",
+        "Pode se enrolar nas próprias faixas"
+      ],
+      "estreia": "classico",
+      "cor": "#c9b37a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ea/Ben-10-omniverse-ben-snare-oh.png/revision/latest/scale-to-width-down/480?cb=20141129032220",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Snare-Oh"
+    },
+    {
+      "id": "spitter",
+      "nome": "Spitter",
+      "nomeBR": "Cuspidor",
+      "especie": "Sphoeroid",
+      "planeta": "Scalpasc",
+      "corpo": "Alien verde parecido com um baiacu com pernas, de boca enorme e cheia de dentes.",
+      "descricao": "Cospe uma gosma que gruda e derruba os inimigos, e infla o corpo como um baiacu.",
+      "poderes": [
+        "Cusparada de gosma",
+        "Inflar o corpo",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "classico",
+      "cor": "#7cbf4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fe/Spitter_Model.png/revision/latest/scale-to-width-down/480?cb=20250601101739",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spitter"
+    },
+    {
+      "id": "lodestar",
+      "nome": "Lodestar",
+      "nomeBR": "Estrela Polar",
+      "especie": "Biotsavartian",
+      "planeta": "Maxwell",
+      "corpo": "Ser de metal vivo cuja cabeça flutua magneticamente entre os ombros.",
+      "descricao": "Controla o magnetismo: atrai, repele e desmonta objetos de metal e cria campos de força.",
+      "poderes": [
+        "Magnetismo",
+        "Campos de força",
+        "Levitação",
+        "Remontar o próprio corpo",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Inútil contra materiais não metálicos",
+        "A cabeça solta é um ponto fraco"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#d9b23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/09/Lodestar_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20230813232252",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Lodestar"
+    },
+    {
+      "id": "nanomech",
+      "nome": "Nanomech",
+      "nomeBR": "Nanomech",
+      "especie": "Meio humano, meio microchip",
+      "planeta": null,
+      "corpo": "Inseto robótico minúsculo, com um olho só e asas verdes.",
+      "descricao": "Nasceu da fusão do DNA de Ben com um nanochip, no filme Ben 10: Alien Swarm. Encolhe até o tamanho de um inseto e dispara energia.",
+      "poderes": [
+        "Encolher",
+        "Voo",
+        "Rajadas de bioeletricidade",
+        "Laser ocular"
+      ],
+      "fraquezas": [
+        "Tamanho minúsculo"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#3ae0b0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5e/OmniverseNanomech.png/revision/latest/scale-to-width-down/480?cb=20131216030601",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Nanomech"
+    },
+    {
+      "id": "rath",
+      "nome": "Rath",
+      "nomeBR": "Rath",
+      "especie": "Appoplexian",
+      "planeta": "Appoplexia",
+      "corpo": "Tigre humanoide laranja e branco, musculoso, com uma garra saindo de cada pulso.",
+      "descricao": "Força bruta movida a raiva. Luta como um lutador de luta livre e não pensa antes de agir.",
+      "poderes": [
+        "Superforça",
+        "Ondas de choque",
+        "Fica mais forte com raiva",
+        "Luta livre",
+        "Garras retráteis"
+      ],
+      "fraquezas": [
+        "Pouca inteligência",
+        "Raiva descontrolada",
+        "Medo de água"
+      ],
+      "estreia": "forca-alienigena",
+      "cor": "#e8742a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Rath_luchador_official.png/revision/latest/scale-to-width-down/480?cb=20141129035447",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Rath_(Classic)"
+    },
+    {
+      "id": "astrodactyl",
+      "nome": "Astrodactyl",
+      "nomeBR": "Astrodáctilo",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Pterossauro vermelho com asas que lembram uma asa-delta e bico amarelo.",
+      "descricao": "Voa em alta velocidade e cria chicotes e projéteis de energia estelar.",
+      "poderes": [
+        "Voo",
+        "Chicotes de energia",
+        "Projéteis de energia",
+        "Sobrevive no espaço"
+      ],
+      "fraquezas": [
+        "Eletricidade"
+      ],
+      "estreia": "omniverse",
+      "cor": "#d94a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a2/Astrodactyl_Wings.png/revision/latest/scale-to-width-down/480?cb=20200522084519",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Astrodactyl"
+    },
+    {
+      "id": "atomix",
+      "nome": "Atomix",
+      "nomeBR": "Atômico",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Humanoide robótico verde e branco, com cilindros de energia nos braços.",
+      "descricao": "Controla energia nuclear: dispara raios atômicos poderosos e voa com jatos nos pés.",
+      "poderes": [
+        "Energia nuclear",
+        "Raios atômicos",
+        "Voo",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Resistência limitada",
+        "Excesso de confiança"
+      ],
+      "estreia": "omniverse",
+      "cor": "#4fe85a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/c/c5/OmniverseAtomix.png/revision/latest/scale-to-width-down/480?cb=20200601012256",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Atomix"
+    },
+    {
+      "id": "ball-weevil",
+      "nome": "Ball Weevil",
+      "nomeBR": "Escarábola",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Pequeno inseto amarelo de quatro patas, com bico e uma antena grande.",
+      "descricao": "Cria bolas de plasma explosivas que crescem conforme absorvem matéria.",
+      "poderes": [
+        "Bolas de plasma",
+        "Absorção de matéria",
+        "Escalada de paredes",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Pode ser atingido pelo próprio plasma",
+        "Tamanho pequeno"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e8d23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2c/Ball_weevil_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052729",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ball_Weevil"
+    },
+    {
+      "id": "crashhopper",
+      "nome": "Crashhopper",
+      "nomeBR": "Crashhopper",
+      "especie": "Orthopterran",
+      "planeta": null,
+      "corpo": "Mistura de gafanhoto e louva-a-deus com pernas traseiras enormes.",
+      "descricao": "Dá saltos gigantescos e usa a cabeça dura para causar ondas de choque ao cair.",
+      "poderes": [
+        "Grandes saltos",
+        "Ondas de choque",
+        "Cabeça resistente",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Corpo menos resistente do que parece"
+      ],
+      "estreia": "omniverse",
+      "cor": "#7bcf3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/43/OV_Crashhopper.png/revision/latest/scale-to-width-down/480?cb=20200613085908",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Crashhopper"
+    },
+    {
+      "id": "gutrot",
+      "nome": "Gutrot",
+      "nomeBR": "Podrão",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Humanoide mecânico com cabeça roxa e bicos pelo corpo que soltam gases.",
+      "descricao": "Cria e libera qualquer gás que imaginar, do gás do riso ao gás tóxico.",
+      "poderes": [
+        "Controle de gases",
+        "Absorção de gases",
+        "Imunidade a gases",
+        "Conhecimento de química"
+      ],
+      "fraquezas": [
+        "O vento pode espalhar o gás sobre aliados"
+      ],
+      "estreia": "omniverse",
+      "cor": "#8a6ad9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/eb/Gutrot_official.png/revision/latest/scale-to-width-down/480?cb=20141129043754",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gutrot"
+    },
+    {
+      "id": "kickin-hawk",
+      "nome": "Kickin' Hawk",
+      "nomeBR": "Cocorocóide",
+      "especie": "Spurianthrope",
+      "planeta": "Solumbra",
+      "corpo": "Mistura de galo e gavião, de penas marrons, com garras nos braços e nos pés.",
+      "descricao": "Lutador corpo a corpo habilidoso, que usa garras e chutes poderosos.",
+      "poderes": [
+        "Combate corpo a corpo",
+        "Garras extensíveis",
+        "Superforça",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Eletricidade",
+        "Distrai-se com alpiste"
+      ],
+      "estreia": "omniverse",
+      "cor": "#b0702f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Kicken_Hawk_Omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814035847",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Kickin'_Hawk"
+    },
+    {
+      "id": "mole-stache",
+      "nome": "Mole-Stache",
+      "nomeBR": "Bigotóide",
+      "especie": "Pagonoclastian",
+      "planeta": null,
+      "corpo": "Roedor parecido com uma toupeira, com um enorme bigode loiro.",
+      "descricao": "Controla o próprio bigode, que estica, vira ferramenta e até o faz voar.",
+      "poderes": [
+        "Controle do bigode",
+        "Voo com o bigode",
+        "Combate corpo a corpo",
+        "Superforça"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#d9b86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/70/Mole-Stache_official.png/revision/latest/scale-to-width-down/480?cb=20200603082802",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Mole-Stache"
+    },
+    {
+      "id": "toepick",
+      "nome": "Toepick",
+      "nomeBR": "Espantoide",
+      "especie": null,
+      "planeta": null,
+      "corpo": "Ogro amarelo-esverdeado com uma gaiola de metal cobrindo o rosto.",
+      "descricao": "Ao abrir a gaiola, mostra um rosto tão assustador que paralisa os inimigos de medo.",
+      "poderes": [
+        "Rosto aterrorizante",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Enxerga mal",
+        "Alguns seres não se assustam com ele"
+      ],
+      "estreia": "omniverse",
+      "cor": "#a8b03a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0d/Toepick_art.png/revision/latest/scale-to-width-down/480?cb=20231208212716",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Toepick"
+    },
+    {
+      "id": "walkatrout",
+      "nome": "Walkatrout",
+      "nomeBR": "Walkatruta",
+      "especie": "Ickthyperambuloid",
+      "planeta": "Gilli-Perambulous Promenade",
+      "corpo": "Pequeno peixe azul com nadadeiras no lugar dos braços e duas perninhas finas.",
+      "descricao": "Considerado um dos aliens mais fracos do Omnitrix: escorregadio e resistente, mas pouco útil em combate.",
+      "poderes": [
+        "Corpo escorregadio",
+        "Resistência",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [
+        "Muito pequeno e fraco para lutar"
+      ],
+      "estreia": "omniverse",
+      "cor": "#4a8fd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0c/Walky.png/revision/latest/scale-to-width-down/480?cb=20200522085205",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Walkatrout"
+    },
+    {
+      "id": "the-worst",
+      "nome": "The Worst",
+      "nomeBR": "O Pior",
+      "especie": "Atrocian",
+      "planeta": "Atrocius 0",
+      "corpo": "Bolha amarela, gorda e redonda, de pés de elefante.",
+      "descricao": "Praticamente indestrutível, mas sem nenhum ataque: serve como escudo ou distração.",
+      "poderes": [
+        "Resistência extrema",
+        "Imunidade a lava",
+        "Resistência a veneno"
+      ],
+      "fraquezas": [
+        "Sente toda a dor",
+        "Não tem ataques"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e8c84a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/OmniverseTheWorst.png/revision/latest/scale-to-width-down/480?cb=20230611221648",
+      "creditoImagem": "https://ben10.fandom.com/wiki/The_Worst"
+    }
+  ]
+}
