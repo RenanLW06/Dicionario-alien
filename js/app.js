@@ -21,10 +21,41 @@ const serieCurta = (id) => nomeSerie(id).replace("Ben 10: ", "");
 const rankDe = (a) => estado.ranks.find((r) => r.id === a.rank);
 const ordemRank = (a) => estado.ranks.findIndex((r) => r.id === a.rank);
 
-/* ---------- Som (sintetizado, desligado por padrão) ---------- */
+/* ---------- Som (desligado por padrão) ---------- */
+// O relógio usa os arquivos de sons/; o resto da interface usa efeitos sintetizados.
+const ARQUIVOS_SOM = { selecionar: "sons/selecionar.mp3", transformar: "sons/transformar.mp3" };
 const som = {
   ligado: localStorage.getItem("som") === "1",
   ctx: null,
+  buffers: {},
+  tocando: {},
+  preparar() {
+    this.ctx ??= new (window.AudioContext || window.webkitAudioContext)();
+    if (this.ctx.state === "suspended") this.ctx.resume();
+    for (const [nome, url] of Object.entries(ARQUIVOS_SOM)) {
+      this.buffers[nome] ??= fetch(url)
+        .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status)))
+        .then((b) => new Promise((ok, erro) => this.ctx.decodeAudioData(b, ok, erro)))
+        .then((b) => (this.buffers[nome] = b))
+        .catch(() => null);
+    }
+  },
+  // Toca um arquivo; corta a execução anterior do mesmo som. Retorna false se não estiver pronto.
+  arquivo(nome, vol = 0.8) {
+    if (!this.ligado) return true;
+    this.preparar();
+    const buf = this.buffers[nome];
+    if (!(buf instanceof AudioBuffer)) return false;
+    try { this.tocando[nome]?.stop(); } catch {}
+    const src = this.ctx.createBufferSource();
+    const gain = this.ctx.createGain();
+    src.buffer = buf;
+    gain.gain.value = vol;
+    src.connect(gain).connect(this.ctx.destination);
+    src.start();
+    this.tocando[nome] = src;
+    return true;
+  },
   tocar(freq, dur = 0.06, tipo = "square", vol = 0.04, ate = null) {
     if (!this.ligado) return;
     this.ctx ??= new (window.AudioContext || window.webkitAudioContext)();
@@ -59,8 +90,11 @@ const som = {
   },
   // Engrenagem: estalo metálico curto + tom agudo
   clique() { this.ruido(0.03, 0.09, 4200, 6); this.tocar(2100, 0.025, "square", 0.012); },
-  // Carga crescente, estouro e brilho
+  // Giro do relógio: som do arquivo, com o clique sintetizado como reserva
+  selecionar() { if (!this.arquivo("selecionar")) this.clique(); },
+  // Transformação: arquivo; se ainda não carregou, carga crescente, estouro e brilho sintetizados
   transformar() {
+    if (this.arquivo("transformar")) return;
     this.tocar(90, 0.55, "sawtooth", 0.035, 900);
     this.tocar(180, 0.55, "square", 0.015, 1800);
     setTimeout(() => {
@@ -143,8 +177,11 @@ function ligarSom() {
     som.ligado = !som.ligado;
     localStorage.setItem("som", som.ligado ? "1" : "0");
     btn.setAttribute("aria-pressed", som.ligado);
+    if (som.ligado) som.preparar();
     som.abrir();
   });
+  // Com o som já ligado de outra visita, carrega os arquivos no primeiro toque (exigência dos navegadores)
+  if (som.ligado) window.addEventListener("pointerdown", () => som.preparar(), { once: true });
 }
 
 /* ---------- Filtros ---------- */
@@ -321,7 +358,7 @@ function selecionar(novo, { girar = false } = {}) {
   anel.classList.toggle("is-spinning", girar);
   anel.style.transform = `rotate(${estado.giro}deg)`;
   atualizarMostrador();
-  som.clique();
+  som.selecionar();
 }
 
 function atualizarMostrador() {

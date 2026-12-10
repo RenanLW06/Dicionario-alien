@@ -22,7 +22,7 @@ Depois acesse http://localhost:8000. Também funciona direto no GitHub Pages.
 - **Arquivo de DNA**: cada alien aparece como silhueta; ao passar o mouse, uma varredura revela as cores e o cartão se inclina em 3D (no celular, as cores aparecem ao rolar)
 - **Ficha imersiva** com anéis animados na cor do alien, navegação para o anterior e o próximo (inclusive com ← e →) e link próprio (`#heatblast`, `#xlr8`...)
 - Busca por nome (português ou original), espécie ou planeta, ignorando acentos, e filtro pela série de estreia; o Omnitrix acompanha os filtros
-- Efeitos sonoros sintetizados opcionais (botão "Som", desligado por padrão)
+- Efeitos sonoros opcionais (botão "Som", desligado por padrão). O relógio toca `sons/selecionar.mp3` ao girar e `sons/transformar.mp3` ao transformar; para trocar, basta substituir esses arquivos. O resto da interface usa efeitos sintetizados.
 - Respeita a preferência do sistema por menos animação e funciona pelo teclado
 
 ## Dados (`data/aliens.json`)
