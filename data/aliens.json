@@ -22,6 +22,64 @@
       "ano": 2012
     }
   ],
+  "ranks": [
+    {
+      "id": "X",
+      "nome": "Rank X",
+      "titulo": "Acima de todos",
+      "descricao": "Poder que reescreve a realidade. Uma categoria só para ele.",
+      "cor": "#f4f1ff"
+    },
+    {
+      "id": "S+",
+      "nome": "Rank S+",
+      "titulo": "Ameaça cósmica",
+      "descricao": "Controlam tempo, gravidade, energia nuclear ou têm escala de planeta.",
+      "cor": "#ff3b6b"
+    },
+    {
+      "id": "S",
+      "nome": "Rank S",
+      "titulo": "Classe pesada",
+      "descricao": "Os aliens mais fortes e versáteis do dia a dia do Omnitrix.",
+      "cor": "#ff9a1f"
+    },
+    {
+      "id": "A",
+      "nome": "Rank A",
+      "titulo": "Linha de frente",
+      "descricao": "Poderosos e confiáveis, decidem a maioria das lutas.",
+      "cor": "#ffe23a"
+    },
+    {
+      "id": "B",
+      "nome": "Rank B",
+      "titulo": "Especialistas",
+      "descricao": "Brilham na situação certa: rastrear, nadar, escalar, infiltrar.",
+      "cor": "#5bff2e"
+    },
+    {
+      "id": "C",
+      "nome": "Rank C",
+      "titulo": "Suporte",
+      "descricao": "Pouco combate direto, muita utilidade em situações específicas.",
+      "cor": "#2ee6d6"
+    },
+    {
+      "id": "D",
+      "nome": "Rank D",
+      "titulo": "Situacionais",
+      "descricao": "Funcionam com muita criatividade, ou como distração.",
+      "cor": "#3a8dff"
+    },
+    {
+      "id": "E",
+      "nome": "Rank E",
+      "titulo": "Peso-pena",
+      "descricao": "Quase nenhum uso em combate. Mas têm seu charme.",
+      "cor": "#a27cff"
+    }
+  ],
   "aliens": [
     {
       "id": "heatblast",
@@ -45,7 +103,8 @@
       "estreia": "classico",
       "cor": "#ff6a2b",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/2/20/Heatblast_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814111634",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Heatblast_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Heatblast_(Classic)",
+      "rank": "A"
     },
     {
       "id": "wildmutt",
@@ -69,7 +128,8 @@
       "estreia": "classico",
       "cor": "#e8892c",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4f/Wildmutt_OV.png/revision/latest/scale-to-width-down/480?cb=20200509204106",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Wildmutt"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildmutt",
+      "rank": "B"
     },
     {
       "id": "diamondhead",
@@ -91,7 +151,8 @@
       "estreia": "classico",
       "cor": "#3fd9a0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Diamondhead_OV.png/revision/latest/scale-to-width-down/480?cb=20230814094606",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)",
+      "rank": "S"
     },
     {
       "id": "xlr8",
@@ -114,7 +175,8 @@
       "estreia": "classico",
       "cor": "#3a8dff",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/5/57/XLR8_OV2.png/revision/latest/scale-to-width-down/480?cb=20240223125033",
-      "creditoImagem": "https://ben10.fandom.com/wiki/XLR8_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/XLR8_(Classic)",
+      "rank": "A"
     },
     {
       "id": "grey-matter",
@@ -136,7 +198,8 @@
       "estreia": "classico",
       "cor": "#9aa3ad",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/0/02/OmniverseGreyMatter.png/revision/latest/scale-to-width-down/480?cb=20140722160610",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)",
+      "rank": "C"
     },
     {
       "id": "four-arms",
@@ -159,7 +222,8 @@
       "estreia": "classico",
       "cor": "#e23b3b",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/b/bc/Four_Arms_OV_Model.png/revision/latest/scale-to-width-down/480?cb=20210515171133",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)",
+      "rank": "A"
     },
     {
       "id": "stinkfly",
@@ -182,7 +246,8 @@
       "estreia": "classico",
       "cor": "#a8d93b",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/Stinkfly_OV.png/revision/latest/scale-to-width-down/480?cb=20200409100222",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)",
+      "rank": "B"
     },
     {
       "id": "ripjaws",
@@ -204,7 +269,8 @@
       "estreia": "classico",
       "cor": "#2fb3c8",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/Ripjaws_OV.png/revision/latest/scale-to-width-down/480?cb=20150925140842",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)",
+      "rank": "B"
     },
     {
       "id": "upgrade",
@@ -226,7 +292,8 @@
       "estreia": "classico",
       "cor": "#2ee86b",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/75/OV_Upgrade.png/revision/latest/scale-to-width-down/480?cb=20210105173649",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Upgrade_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upgrade_(Classic)",
+      "rank": "S"
     },
     {
       "id": "ghostfreak",
@@ -248,7 +315,8 @@
       "estreia": "classico",
       "cor": "#8e7ccf",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6d/Ghostfreak_ov_official.png/revision/latest/scale-to-width-down/480?cb=20261029053852",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Ghostfreak"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ghostfreak",
+      "rank": "A"
     },
     {
       "id": "cannonbolt",
@@ -270,7 +338,8 @@
       "estreia": "classico",
       "cor": "#e0c23a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f0/Cannonbolt_true_colors.png/revision/latest/scale-to-width-down/480?cb=20240930175154",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Cannonbolt_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Cannonbolt_(Classic)",
+      "rank": "A"
     },
     {
       "id": "wildvine",
@@ -292,7 +361,8 @@
       "estreia": "classico",
       "cor": "#4caf50",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/2/23/OmniverseWildvine.png/revision/latest/scale-to-width-down/480?cb=20231208212714",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Wildvine_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildvine_(Classic)",
+      "rank": "B"
     },
     {
       "id": "upchuck",
@@ -314,7 +384,8 @@
       "estreia": "classico",
       "cor": "#6ccf3f",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/71/Upchuck_tabber.png/revision/latest/scale-to-width-down/480?cb=20141129033205",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Upchuck"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upchuck",
+      "rank": "B"
     },
     {
       "id": "ditto",
@@ -335,7 +406,8 @@
       "estreia": "classico",
       "cor": "#d8d8d8",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/Ditto_16_year_old.png/revision/latest/scale-to-width-down/480?cb=20230918131411",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Ditto"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ditto",
+      "rank": "D"
     },
     {
       "id": "way-big",
@@ -358,7 +430,8 @@
       "cor": "#c9302c",
       "origem": "Nasce em tempestades cósmicas",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d4/Way_Big_OV_Artwork.PNG/revision/latest/scale-to-width-down/480?cb=20231206011944",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Way_Big_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Way_Big_(Classic)",
+      "rank": "S+"
     },
     {
       "id": "swampfire",
@@ -380,7 +453,8 @@
       "estreia": "forca-alienigena",
       "cor": "#5fa83a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fb/Swampfire_ov2.png/revision/latest/scale-to-width-down/480?cb=20230627075405",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Swampfire"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Swampfire",
+      "rank": "S"
     },
     {
       "id": "humungousaur",
@@ -402,7 +476,8 @@
       "estreia": "forca-alienigena",
       "cor": "#b07a4a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/4/41/Humungousaur_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052611",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Humungousaur_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Humungousaur_(Classic)",
+      "rank": "S"
     },
     {
       "id": "big-chill",
@@ -425,7 +500,8 @@
       "estreia": "forca-alienigena",
       "cor": "#5fc4ff",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/9/9e/OV_BigChill.png/revision/latest/scale-to-width-down/480?cb=20200601030925",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Big_Chill_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Big_Chill_(Classic)",
+      "rank": "S"
     },
     {
       "id": "jetray",
@@ -447,7 +523,8 @@
       "estreia": "forca-alienigena",
       "cor": "#e8435a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/6/61/JetrayProfilePicture.png/revision/latest/scale-to-width-down/480?cb=20200921154751",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Jetray_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Jetray_(Classic)",
+      "rank": "A"
     },
     {
       "id": "echo-echo",
@@ -469,7 +546,8 @@
       "estreia": "forca-alienigena",
       "cor": "#f0f0f0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/FullEchoEchoArt1.png/revision/latest/scale-to-width-down/480?cb=20210515172155",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Echo_Echo"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Echo_Echo",
+      "rank": "A"
     },
     {
       "id": "brainstorm",
@@ -491,7 +569,8 @@
       "estreia": "forca-alienigena",
       "cor": "#d98a3a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6c/Brainstorm_ov.png/revision/latest/scale-to-width-down/480?cb=20200531230656",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Brainstorm"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Brainstorm",
+      "rank": "S"
     },
     {
       "id": "spidermonkey",
@@ -513,7 +592,8 @@
       "estreia": "forca-alienigena",
       "cor": "#4a6cd9",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/Spidermonkey_omniverse_profile.png/revision/latest/scale-to-width-down/480?cb=20250228082305",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Spidermonkey_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spidermonkey_(Classic)",
+      "rank": "B"
     },
     {
       "id": "chromastone",
@@ -535,7 +615,8 @@
       "estreia": "forca-alienigena",
       "cor": "#b05ce0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/3/3b/Chromastone_OV.png/revision/latest/scale-to-width-down/480?cb=20200912071313",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Chromastone_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chromastone_(Classic)",
+      "rank": "S"
     },
     {
       "id": "goop",
@@ -557,7 +638,8 @@
       "estreia": "forca-alienigena",
       "cor": "#8be03a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Goop_art.png/revision/latest/scale-to-width-down/480?cb=20250228082031",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Goop_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Goop_(Classic)",
+      "rank": "A"
     },
     {
       "id": "alien-x",
@@ -578,7 +660,8 @@
       "estreia": "forca-alienigena",
       "cor": "#c9cbe8",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/3/38/OV_AlienX.png/revision/latest/scale-to-width-down/480?cb=20250402070958",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Alien_X_(Classic)",
+      "rank": "X"
     },
     {
       "id": "water-hazard",
@@ -598,7 +681,8 @@
       "estreia": "supremacia",
       "cor": "#2f7fd9",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Water_hazard_ov_crop.png/revision/latest/scale-to-width-down/480?cb=20200526123253",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Waterhazard"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Waterhazard",
+      "rank": "A"
     },
     {
       "id": "nrg",
@@ -618,7 +702,8 @@
       "estreia": "supremacia",
       "cor": "#ff8a1f",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/NRG_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20200515103605",
-      "creditoImagem": "https://ben10.fandom.com/wiki/NRG"
+      "creditoImagem": "https://ben10.fandom.com/wiki/NRG",
+      "rank": "S"
     },
     {
       "id": "armodrillo",
@@ -640,7 +725,8 @@
       "estreia": "supremacia",
       "cor": "#e6b422",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/1/10/OV_Armodrillo_Stand.png/revision/latest/scale-to-width-down/480?cb=20250228082219",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Armodrillo"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Armodrillo",
+      "rank": "A"
     },
     {
       "id": "ampfibian",
@@ -660,7 +746,8 @@
       "estreia": "supremacia",
       "cor": "#3ac8e8",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2b/OV_AmpFibian.png/revision/latest/scale-to-width-down/480?cb=20210515173746",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Ampfibian_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ampfibian_(Classic)",
+      "rank": "S"
     },
     {
       "id": "terraspin",
@@ -679,7 +766,8 @@
       "estreia": "supremacia",
       "cor": "#7fb86a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/8/88/OV_Terraspin_Stand.PNG/revision/latest/scale-to-width-down/480?cb=20210515162353",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Terraspin"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Terraspin",
+      "rank": "A"
     },
     {
       "id": "juryrigg",
@@ -700,7 +788,8 @@
       "estreia": "supremacia",
       "cor": "#d9452f",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Jury_rigg_ov_official.png/revision/latest/scale-to-width-down/480?cb=20260430134040",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Juryrigg"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Juryrigg",
+      "rank": "B"
     },
     {
       "id": "eatle",
@@ -720,7 +809,8 @@
       "estreia": "supremacia",
       "cor": "#5a7a3a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/9/95/Eatle_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052438",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Eatle"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eatle",
+      "rank": "A"
     },
     {
       "id": "clockwork",
@@ -741,7 +831,8 @@
       "estreia": "supremacia",
       "cor": "#c99a4a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6e/Clocky.png/revision/latest/scale-to-width-down/480?cb=20210515172447",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Clockwork"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Clockwork",
+      "rank": "S+"
     },
     {
       "id": "chamalien",
@@ -761,7 +852,8 @@
       "estreia": "supremacia",
       "cor": "#6a5ab0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d3/UltimateAlienChamAlien.png/revision/latest/scale-to-width-down/480?cb=20261011125557",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Chamalien"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chamalien",
+      "rank": "B"
     },
     {
       "id": "fasttrack",
@@ -780,7 +872,8 @@
       "estreia": "supremacia",
       "cor": "#2f9e8f",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f4/FasttrackUAOfficial.png/revision/latest/scale-to-width-down/480?cb=20240512052124",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Fasttrack"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Fasttrack",
+      "rank": "A"
     },
     {
       "id": "feedback",
@@ -799,7 +892,8 @@
       "estreia": "omniverse",
       "cor": "#7a8cff",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f3/Teen_Feedback_Stand.png/revision/latest/scale-to-width-down/480?cb=20200522083458",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Feedback"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Feedback",
+      "rank": "S"
     },
     {
       "id": "bloxx",
@@ -819,7 +913,8 @@
       "estreia": "omniverse",
       "cor": "#e8c83a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5b/Bloxx.png/revision/latest/scale-to-width-down/480?cb=20230814040045",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Bloxx_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bloxx_(Classic)",
+      "rank": "A"
     },
     {
       "id": "gravattack",
@@ -840,7 +935,8 @@
       "estreia": "omniverse",
       "cor": "#b8743a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ed/Gravattack_Pose.png/revision/latest/scale-to-width-down/480?cb=20220802065601",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Gravattack"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gravattack",
+      "rank": "S+"
     },
     {
       "id": "whampire",
@@ -860,7 +956,8 @@
       "estreia": "omniverse",
       "cor": "#9a2f5a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/7a/Whampire_facebook_profileT.png/revision/latest/scale-to-width-down/480?cb=20171022040815",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Whampire"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Whampire",
+      "rank": "S"
     },
     {
       "id": "bullfrag",
@@ -880,7 +977,8 @@
       "estreia": "omniverse",
       "cor": "#4f9a3a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/2/26/Bullfrag_OV_4.png/revision/latest/scale-to-width-down/480?cb=20141129043410",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Bullfrag"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bullfrag",
+      "rank": "B"
     },
     {
       "id": "shocksquatch",
@@ -899,7 +997,8 @@
       "estreia": "supremacia",
       "cor": "#e8e05a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a6/Shocksquatch_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20210515162700",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Shocksquatch"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Shocksquatch",
+      "rank": "A"
     },
     {
       "id": "pesky-dust",
@@ -921,7 +1020,8 @@
       "estreia": "omniverse",
       "cor": "#e07ad9",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Pesky_Dust_2.png/revision/latest/scale-to-width-down/480?cb=20210730163745",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Pesky_Dust"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Pesky_Dust",
+      "rank": "C"
     },
     {
       "id": "arctiguana",
@@ -942,7 +1042,8 @@
       "estreia": "classico",
       "cor": "#7fd3e8",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e6/OV_Teen_Arctiguana.png/revision/latest/scale-to-width-down/480?cb=20200518004848",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Arctiguana"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Arctiguana",
+      "rank": "B"
     },
     {
       "id": "blitzwolfer",
@@ -966,7 +1067,8 @@
       "estreia": "classico",
       "cor": "#8a9bb0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/Wolfy.png/revision/latest/scale-to-width-down/480?cb=20200522084648",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Blitzwolfer"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Blitzwolfer",
+      "rank": "B"
     },
     {
       "id": "buzzshock",
@@ -990,7 +1092,8 @@
       "estreia": "classico",
       "cor": "#3ad97a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/1/17/Buzzshock_official.png/revision/latest/scale-to-width-down/480?cb=20141129095705",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Buzzshock_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Buzzshock_(Classic)",
+      "rank": "A"
     },
     {
       "id": "eye-guy",
@@ -1013,7 +1116,8 @@
       "estreia": "classico",
       "cor": "#c8a86a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/OmniverseEyeGuy.png/revision/latest/scale-to-width-down/480?cb=20230814031513",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Eye_Guy"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eye_Guy",
+      "rank": "B"
     },
     {
       "id": "frankenstrike",
@@ -1037,7 +1141,8 @@
       "estreia": "classico",
       "cor": "#5f8f6a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/OmniverseFrankenstrike.png/revision/latest/scale-to-width-down/480?cb=20140404172804",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Frankenstrike"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Frankenstrike",
+      "rank": "A"
     },
     {
       "id": "snare-oh",
@@ -1061,7 +1166,8 @@
       "estreia": "classico",
       "cor": "#c9b37a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ea/Ben-10-omniverse-ben-snare-oh.png/revision/latest/scale-to-width-down/480?cb=20141129032220",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Snare-Oh"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Snare-Oh",
+      "rank": "A"
     },
     {
       "id": "spitter",
@@ -1080,7 +1186,8 @@
       "estreia": "classico",
       "cor": "#7cbf4a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fe/Spitter_Model.png/revision/latest/scale-to-width-down/480?cb=20250601101739",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Spitter"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spitter",
+      "rank": "D"
     },
     {
       "id": "lodestar",
@@ -1104,7 +1211,8 @@
       "estreia": "forca-alienigena",
       "cor": "#d9b23a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/0/09/Lodestar_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20230813232252",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Lodestar"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Lodestar",
+      "rank": "S"
     },
     {
       "id": "nanomech",
@@ -1126,7 +1234,8 @@
       "estreia": "forca-alienigena",
       "cor": "#3ae0b0",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5e/OmniverseNanomech.png/revision/latest/scale-to-width-down/480?cb=20131216030601",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Nanomech"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Nanomech",
+      "rank": "C"
     },
     {
       "id": "rath",
@@ -1151,7 +1260,8 @@
       "estreia": "forca-alienigena",
       "cor": "#e8742a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Rath_luchador_official.png/revision/latest/scale-to-width-down/480?cb=20141129035447",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Rath_(Classic)"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Rath_(Classic)",
+      "rank": "A"
     },
     {
       "id": "astrodactyl",
@@ -1173,7 +1283,8 @@
       "estreia": "omniverse",
       "cor": "#d94a3a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a2/Astrodactyl_Wings.png/revision/latest/scale-to-width-down/480?cb=20200522084519",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Astrodactyl"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Astrodactyl",
+      "rank": "A"
     },
     {
       "id": "atomix",
@@ -1196,7 +1307,8 @@
       "estreia": "omniverse",
       "cor": "#4fe85a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/c/c5/OmniverseAtomix.png/revision/latest/scale-to-width-down/480?cb=20200601012256",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Atomix"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Atomix",
+      "rank": "S+"
     },
     {
       "id": "ball-weevil",
@@ -1219,7 +1331,8 @@
       "estreia": "omniverse",
       "cor": "#e8d23a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2c/Ball_weevil_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052729",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Ball_Weevil"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ball_Weevil",
+      "rank": "C"
     },
     {
       "id": "crashhopper",
@@ -1241,7 +1354,8 @@
       "estreia": "omniverse",
       "cor": "#7bcf3a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/4/43/OV_Crashhopper.png/revision/latest/scale-to-width-down/480?cb=20200613085908",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Crashhopper"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Crashhopper",
+      "rank": "B"
     },
     {
       "id": "gutrot",
@@ -1263,7 +1377,8 @@
       "estreia": "omniverse",
       "cor": "#8a6ad9",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/e/eb/Gutrot_official.png/revision/latest/scale-to-width-down/480?cb=20141129043754",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Gutrot"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gutrot",
+      "rank": "B"
     },
     {
       "id": "kickin-hawk",
@@ -1286,7 +1401,8 @@
       "estreia": "omniverse",
       "cor": "#b0702f",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Kicken_Hawk_Omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814035847",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Kickin'_Hawk"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Kickin'_Hawk",
+      "rank": "B"
     },
     {
       "id": "mole-stache",
@@ -1306,7 +1422,8 @@
       "estreia": "omniverse",
       "cor": "#d9b86a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/7/70/Mole-Stache_official.png/revision/latest/scale-to-width-down/480?cb=20200603082802",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Mole-Stache"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Mole-Stache",
+      "rank": "D"
     },
     {
       "id": "toepick",
@@ -1327,7 +1444,8 @@
       "estreia": "omniverse",
       "cor": "#a8b03a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0d/Toepick_art.png/revision/latest/scale-to-width-down/480?cb=20231208212716",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Toepick"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Toepick",
+      "rank": "C"
     },
     {
       "id": "walkatrout",
@@ -1348,7 +1466,8 @@
       "estreia": "omniverse",
       "cor": "#4a8fd9",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0c/Walky.png/revision/latest/scale-to-width-down/480?cb=20200522085205",
-      "creditoImagem": "https://ben10.fandom.com/wiki/Walkatrout"
+      "creditoImagem": "https://ben10.fandom.com/wiki/Walkatrout",
+      "rank": "E"
     },
     {
       "id": "the-worst",
@@ -1370,7 +1489,8 @@
       "estreia": "omniverse",
       "cor": "#e8c84a",
       "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/OmniverseTheWorst.png/revision/latest/scale-to-width-down/480?cb=20230611221648",
-      "creditoImagem": "https://ben10.fandom.com/wiki/The_Worst"
+      "creditoImagem": "https://ben10.fandom.com/wiki/The_Worst",
+      "rank": "D"
     }
   ]
 }
