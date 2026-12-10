@@ -1,12 +1,49 @@
-const estado = { aliens: [], series: [], busca: "", serie: "todas" };
+/* =========================================================
+   Dicionário Alien — Omnitrix interativo
+   ========================================================= */
+const estado = {
+  aliens: [], series: [], lista: [],
+  busca: "", serie: "todas",
+  indice: 0, giro: 0, atual: null,
+};
 
 const $ = (sel) => document.querySelector(sel);
+const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ponteiroFino = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
 const normalizar = (t) => (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const nomeExibido = (a) => a.nomeBR || a.nome;
 const especie = (a) => a.especie ?? "Espécie desconhecida";
 const origem = (a) => a.planeta ?? a.origem ?? "Planeta desconhecido";
 const escapar = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const nomeSerie = (id) => estado.series.find((s) => s.id === id)?.nome ?? id;
+const serieCurta = (id) => nomeSerie(id).replace("Ben 10: ", "");
 
+/* ---------- Som (sintetizado, desligado por padrão) ---------- */
+const som = {
+  ligado: localStorage.getItem("som") === "1",
+  ctx: null,
+  tocar(freq, dur = 0.06, tipo = "square", vol = 0.04, ate = null) {
+    if (!this.ligado) return;
+    this.ctx ??= new (window.AudioContext || window.webkitAudioContext)();
+    const t = this.ctx.currentTime;
+    const osc = this.ctx.createOscillator();
+    const gain = this.ctx.createGain();
+    osc.type = tipo;
+    osc.frequency.setValueAtTime(freq, t);
+    if (ate) osc.frequency.exponentialRampToValueAtTime(ate, t + dur);
+    gain.gain.setValueAtTime(vol, t);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(gain).connect(this.ctx.destination);
+    osc.start(t);
+    osc.stop(t + dur);
+  },
+  clique() { this.tocar(1400, 0.035, "square", 0.025); },
+  transformar() { this.tocar(180, 0.5, "sawtooth", 0.05, 1600); setTimeout(() => this.tocar(880, 0.25, "triangle", 0.05, 1760), 180); },
+  abrir() { this.tocar(520, 0.12, "triangle", 0.04, 1040); },
+};
+
+/* ---------- Início ---------- */
 async function iniciar() {
   try {
     const resp = await fetch("data/aliens.json");
@@ -16,156 +53,436 @@ async function iniciar() {
       .map((a, i) => ({ ...a, codigo: "SP-" + String(i + 1).padStart(3, "0") }))
       .sort((a, b) => nomeExibido(a).localeCompare(nomeExibido(b), "pt-BR"));
     estado.series = dados.series;
-  } catch (erro) {
-    $("#lista").innerHTML = `<p class="empty">Não foi possível carregar <code>data/aliens.json</code>. Abra o site por um servidor local (veja o README).</p>`;
+  } catch {
+    $("#grade").innerHTML = `<p class="empty"><strong>Falha ao carregar o DNA</strong>Abra o site por um servidor local (veja o README).</p>`;
     return;
   }
 
+  if (!ponteiroFino) $(".section-sub").textContent = "Toque em um alien para transformar. As cores aparecem conforme você rola.";
   renderStats();
   renderFiltros();
-  render();
+  ligarSom();
+  ligarOmnitrix();
+  aplicarFiltros();
 
-  $("#busca").addEventListener("input", (e) => { estado.busca = e.target.value; render(); });
+  $("#busca").addEventListener("input", (e) => { estado.busca = e.target.value; aplicarFiltros(); });
   $("#ficha").addEventListener("click", (e) => { if (e.target.id === "ficha") fecharFicha(); });
-  $("#ficha").addEventListener("close", () => { if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+  $("#ficha").addEventListener("close", () => {
+    estado.atual = null;
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  });
+  $("#ficha").addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { e.preventDefault(); navegarFicha(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); navegarFicha(-1); }
+  });
   window.addEventListener("hashchange", abrirPeloHash);
   abrirPeloHash();
-}
-
-function nomeSerie(id) {
-  return estado.series.find((s) => s.id === id)?.nome ?? id;
+  iniciarParticulas();
 }
 
 function renderStats() {
   const planetas = new Set(estado.aliens.map((a) => a.planeta).filter(Boolean));
-  const itens = [["Espécimes", estado.aliens.length], ["Planetas", planetas.size], ["Séries", estado.series.length]];
-  $("#stats").innerHTML = itens.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+  const itens = [["Amostras de DNA", estado.aliens.length], ["Planetas", planetas.size], ["Séries", estado.series.length]];
+  $("#stats").innerHTML = itens.map(([k, v]) => `<div><dt>${k}</dt><dd data-alvo="${v}">0</dd></div>`).join("");
+  document.querySelectorAll("#stats dd").forEach((dd) => contar(dd, Number(dd.dataset.alvo)));
 }
 
+function contar(el, alvo) {
+  if (reduzMovimento) { el.textContent = alvo; return; }
+  const inicio = performance.now();
+  const dur = 1200;
+  const passo = (agora) => {
+    const p = Math.min(1, (agora - inicio) / dur);
+    el.textContent = Math.round(alvo * (1 - Math.pow(1 - p, 3)));
+    if (p < 1) requestAnimationFrame(passo);
+  };
+  requestAnimationFrame(passo);
+}
+
+function ligarSom() {
+  const btn = $("#som");
+  btn.setAttribute("aria-pressed", som.ligado);
+  btn.addEventListener("click", () => {
+    som.ligado = !som.ligado;
+    localStorage.setItem("som", som.ligado ? "1" : "0");
+    btn.setAttribute("aria-pressed", som.ligado);
+    som.abrir();
+  });
+}
+
+/* ---------- Filtros ---------- */
 function renderFiltros() {
   const opcoes = [{ id: "todas", nome: "Todas" }, ...estado.series];
   const box = $("#filtro-series");
   box.innerHTML = opcoes
-    .map((s) => `<button type="button" class="chip" data-serie="${s.id}" aria-pressed="${s.id === estado.serie}">${escapar(s.nome.replace("Ben 10: ", ""))}</button>`)
+    .map((s) => `<button type="button" class="chip" data-serie="${s.id}" aria-pressed="${s.id === estado.serie}">${escapar(serieCurta(s.id === "todas" ? "Todas" : s.id))}</button>`)
     .join("");
   box.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-serie]");
     if (!btn) return;
     estado.serie = btn.dataset.serie;
     box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === btn));
-    render();
+    som.clique();
+    aplicarFiltros();
   });
 }
 
-function filtrar() {
+function aplicarFiltros() {
   const termo = normalizar(estado.busca.trim());
-  return estado.aliens.filter((a) => {
+  estado.lista = estado.aliens.filter((a) => {
     if (estado.serie !== "todas" && a.estreia !== estado.serie) return false;
     if (!termo) return true;
     return [a.nome, a.nomeBR, a.especie, a.planeta].some((c) => normalizar(c).includes(termo));
   });
+  renderGrade();
+  montarAnel();
 }
 
-function render() {
-  const lista = filtrar();
-  $("#contagem").textContent = `${lista.length} ${lista.length === 1 ? "verbete" : "verbetes"}`;
+/* ---------- Grade de cartões ---------- */
+function imagem(a, alt = "", lazy = true) {
+  if (!a.imagem) return "";
+  return `<img src="${escapar(a.imagem)}" alt="${escapar(alt)}"${lazy ? ' loading="lazy"' : ""} decoding="async" referrerpolicy="no-referrer">`;
+}
+
+function renderGrade() {
+  const lista = estado.lista;
+  $("#contagem").innerHTML = `<b>${lista.length}</b> ${lista.length === 1 ? "amostra" : "amostras"}`;
+  const grade = $("#grade");
 
   if (!lista.length) {
-    $("#lista").innerHTML = `<p class="empty">Nenhum alien encontrado para “${escapar(estado.busca)}”.</p>`;
-    $("#letras").innerHTML = "";
+    grade.innerHTML = `<p class="empty"><strong>Nenhum DNA encontrado</strong>Nada corresponde a “${escapar(estado.busca)}”.</p>`;
     return;
   }
 
-  const grupos = new Map();
-  for (const a of lista) {
-    const letra = normalizar(nomeExibido(a))[0].toUpperCase();
-    if (!grupos.has(letra)) grupos.set(letra, []);
-    grupos.get(letra).push(a);
-  }
+  grade.innerHTML = lista.map((a, i) => `
+    <button type="button" class="card" data-id="${a.id}" style="--c:${a.cor}; animation-delay:${Math.min(i * 30, 600)}ms" aria-label="${escapar(nomeExibido(a))}, ${escapar(serieCurta(a.estreia))}">
+      <span class="card__media${a.imagem ? "" : " no-img"}">
+        ${imagem(a)}
+        <span class="card__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
+        <span class="card__scan" aria-hidden="true"></span>
+      </span>
+      <span class="card__body" aria-hidden="true">
+        <span class="card__code">${a.codigo}</span>
+        <span class="card__name">${escapar(nomeExibido(a))}</span>
+        <span class="card__orig">${a.nomeBR && a.nomeBR !== a.nome ? escapar(a.nome) + " · " : ""}${escapar(especie(a))}</span>
+        <span class="card__tag">${escapar(serieCurta(a.estreia))}</span>
+      </span>
+    </button>`).join("");
 
-  let atraso = 0;
-  $("#lista").innerHTML = [...grupos]
-    .map(([letra, aliens]) => `
-      <section class="group" id="letra-${letra}" aria-label="Letra ${letra}">
-        <h2 class="group__letter" aria-hidden="true">${letra}</h2>
-        ${aliens.map((a) => verbete(a, (atraso++) * 25)).join("")}
-      </section>`)
-    .join("");
-
-  $("#letras").innerHTML = [...grupos.keys()].map((l) => `<a href="#letra-${l}">${l}</a>`).join("");
-
-  $("#lista").querySelectorAll(".entry").forEach((btn) =>
-    btn.addEventListener("click", () => { location.hash = btn.dataset.id; })
+  grade.querySelectorAll(".card__media img").forEach((img) =>
+    img.addEventListener("error", () => { img.parentElement.classList.add("no-img"); img.remove(); }, { once: true })
   );
+
+  grade.querySelectorAll(".card").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      const r = card.getBoundingClientRect();
+      const x = e.clientX || r.left + r.width / 2;
+      const y = e.clientY || r.top + r.height / 2;
+      transformar(estado.aliens.find((a) => a.id === card.dataset.id), x, y);
+    });
+    if (ponteiroFino && !reduzMovimento) {
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        card.style.setProperty("--ry", `${(px - 0.5) * 14}deg`);
+        card.style.setProperty("--rx", `${(0.5 - py) * 14}deg`);
+        card.style.setProperty("--mx", `${px * 100}%`);
+        card.style.setProperty("--my", `${py * 100}%`);
+      });
+      card.addEventListener("pointerenter", () => som.clique());
+      card.addEventListener("pointerleave", () => {
+        card.style.setProperty("--rx", "0deg");
+        card.style.setProperty("--ry", "0deg");
+      });
+    }
+  });
+
+  // Em telas de toque não há hover: revela as cores quando o cartão entra na tela.
+  if (!ponteiroFino && "IntersectionObserver" in window) {
+    const obs = new IntersectionObserver((entradas) => {
+      entradas.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-revealed"); obs.unobserve(en.target); } });
+    }, { threshold: 0.6 });
+    grade.querySelectorAll(".card").forEach((c) => obs.observe(c));
+  }
 }
 
-function verbete(a, atraso) {
-  const original = a.nomeBR && a.nomeBR !== a.nome ? ` · original <em>${escapar(a.nome)}</em>` : "";
-  return `
-    <button type="button" class="entry" data-id="${a.id}" style="--c:${a.cor}; animation-delay:${Math.min(atraso, 400)}ms">
-      <span class="entry__thumb" aria-hidden="true">${imagem(a, "")}</span>
-      <span>
-        <span class="entry__name">${escapar(nomeExibido(a))}</span>
-        <span class="entry__alt">${escapar(especie(a))} · ${escapar(origem(a))}${original}</span>
-      </span>
-      <span class="entry__meta">
-        <span class="entry__code">${a.codigo}</span>
-        <span class="tag">${escapar(nomeSerie(a.estreia).replace("Ben 10: ", "") )}</span>
-      </span>
-    </button>`;
+/* ---------- Omnitrix ---------- */
+function passoAngulo() { return 360 / Math.max(estado.lista.length, 1); }
+
+function montarAnel() {
+  const anel = $("#anel");
+  const n = estado.lista.length;
+  const raio = 43; // % do tamanho do mostrador
+  anel.innerHTML = estado.lista.map((a, i) => {
+    const ang = (i * 360) / n;
+    return `<span class="omni__tick" style="transform: rotate(${ang}deg) translateY(calc(var(--size) * -${raio / 100}))"></span>`;
+  }).join("");
+  anel.classList.remove("is-spinning");
+  estado.indice = 0;
+  estado.giro = 0;
+  anel.style.transform = "rotate(0deg)";
+  atualizarMostrador();
 }
 
-function imagem(a, alt) {
-  if (!a.imagem) return "";
-  return `<img src="${escapar(a.imagem)}" alt="${escapar(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;
+function selecionar(novo, { girar = false } = {}) {
+  const n = estado.lista.length;
+  if (!n) return;
+  novo = ((novo % n) + n) % n;
+  let delta = novo - estado.indice;
+  if (girar) delta += n * 2; // dá duas voltas antes de parar
+  else if (Math.abs(delta) > n / 2) delta -= Math.sign(delta) * n;
+  estado.indice = novo;
+  estado.giro -= delta * passoAngulo();
+  const anel = $("#anel");
+  anel.classList.toggle("is-spinning", girar);
+  anel.style.transform = `rotate(${estado.giro}deg)`;
+  atualizarMostrador();
+  som.clique();
 }
 
+function atualizarMostrador() {
+  const a = estado.lista[estado.indice];
+  document.querySelectorAll(".omni__tick").forEach((t, i) => t.classList.toggle("is-active", i === estado.indice));
+  const holo = $("#holo");
+  const face = $("#face");
+  if (!a) {
+    holo.innerHTML = `<span class="omni__letter">?</span>`;
+    $("#ro-codigo").textContent = "SEM SINAL";
+    $("#ro-nome").textContent = "Nenhum alien";
+    $("#ro-sub").textContent = "Ajuste a busca ou os filtros";
+    face.disabled = true;
+    $("#transformar").disabled = true;
+    return;
+  }
+  face.disabled = false;
+  $("#transformar").disabled = false;
+  holo.innerHTML = a.imagem ? imagem(a, "", false) : `<span class="omni__letter">${escapar(nomeExibido(a)[0])}</span>`;
+  const img = holo.querySelector("img");
+  img?.addEventListener("error", () => { holo.innerHTML = `<span class="omni__letter">${escapar(nomeExibido(a)[0])}</span>`; }, { once: true });
+  face.classList.remove("is-scanning");
+  void face.offsetWidth;
+  face.classList.add("is-scanning");
+  face.setAttribute("aria-label", `Transformar em ${nomeExibido(a)}`);
+  $("#ro-codigo").textContent = `${a.codigo} · ${String(estado.indice + 1).padStart(2, "0")}/${String(estado.lista.length).padStart(2, "0")}`;
+  $("#ro-nome").textContent = nomeExibido(a);
+  $("#ro-sub").textContent = `${a.nomeBR && a.nomeBR !== a.nome ? a.nome + " · " : ""}${serieCurta(a.estreia)}`;
+}
+
+function ligarOmnitrix() {
+  const dial = $("#dial");
+  $("#anterior").addEventListener("click", () => selecionar(estado.indice - 1));
+  $("#proximo").addEventListener("click", () => selecionar(estado.indice + 1));
+  $("#aleatorio").addEventListener("click", () => {
+    const n = estado.lista.length;
+    if (n < 2) return;
+    let alvo;
+    do { alvo = Math.floor(Math.random() * n); } while (alvo === estado.indice);
+    selecionar(alvo, { girar: !reduzMovimento });
+  });
+  const transformarAtual = () => {
+    const a = estado.lista[estado.indice];
+    if (!a) return;
+    const r = $("#face").getBoundingClientRect();
+    dial.classList.remove("is-charging");
+    void dial.offsetWidth;
+    dial.classList.add("is-charging");
+    transformar(a, r.left + r.width / 2, r.top + r.height / 2, 380);
+  };
+  $("#transformar").addEventListener("click", transformarAtual);
+  $("#face").addEventListener("click", () => { if (!arrastou) transformarAtual(); });
+
+  dial.addEventListener("keydown", (e) => {
+    if (["ArrowRight", "ArrowDown"].includes(e.key)) { e.preventDefault(); selecionar(estado.indice + 1); }
+    if (["ArrowLeft", "ArrowUp"].includes(e.key)) { e.preventDefault(); selecionar(estado.indice - 1); }
+    if (e.key === "Enter" && e.target === dial) { e.preventDefault(); transformarAtual(); }
+  });
+
+  // Roda do mouse gira o anel
+  let ultimaRoda = 0;
+  dial.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const agora = performance.now();
+    if (agora - ultimaRoda < 90) return;
+    ultimaRoda = agora;
+    selecionar(estado.indice + (e.deltaY > 0 ? 1 : -1));
+  }, { passive: false });
+
+  // Arrastar em volta do centro gira o anel
+  let arrastando = false, arrastou = false, anguloAnterior = 0, acumulado = 0;
+  const angulo = (e) => {
+    const r = dial.getBoundingClientRect();
+    return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI;
+  };
+  dial.addEventListener("pointerdown", (e) => {
+    arrastando = true; arrastou = false; acumulado = 0;
+    anguloAnterior = angulo(e);
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!arrastando) return;
+    const ang = angulo(e);
+    let d = ang - anguloAnterior;
+    if (d > 180) d -= 360;
+    if (d < -180) d += 360;
+    anguloAnterior = ang;
+    acumulado += d;
+    const passo = Math.max(passoAngulo(), 12);
+    while (Math.abs(acumulado) >= passo) {
+      arrastou = true;
+      // girar no sentido horário traz o próximo alien para o topo
+      selecionar(estado.indice + (acumulado > 0 ? -1 : 1));
+      acumulado -= Math.sign(acumulado) * passo;
+    }
+  });
+  window.addEventListener("pointerup", () => { arrastando = false; setTimeout(() => { arrastou = false; }, 0); });
+}
+
+/* ---------- Transformação ---------- */
+function transformar(a, x, y, atraso = 0) {
+  if (!a) return;
+  if (reduzMovimento) { location.hash = a.id; return; }
+  setTimeout(() => {
+    som.transformar();
+    const flash = $("#flash");
+    flash.style.setProperty("--fx", `${x}px`);
+    flash.style.setProperty("--fy", `${y}px`);
+    flash.classList.remove("is-on");
+    void flash.offsetWidth;
+    flash.classList.add("is-on");
+    document.body.classList.remove("is-shaking");
+    void document.body.offsetWidth;
+    document.body.classList.add("is-shaking");
+    setTimeout(() => { location.hash = a.id; }, 330);
+  }, atraso);
+}
+
+/* ---------- Ficha ---------- */
 function abrirPeloHash() {
   const id = decodeURIComponent(location.hash.slice(1));
   const alien = estado.aliens.find((a) => a.id === id);
-  if (alien) abrirFicha(alien);
+  if (alien) mostrarFicha(alien);
   else if ($("#ficha").open) $("#ficha").close();
 }
 
-function abrirFicha(a) {
+function vizinhos(a) {
+  const base = estado.lista.some((x) => x.id === a.id) ? estado.lista : estado.aliens;
+  const i = base.findIndex((x) => x.id === a.id);
+  const n = base.length;
+  return { anterior: base[(i - 1 + n) % n], proximo: base[(i + 1) % n] };
+}
+
+function navegarFicha(dir) {
+  if (!estado.atual) return;
+  const { anterior, proximo } = vizinhos(estado.atual);
+  const alvo = dir > 0 ? proximo : anterior;
+  history.replaceState(null, "", "#" + alvo.id);
+  mostrarFicha(alvo);
+}
+
+function mostrarFicha(a) {
+  estado.atual = a;
   const ficha = $("#ficha");
   ficha.style.setProperty("--c", a.cor);
-  const sub = a.nomeBR && a.nomeBR !== a.nome ? `Nome original: ${escapar(a.nome)}` : "Mesmo nome no original";
-  const lista = (itens, cls) => itens.length
-    ? `<ul class="list ${cls}">${itens.map((i) => `<li>${escapar(i)}</li>`).join("")}</ul>`
-    : `<p class="sheet__sub">Nenhuma registrada.</p>`;
+  const { anterior, proximo } = vizinhos(a);
+  const pills = (itens, cls) => itens.length
+    ? `<ul class="pills ${cls}">${itens.map((i, k) => `<li style="animation-delay:${200 + k * 60}ms">${escapar(i)}</li>`).join("")}</ul>`
+    : `<p class="none">Nenhuma registrada.</p>`;
+  const original = a.nomeBR && a.nomeBR !== a.nome ? `Nome original: <strong>${escapar(a.nome)}</strong>` : "Mesmo nome no original";
 
   $("#ficha-conteudo").innerHTML = `
-    <div class="sheet__top">
-      <span class="eyebrow">Ficha ${a.codigo}</span>
-      <button type="button" class="sheet__close" id="fechar">Fechar ✕</button>
+    <div class="stage">
+      <span class="stage__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
+      <span class="stage__ring" aria-hidden="true"></span>
+      <span class="stage__ring stage__ring--2" aria-hidden="true"></span>
+      ${a.imagem ? `<img src="${escapar(a.imagem)}" alt="Ilustração de ${escapar(nomeExibido(a))}" referrerpolicy="no-referrer">` : ""}
+      ${a.creditoImagem ? `<a class="stage__credit" href="${escapar(a.creditoImagem)}" target="_blank" rel="noopener">Imagem: Ben 10 Fandom Wiki ↗</a>` : ""}
     </div>
-    <figure class="specimen">
-      <span class="specimen__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
-      ${imagem(a, `Ilustração de ${nomeExibido(a)}`)}
-      ${a.creditoImagem ? `<figcaption><a href="${escapar(a.creditoImagem)}" target="_blank" rel="noopener">Imagem: Ben 10 Fandom Wiki</a></figcaption>` : ""}
-    </figure>
-    <h2 id="ficha-nome">${escapar(nomeExibido(a))}</h2>
-    <p class="sheet__sub">${sub}</p>
-    <p class="sheet__desc">${escapar(a.descricao)}</p>
-    <dl class="facts">
-      <div><dt>Espécie</dt><dd>${escapar(especie(a))}</dd></div>
-      <div><dt>Planeta natal</dt><dd>${escapar(origem(a))}</dd></div>
-      <div class="wide"><dt>Corpo</dt><dd>${escapar(a.corpo)}</dd></div>
-      <div class="wide"><dt>Estreia</dt><dd>${escapar(nomeSerie(a.estreia))}</dd></div>
-    </dl>
-    <h3>Poderes</h3>
-    ${lista(a.poderes, "list--power")}
-    <h3>Fraquezas</h3>
-    ${lista(a.fraquezas, "list--weak")}`;
+    <div class="info">
+      <div class="info__top">
+        <span class="info__code">${a.codigo}</span>
+        <span class="info__tag">${escapar(serieCurta(a.estreia))}</span>
+        <button type="button" class="close" id="fechar" aria-label="Fechar ficha">✕</button>
+      </div>
+      <h2 id="ficha-nome">${escapar(nomeExibido(a))}</h2>
+      <p class="info__orig">${original}</p>
+      <p class="info__desc">${escapar(a.descricao)}</p>
+      <dl class="facts">
+        <div><dt>Espécie</dt><dd>${escapar(especie(a))}</dd></div>
+        <div><dt>Planeta natal</dt><dd>${escapar(origem(a))}</dd></div>
+        <div class="wide"><dt>Corpo</dt><dd>${escapar(a.corpo)}</dd></div>
+        <div class="wide"><dt>Estreia</dt><dd>${escapar(nomeSerie(a.estreia))}</dd></div>
+      </dl>
+      <h3>Poderes</h3>
+      ${pills(a.poderes, "")}
+      <h3 class="weak">Fraquezas</h3>
+      ${pills(a.fraquezas, "pills--weak")}
+      <div class="info__nav">
+        <button type="button" class="btn btn--ghost" id="ficha-ant" aria-label="Alien anterior: ${escapar(nomeExibido(anterior))}"><span>‹ ${escapar(nomeExibido(anterior))}</span></button>
+        <button type="button" class="btn btn--ghost" id="ficha-prox" aria-label="Próximo alien: ${escapar(nomeExibido(proximo))}"><span>${escapar(nomeExibido(proximo))} ›</span></button>
+      </div>
+    </div>`;
 
+  ficha.querySelector(".stage img")?.addEventListener("error", (e) => e.target.remove(), { once: true });
   $("#fechar").addEventListener("click", fecharFicha);
-  if (!ficha.open) ficha.showModal();
+  $("#ficha-ant").addEventListener("click", () => navegarFicha(-1));
+  $("#ficha-prox").addEventListener("click", () => navegarFicha(1));
+  ficha.querySelector(".info").scrollTop = 0;
+  if (!ficha.open) { ficha.showModal(); som.abrir(); }
   $("#fechar").focus();
 }
 
 function fecharFicha() {
   $("#ficha").close();
+}
+
+/* ---------- Partículas de fundo ---------- */
+function iniciarParticulas() {
+  const canvas = $("#fx");
+  const ctx = canvas.getContext("2d");
+  let w, h, dpr, pontos = [];
+  let mx = 0.5, my = 0.5;
+
+  function redimensionar() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = canvas.width = innerWidth * dpr;
+    h = canvas.height = innerHeight * dpr;
+    const qtd = Math.round(Math.min(90, (innerWidth * innerHeight) / 16000));
+    pontos = Array.from({ length: qtd }, () => ({
+      x: Math.random() * w, y: Math.random() * h,
+      r: (Math.random() * 1.8 + 0.6) * dpr,
+      v: (Math.random() * 0.35 + 0.1) * dpr,
+      z: Math.random() * 0.8 + 0.2,
+      fase: Math.random() * Math.PI * 2,
+    }));
+  }
+
+  function desenhar(t = 0) {
+    ctx.clearRect(0, 0, w, h);
+    const ox = (mx - 0.5) * 30 * dpr;
+    const oy = (my - 0.5) * 30 * dpr;
+    for (const p of pontos) {
+      if (!reduzMovimento) {
+        p.y -= p.v;
+        if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+      }
+      const x = p.x + ox * p.z;
+      const y = p.y + oy * p.z;
+      const brilho = 0.35 + 0.35 * Math.sin(t / 900 + p.fase);
+      ctx.beginPath();
+      ctx.fillStyle = `rgba(110, 255, 60, ${brilho * p.z})`;
+      ctx.shadowColor = "rgba(91, 255, 46, .9)";
+      ctx.shadowBlur = 8 * dpr;
+      ctx.arc(x, y, p.r * p.z, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    if (!reduzMovimento && !document.hidden) requestAnimationFrame(desenhar);
+  }
+
+  redimensionar();
+  addEventListener("resize", redimensionar);
+  addEventListener("pointermove", (e) => { mx = e.clientX / innerWidth; my = e.clientY / innerHeight; });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && !reduzMovimento) requestAnimationFrame(desenhar); });
+  requestAnimationFrame(desenhar);
 }
 
 iniciar();

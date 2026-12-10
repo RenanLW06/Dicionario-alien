@@ -4,51 +4,101 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dicionário Alien</title>
-  <meta name="description" content="Enciclopédia de fã com os aliens do Omnitrix: espécie, planeta, poderes e fraquezas.">
+  <meta name="description" content="Gire o Omnitrix e descubra cada alien: espécie, planeta natal, poderes e fraquezas.">
+  <meta name="theme-color" content="#040705">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#verbetes">Pular para os verbetes</a>
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <a class="skip" href="#arquivo">Pular para o arquivo de aliens</a>
 
-  <header class="masthead">
-    <div class="masthead__inner">
-      <p class="eyebrow">Arquivo de xenobiologia · fã-projeto</p>
-      <h1 class="title">Dicionário<br><span>Alien</span></h1>
-      <p class="lede">Cada forma do Omnitrix catalogada: espécie, planeta natal, poderes e fraquezas.</p>
-    </div>
-    <dl class="stats" id="stats" aria-label="Resumo do arquivo"></dl>
+  <header class="topbar">
+    <a class="brand" href="#topo" aria-label="Dicionário Alien, início">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>Dicionário <b>Alien</b></span>
+    </a>
+    <nav class="topbar__nav" aria-label="Seções">
+      <a href="#omnitrix">Omnitrix</a>
+      <a href="#arquivo">Arquivo</a>
+    </nav>
+    <button type="button" class="sound" id="som" aria-pressed="false" title="Ligar ou desligar os efeitos sonoros">
+      <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="sound__label">Som</span>
+    </button>
   </header>
 
-  <main class="layout">
-    <aside class="controls" aria-label="Busca e filtros">
-      <label class="field">
-        <span class="field__label">Buscar</span>
-        <input id="busca" type="search" placeholder="Nome, espécie ou planeta" autocomplete="off">
+  <section class="hero" id="topo">
+    <div class="hero__copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Banco de DNA alienígena · fã-projeto</p>
+      <h1 class="title"><span class="title__a">Dicionário</span><span class="title__b" data-text="Alien">Alien</span></h1>
+      <p class="lede">Gire o Omnitrix, escolha uma forma e aperte <strong>Transformar</strong>. Cada alien tem espécie, planeta natal, poderes e fraquezas catalogados.</p>
+      <dl class="stats" id="stats" aria-label="Resumo do banco de DNA"></dl>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#omnitrix">Ativar o Omnitrix</a>
+        <a class="btn btn--ghost" href="#arquivo">Explorar o arquivo</a>
+      </div>
+    </div>
+
+    <div class="omni" id="omnitrix" role="group" aria-roledescription="seletor" aria-label="Omnitrix: escolha um alien">
+      <div class="omni__device" id="dial" tabindex="0" aria-describedby="dial-ajuda">
+        <div class="omni__glow" aria-hidden="true"></div>
+        <div class="omni__ring" id="anel" aria-hidden="true"></div>
+        <div class="omni__notch" aria-hidden="true"></div>
+        <button type="button" class="omni__face" id="face" aria-label="Transformar">
+          <span class="omni__hourglass" aria-hidden="true"></span>
+          <span class="omni__holo" id="holo" aria-hidden="true"></span>
+          <span class="omni__sweep" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="sr-only" id="dial-ajuda">Use as setas do teclado, a roda do mouse ou arraste o anel para trocar de alien. Enter transforma.</p>
+
+      <div class="omni__controls">
+        <button type="button" class="round" id="anterior" aria-label="Alien anterior">‹</button>
+        <div class="readout" aria-live="polite">
+          <span class="readout__code" id="ro-codigo"></span>
+          <strong class="readout__name" id="ro-nome"></strong>
+          <span class="readout__sub" id="ro-sub"></span>
+        </div>
+        <button type="button" class="round" id="proximo" aria-label="Próximo alien">›</button>
+      </div>
+      <div class="omni__actions">
+        <button type="button" class="btn btn--primary btn--big" id="transformar">Transformar!</button>
+        <button type="button" class="btn btn--ghost" id="aleatorio">Aleatório</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="archive" id="arquivo">
+    <div class="archive__head">
+      <h2 class="section-title">Arquivo de DNA</h2>
+      <p class="section-sub">Passe o mouse sobre uma silhueta para escanear o DNA. Clique para transformar.</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <label class="search">
+        <span class="sr-only">Buscar alien</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="busca" type="search" placeholder="Buscar por nome, espécie ou planeta" autocomplete="off">
       </label>
+      <div class="chips" id="filtro-series" role="group" aria-label="Filtrar por série de estreia"></div>
+      <p class="count" id="contagem" aria-live="polite"></p>
+    </div>
 
-      <fieldset class="field">
-        <legend class="field__label">Série de estreia</legend>
-        <div class="chips" id="filtro-series"></div>
-      </fieldset>
-
-      <nav class="letters" id="letras" aria-label="Ir para a letra"></nav>
-    </aside>
-
-    <section class="entries" id="verbetes" aria-live="polite">
-      <p class="result-count" id="contagem"></p>
-      <div id="lista"></div>
-    </section>
+    <div class="grid" id="grade"></div>
   </main>
 
   <dialog class="sheet" id="ficha" aria-labelledby="ficha-nome">
-    <div class="sheet__body" id="ficha-conteudo"></div>
+    <div class="sheet__inner" id="ficha-conteudo"></div>
   </dialog>
 
+  <div class="flash" id="flash" aria-hidden="true"></div>
+
   <footer class="footer">
-    <p>Projeto de fã sem fins lucrativos. Ben 10 e seus personagens pertencem aos respectivos detentores de direitos.</p>
+    <p>Projeto de fã sem fins lucrativos. Ben 10, seus personagens e as imagens pertencem aos respectivos detentores de direitos. Imagens: <a href="https://ben10.fandom.com/" target="_blank" rel="noopener">Ben 10 Fandom Wiki</a>.</p>
   </footer>
 
   <script src="js/app.js" defer></script>
