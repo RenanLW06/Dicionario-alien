@@ -77,15 +77,10 @@ a { color: var(--omni); }
 .brand b { color: var(--omni); font-weight: 400; text-shadow: var(--glow); }
 .brand__mark {
   width: 30px; height: 30px; border-radius: 50%;
-  background: radial-gradient(circle, var(--omni) 0 45%, var(--omni-deep) 46% 58%, #111 59%);
   box-shadow: var(--glow);
-  position: relative;
+  transition: transform .5s var(--spring);
 }
-.brand__mark::after {
-  content: ""; position: absolute; inset: 7px;
-  background: var(--omni-ink);
-  clip-path: polygon(0 0, 100% 0, 58% 50%, 100% 100%, 0 100%, 42% 50%);
-}
+.brand:hover .brand__mark { transform: rotate(180deg); }
 .topbar__nav { margin-left: auto; display: flex; gap: var(--s5); }
 .topbar__nav a { color: var(--muted); text-decoration: none; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: 14px; transition: color .2s; }
 .topbar__nav a:hover { color: var(--omni); }
