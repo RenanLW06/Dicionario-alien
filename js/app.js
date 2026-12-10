@@ -2,8 +2,8 @@
    Dicionário Alien — Omnitrix interativo
    ========================================================= */
 const estado = {
-  aliens: [], series: [], lista: [],
-  busca: "", serie: "todas",
+  aliens: [], series: [], ranks: [], lista: [],
+  busca: "", serie: "todas", visao: "ranking",
   indice: 0, giro: 0, atual: null,
 };
 
@@ -18,6 +18,8 @@ const origem = (a) => a.planeta ?? a.origem ?? "Planeta desconhecido";
 const escapar = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const nomeSerie = (id) => estado.series.find((s) => s.id === id)?.nome ?? id;
 const serieCurta = (id) => nomeSerie(id).replace("Ben 10: ", "");
+const rankDe = (a) => estado.ranks.find((r) => r.id === a.rank);
+const ordemRank = (a) => estado.ranks.findIndex((r) => r.id === a.rank);
 
 /* ---------- Som (sintetizado, desligado por padrão) ---------- */
 const som = {
@@ -53,6 +55,7 @@ async function iniciar() {
       .map((a, i) => ({ ...a, codigo: "SP-" + String(i + 1).padStart(3, "0") }))
       .sort((a, b) => nomeExibido(a).localeCompare(nomeExibido(b), "pt-BR"));
     estado.series = dados.series;
+    estado.ranks = dados.ranks;
   } catch {
     $("#grade").innerHTML = `<p class="empty"><strong>Falha ao carregar o DNA</strong>Abra o site por um servidor local (veja o README).</p>`;
     return;
@@ -61,6 +64,7 @@ async function iniciar() {
   if (!ponteiroFino) $(".section-sub").textContent = "Toque em um alien para transformar. As cores aparecem conforme você rola.";
   renderStats();
   renderFiltros();
+  ligarVisao();
   ligarSom();
   ligarOmnitrix();
   aplicarFiltros();
@@ -134,6 +138,9 @@ function aplicarFiltros() {
     if (!termo) return true;
     return [a.nome, a.nomeBR, a.especie, a.planeta].some((c) => normalizar(c).includes(termo));
   });
+  if (estado.visao === "ranking") {
+    estado.lista.sort((a, b) => ordemRank(a) - ordemRank(b) || nomeExibido(a).localeCompare(nomeExibido(b), "pt-BR"));
+  }
   renderGrade();
   montarAnel();
 }
@@ -154,12 +161,39 @@ function renderGrade() {
     return;
   }
 
-  grade.innerHTML = lista.map((a, i) => `
-    <button type="button" class="card" data-id="${a.id}" style="--c:${a.cor}; animation-delay:${Math.min(i * 30, 600)}ms" aria-label="${escapar(nomeExibido(a))}, ${escapar(serieCurta(a.estreia))}">
+  if (estado.visao === "ranking") {
+    let i = 0;
+    grade.innerHTML = estado.ranks.map((r) => {
+      const membros = lista.filter((a) => a.rank === r.id);
+      if (!membros.length) return "";
+      const topo = r.id === "X";
+      return `
+      <section class="tier${topo ? " tier--x" : ""}" style="--t:${r.cor}" aria-labelledby="tier-${r.id}">
+        ${topo ? '<span class="tier__stars" aria-hidden="true"></span>' : ""}
+        <header class="tier__label">
+          <span class="tier__letter" id="tier-${r.id}" aria-label="${escapar(r.nome)}">${escapar(r.id)}</span>
+          <span class="tier__title">${escapar(r.titulo)}</span>
+          <span class="tier__desc">${escapar(r.descricao)}</span>
+          <span class="tier__count">${membros.length} ${membros.length === 1 ? "alien" : "aliens"}</span>
+        </header>
+        <div class="grid${topo ? " grid--x" : ""}">${membros.map((a) => cartao(a, i++)).join("")}</div>
+      </section>`;
+    }).join("");
+  } else {
+    grade.innerHTML = `<div class="grid">${lista.map((a, i) => cartao(a, i)).join("")}</div>`;
+  }
+  ligarCartoes(grade);
+}
+
+function cartao(a, i) {
+  const r = rankDe(a);
+  return `
+    <button type="button" class="card${a.rank === "X" ? " card--x" : ""}" data-id="${a.id}" style="--c:${a.cor}; --t:${r?.cor ?? "var(--omni)"}; animation-delay:${Math.min(i * 30, 600)}ms" aria-label="${escapar(nomeExibido(a))}, ${escapar(r?.nome ?? "")}, ${escapar(serieCurta(a.estreia))}">
       <span class="card__media${a.imagem ? "" : " no-img"}">
         ${imagem(a)}
         <span class="card__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
         <span class="card__scan" aria-hidden="true"></span>
+        ${r ? `<span class="card__rank" aria-hidden="true">${escapar(r.id)}</span>` : ""}
       </span>
       <span class="card__body" aria-hidden="true">
         <span class="card__code">${a.codigo}</span>
@@ -167,8 +201,22 @@ function renderGrade() {
         <span class="card__orig">${a.nomeBR && a.nomeBR !== a.nome ? escapar(a.nome) + " · " : ""}${escapar(especie(a))}</span>
         <span class="card__tag">${escapar(serieCurta(a.estreia))}</span>
       </span>
-    </button>`).join("");
+    </button>`;
+}
 
+function ligarVisao() {
+  const box = $("#visao");
+  box.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-visao]");
+    if (!btn || btn.dataset.visao === estado.visao) return;
+    estado.visao = btn.dataset.visao;
+    box.querySelectorAll("[data-visao]").forEach((b) => b.setAttribute("aria-pressed", b === btn));
+    som.clique();
+    aplicarFiltros();
+  });
+}
+
+function ligarCartoes(grade) {
   grade.querySelectorAll(".card__media img").forEach((img) =>
     img.addEventListener("error", () => { img.parentElement.classList.add("no-img"); img.remove(); }, { once: true })
   );
@@ -266,7 +314,7 @@ function atualizarMostrador() {
   face.setAttribute("aria-label", `Transformar em ${nomeExibido(a)}`);
   $("#ro-codigo").textContent = `${a.codigo} · ${String(estado.indice + 1).padStart(2, "0")}/${String(estado.lista.length).padStart(2, "0")}`;
   $("#ro-nome").textContent = nomeExibido(a);
-  $("#ro-sub").textContent = `${a.nomeBR && a.nomeBR !== a.nome ? a.nome + " · " : ""}${serieCurta(a.estreia)}`;
+  $("#ro-sub").textContent = `${rankDe(a)?.nome ?? ""} · ${a.nomeBR && a.nomeBR !== a.nome ? a.nome + " · " : ""}${serieCurta(a.estreia)}`;
 }
 
 function ligarOmnitrix() {
@@ -400,6 +448,7 @@ function mostrarFicha(a) {
     <div class="info">
       <div class="info__top">
         <span class="info__code">${a.codigo}</span>
+        ${rankDe(a) ? `<span class="info__rank" style="--t:${rankDe(a).cor}">${escapar(rankDe(a).nome)}</span>` : ""}
         <span class="info__tag">${escapar(serieCurta(a.estreia))}</span>
         <button type="button" class="close" id="fechar" aria-label="Fechar ficha">✕</button>
       </div>
@@ -411,6 +460,7 @@ function mostrarFicha(a) {
         <div><dt>Planeta natal</dt><dd>${escapar(origem(a))}</dd></div>
         <div class="wide"><dt>Corpo</dt><dd>${escapar(a.corpo)}</dd></div>
         <div class="wide"><dt>Estreia</dt><dd>${escapar(nomeSerie(a.estreia))}</dd></div>
+        ${rankDe(a) ? `<div class="wide fact--rank" style="--t:${rankDe(a).cor}"><dt>Ranking de poder</dt><dd><b>${escapar(rankDe(a).id)}</b> ${escapar(rankDe(a).titulo)} — ${escapar(rankDe(a).descricao)}</dd></div>` : ""}
       </dl>
       <h3>Poderes</h3>
       ${pills(a.poderes, "")}
