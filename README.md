@@ -1,6 +1,6 @@
 # Dicionário Alien
 
-Enciclopédia de fã com os aliens do Omnitrix (Ben 10): espécie, planeta natal, corpo, poderes, fraquezas e série de estreia.
+Enciclopédia de fã com os aliens do Omnitrix (Ben 10, Força Alienígena, Supremacia Alienígena e Omniverse): espécie, planeta natal, corpo, poderes, fraquezas e série de estreia.
 
 Site estático em HTML, CSS e JavaScript puros, sem dependências.
 
@@ -43,7 +43,7 @@ A base é própria. As APIs públicas de Ben 10 que existiam saíram do ar quand
 
 - `nomeBR` é `null` quando o nome da dublagem brasileira ainda não foi confirmado; nesse caso o site mostra o nome original.
 - `estreia` aponta para um `id` da lista `series`.
-- `planeta` pode ser `null` (ex.: Way Big, cuja espécie nasce em tempestades cósmicas).
+- `planeta` é `null` quando o planeta natal não é conhecido. O campo opcional `origem` explica casos especiais (ex.: Way Big, cuja espécie nasce em tempestades cósmicas); sem ele, o site mostra "Planeta desconhecido".
 
 Para adicionar um alien, inclua um objeto novo em `aliens` seguindo o formato acima.
 

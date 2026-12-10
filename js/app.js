@@ -3,6 +3,7 @@ const estado = { aliens: [], series: [], busca: "", serie: "todas" };
 const $ = (sel) => document.querySelector(sel);
 const normalizar = (t) => (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const nomeExibido = (a) => a.nomeBR || a.nome;
+const origem = (a) => a.planeta ?? a.origem ?? "Planeta desconhecido";
 const escapar = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 async function iniciar() {
@@ -103,7 +104,7 @@ function verbete(a, atraso) {
     <button type="button" class="entry" data-id="${a.id}" style="--c:${a.cor}; animation-delay:${Math.min(atraso, 400)}ms">
       <span>
         <span class="entry__name">${escapar(nomeExibido(a))}</span>
-        <span class="entry__alt">${escapar(a.especie)} · ${escapar(a.planeta ?? "origem cósmica")}${original}</span>
+        <span class="entry__alt">${escapar(a.especie)} · ${escapar(origem(a))}${original}</span>
       </span>
       <span class="entry__meta">
         <span class="entry__code">${a.codigo}</span>
@@ -138,7 +139,7 @@ function abrirFicha(a) {
     <p class="sheet__desc">${escapar(a.descricao)}</p>
     <dl class="facts">
       <div><dt>Espécie</dt><dd>${escapar(a.especie)}</dd></div>
-      <div><dt>Planeta natal</dt><dd>${escapar(a.planeta ?? "Nasce em tempestades cósmicas")}</dd></div>
+      <div><dt>Planeta natal</dt><dd>${escapar(origem(a))}</dd></div>
       <div class="wide"><dt>Corpo</dt><dd>${escapar(a.corpo)}</dd></div>
       <div class="wide"><dt>Estreia</dt><dd>${escapar(nomeSerie(a.estreia))}</dd></div>
     </dl>

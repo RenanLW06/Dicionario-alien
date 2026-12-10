@@ -1,8 +1,26 @@
 {
   "versao": 1,
   "series": [
-    { "id": "classico", "nome": "Ben 10", "ano": 2005 },
-    { "id": "forca-alienigena", "nome": "Ben 10: Força Alienígena", "ano": 2008 }
+    {
+      "id": "classico",
+      "nome": "Ben 10",
+      "ano": 2005
+    },
+    {
+      "id": "forca-alienigena",
+      "nome": "Ben 10: Força Alienígena",
+      "ano": 2008
+    },
+    {
+      "id": "supremacia",
+      "nome": "Ben 10: Supremacia Alienígena",
+      "ano": 2010
+    },
+    {
+      "id": "omniverse",
+      "nome": "Ben 10: Omniverse",
+      "ano": 2012
+    }
   ],
   "aliens": [
     {
@@ -13,8 +31,17 @@
       "planeta": "Pyros",
       "corpo": "Humanoide feito de rocha magmática, envolto em chamas.",
       "descricao": "Um dos primeiros aliens usados por Ben. Controla o fogo e o calor com precisão, sendo ideal tanto para ataque quanto para derreter obstáculos.",
-      "poderes": ["Piroquinese", "Geração de calor", "Bolas de fogo", "Voo usando jatos de fogo", "Imunidade a calor"],
-      "fraquezas": ["Água", "Frio intenso"],
+      "poderes": [
+        "Piroquinese",
+        "Geração de calor",
+        "Bolas de fogo",
+        "Voo usando jatos de fogo",
+        "Imunidade a calor"
+      ],
+      "fraquezas": [
+        "Água",
+        "Frio intenso"
+      ],
       "estreia": "classico",
       "cor": "#ff6a2b"
     },
@@ -26,8 +53,17 @@
       "planeta": "Vulpin",
       "corpo": "Quadrúpede de pelagem laranja, sem olhos, com guelras no pescoço.",
       "descricao": "Não enxerga, mas percebe o ambiente pelas guelras, que funcionam como um sonar. Ágil e feroz, é ótimo para rastrear e caçar.",
-      "poderes": ["Olfato e audição aguçados", "Percepção do ambiente pelas guelras", "Agilidade", "Garras e dentes afiados", "Grandes saltos"],
-      "fraquezas": ["Não enxerga", "Não consegue falar"],
+      "poderes": [
+        "Olfato e audição aguçados",
+        "Percepção do ambiente pelas guelras",
+        "Agilidade",
+        "Garras e dentes afiados",
+        "Grandes saltos"
+      ],
+      "fraquezas": [
+        "Não enxerga",
+        "Não consegue falar"
+      ],
       "estreia": "classico",
       "cor": "#e8892c"
     },
@@ -39,8 +75,15 @@
       "planeta": "Petropia",
       "corpo": "Humanoide de cristal verde, quase indestrutível.",
       "descricao": "Seu corpo de cristal resiste a impactos e reflete feixes de energia. Pode moldar cristais em lâminas, escudos e projéteis.",
-      "poderes": ["Manipulação de cristais", "Corpo extremamente resistente", "Disparo de estilhaços", "Reflexão de lasers"],
-      "fraquezas": ["Vibrações sonoras de alta frequência"],
+      "poderes": [
+        "Manipulação de cristais",
+        "Corpo extremamente resistente",
+        "Disparo de estilhaços",
+        "Reflexão de lasers"
+      ],
+      "fraquezas": [
+        "Vibrações sonoras de alta frequência"
+      ],
       "estreia": "classico",
       "cor": "#3fd9a0"
     },
@@ -52,8 +95,16 @@
       "planeta": "Kinet",
       "corpo": "Réptil bípede com viseira e bolas nos pés no lugar de dedos.",
       "descricao": "Um dos seres mais rápidos do universo. Usa a velocidade para correr sobre a água, subir paredes e criar redemoinhos.",
-      "poderes": ["Supervelocidade", "Reflexos acelerados", "Corrida em paredes e na água", "Criação de tornados"],
-      "fraquezas": ["Superfícies sem atrito", "Pouca força física"],
+      "poderes": [
+        "Supervelocidade",
+        "Reflexos acelerados",
+        "Corrida em paredes e na água",
+        "Criação de tornados"
+      ],
+      "fraquezas": [
+        "Superfícies sem atrito",
+        "Pouca força física"
+      ],
       "estreia": "classico",
       "cor": "#3a8dff"
     },
@@ -65,8 +116,15 @@
       "planeta": "Galvan Prime",
       "corpo": "Anfíbio minúsculo de pele cinza e olhos grandes.",
       "descricao": "Pequeno no tamanho e gigante no intelecto. Entende máquinas complexas em segundos e passa por lugares onde ninguém mais cabe.",
-      "poderes": ["Inteligência extraordinária", "Tamanho minúsculo", "Agilidade", "Pele aderente"],
-      "fraquezas": ["Fisicamente frágil"],
+      "poderes": [
+        "Inteligência extraordinária",
+        "Tamanho minúsculo",
+        "Agilidade",
+        "Pele aderente"
+      ],
+      "fraquezas": [
+        "Fisicamente frágil"
+      ],
       "estreia": "classico",
       "cor": "#9aa3ad"
     },
@@ -78,8 +136,16 @@
       "planeta": "Khoros",
       "corpo": "Humanoide vermelho com quatro braços e quatro olhos, com mais de 3 metros.",
       "descricao": "Pura força bruta. Levanta toneladas e gera ondas de choque batendo as quatro mãos ao mesmo tempo.",
-      "poderes": ["Superforça", "Resistência", "Ondas de choque com palmas", "Grandes saltos"],
-      "fraquezas": ["Alvo grande", "Pouca agilidade"],
+      "poderes": [
+        "Superforça",
+        "Resistência",
+        "Ondas de choque com palmas",
+        "Grandes saltos"
+      ],
+      "fraquezas": [
+        "Alvo grande",
+        "Pouca agilidade"
+      ],
       "estreia": "classico",
       "cor": "#e23b3b"
     },
@@ -91,8 +157,16 @@
       "planeta": "Lepidopterra",
       "corpo": "Inseto voador com quatro asas e olhos em hastes.",
       "descricao": "Voa com facilidade e dispara gosma pegajosa e gases fedorentos para imobilizar e afastar inimigos.",
-      "poderes": ["Voo", "Disparo de gosma", "Gás malcheiroso", "Ferrão na cauda"],
-      "fraquezas": ["Asas frágeis", "Asas molhadas ou grudadas impedem o voo"],
+      "poderes": [
+        "Voo",
+        "Disparo de gosma",
+        "Gás malcheiroso",
+        "Ferrão na cauda"
+      ],
+      "fraquezas": [
+        "Asas frágeis",
+        "Asas molhadas ou grudadas impedem o voo"
+      ],
       "estreia": "classico",
       "cor": "#a8d93b"
     },
@@ -104,8 +178,15 @@
       "planeta": "Piscciss",
       "corpo": "Criatura marinha de pele clara com mandíbula enorme e cauda de peixe.",
       "descricao": "Domina o fundo do mar: nada em alta velocidade, enxerga no escuro e morde com força suficiente para rasgar metal.",
-      "poderes": ["Respiração subaquática", "Natação veloz", "Mordida poderosa", "Visão no escuro"],
-      "fraquezas": ["Desidrata rapidamente fora da água"],
+      "poderes": [
+        "Respiração subaquática",
+        "Natação veloz",
+        "Mordida poderosa",
+        "Visão no escuro"
+      ],
+      "fraquezas": [
+        "Desidrata rapidamente fora da água"
+      ],
       "estreia": "classico",
       "cor": "#2fb3c8"
     },
@@ -117,8 +198,15 @@
       "planeta": "Galvan B",
       "corpo": "Ser tecnorgânico preto com linhas verdes e um único olho.",
       "descricao": "Funde-se com qualquer máquina e a aprimora. Um carro comum vira um veículo de corrida, e uma arma simples vira um canhão.",
-      "poderes": ["Fusão com tecnologia", "Aprimoramento de máquinas", "Corpo maleável", "Disparo de energia"],
-      "fraquezas": ["Pouco útil sem tecnologia por perto"],
+      "poderes": [
+        "Fusão com tecnologia",
+        "Aprimoramento de máquinas",
+        "Corpo maleável",
+        "Disparo de energia"
+      ],
+      "fraquezas": [
+        "Pouco útil sem tecnologia por perto"
+      ],
       "estreia": "classico",
       "cor": "#2ee86b"
     },
@@ -130,8 +218,15 @@
       "planeta": "Anur Phaetos",
       "corpo": "Ser fantasmagórico de pele pálida e um olho só.",
       "descricao": "Fica invisível e atravessa paredes. Sua consciência acabou se libertando do Omnitrix, tornando-se um vilão da série.",
-      "poderes": ["Invisibilidade", "Intangibilidade", "Possessão", "Flutuação"],
-      "fraquezas": ["Luz do sol"],
+      "poderes": [
+        "Invisibilidade",
+        "Intangibilidade",
+        "Possessão",
+        "Flutuação"
+      ],
+      "fraquezas": [
+        "Luz do sol"
+      ],
       "estreia": "classico",
       "cor": "#8e7ccf"
     },
@@ -143,8 +238,15 @@
       "planeta": "Arburia",
       "corpo": "Corpanzil arredondado com placas de carapaça que se fecham numa esfera.",
       "descricao": "Enrola-se numa bola blindada e rola em alta velocidade, derrubando tudo pelo caminho e ricocheteando nas superfícies.",
-      "poderes": ["Forma de esfera blindada", "Rolagem em alta velocidade", "Resistência", "Ricochete"],
-      "fraquezas": ["Difícil de controlar e parar"],
+      "poderes": [
+        "Forma de esfera blindada",
+        "Rolagem em alta velocidade",
+        "Resistência",
+        "Ricochete"
+      ],
+      "fraquezas": [
+        "Difícil de controlar e parar"
+      ],
       "estreia": "classico",
       "cor": "#e0c23a"
     },
@@ -156,8 +258,15 @@
       "planeta": "Flors Verdance",
       "corpo": "Planta humanoide verde com um olho e sementes nas costas.",
       "descricao": "Estica os membros como cipós, enraíza-se no chão e lança sementes explosivas.",
-      "poderes": ["Elasticidade", "Sementes explosivas", "Regeneração", "Movimento pelo subsolo"],
-      "fraquezas": ["Fogo"],
+      "poderes": [
+        "Elasticidade",
+        "Sementes explosivas",
+        "Regeneração",
+        "Movimento pelo subsolo"
+      ],
+      "fraquezas": [
+        "Fogo"
+      ],
       "estreia": "classico",
       "cor": "#4caf50"
     },
@@ -169,8 +278,15 @@
       "planeta": "Peptos XI",
       "corpo": "Pequeno ser verde com língua longa e estômago enorme.",
       "descricao": "Come praticamente qualquer coisa, até metal, e cospe de volta como bolas de energia explosivas.",
-      "poderes": ["Digestão de quase qualquer matéria", "Disparo de energia", "Língua extensível"],
-      "fraquezas": ["Fisicamente fraco", "Alguns materiais são indigestos"],
+      "poderes": [
+        "Digestão de quase qualquer matéria",
+        "Disparo de energia",
+        "Língua extensível"
+      ],
+      "fraquezas": [
+        "Fisicamente fraco",
+        "Alguns materiais são indigestos"
+      ],
       "estreia": "classico",
       "cor": "#6ccf3f"
     },
@@ -182,8 +298,14 @@
       "planeta": "Hathor",
       "corpo": "Pequeno humanoide branco e preto.",
       "descricao": "Cria cópias de si mesmo, mas todos os clones compartilham a mesma mente e a mesma dor.",
-      "poderes": ["Autoduplicação", "Agilidade"],
-      "fraquezas": ["Dor compartilhada entre os clones", "Cada clone é fisicamente fraco"],
+      "poderes": [
+        "Autoduplicação",
+        "Agilidade"
+      ],
+      "fraquezas": [
+        "Dor compartilhada entre os clones",
+        "Cada clone é fisicamente fraco"
+      ],
       "estreia": "classico",
       "cor": "#d8d8d8"
     },
@@ -195,10 +317,18 @@
       "planeta": null,
       "corpo": "Humanoide gigantesco vermelho e branco com uma crista na cabeça.",
       "descricao": "Os To'kustar nascem de tempestades cósmicas. Do tamanho de um prédio, Way Big é um dos aliens mais poderosos do Omnitrix.",
-      "poderes": ["Tamanho colossal", "Superforça", "Raio cósmico", "Resistência extrema"],
-      "fraquezas": ["Tamanho dificulta ações em espaços pequenos"],
+      "poderes": [
+        "Tamanho colossal",
+        "Superforça",
+        "Raio cósmico",
+        "Resistência extrema"
+      ],
+      "fraquezas": [
+        "Tamanho dificulta ações em espaços pequenos"
+      ],
       "estreia": "classico",
-      "cor": "#c9302c"
+      "cor": "#c9302c",
+      "origem": "Nasce em tempestades cósmicas"
     },
     {
       "id": "swampfire",
@@ -208,8 +338,15 @@
       "planeta": "Methanos",
       "corpo": "Ser vegetal com corpo verde e cabeça em forma de bulbo.",
       "descricao": "Libera metano pelo corpo e o incendeia. Por ser planta, regenera partes do corpo e controla vegetação.",
-      "poderes": ["Pirocinese com metano", "Regeneração", "Controle de plantas", "Sementes explosivas"],
-      "fraquezas": ["Frio intenso"],
+      "poderes": [
+        "Pirocinese com metano",
+        "Regeneração",
+        "Controle de plantas",
+        "Sementes explosivas"
+      ],
+      "fraquezas": [
+        "Frio intenso"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#5fa83a"
     },
@@ -221,8 +358,15 @@
       "planeta": "Terradino",
       "corpo": "Dinossauro humanoide com placas nas costas, capaz de crescer ainda mais.",
       "descricao": "Força descomunal e couro resistente. Pode aumentar de tamanho, ganhando placas ósseas e uma cauda com espinhos.",
-      "poderes": ["Superforça", "Aumento de tamanho", "Couro resistente", "Cauda com espinhos"],
-      "fraquezas": ["Lento"],
+      "poderes": [
+        "Superforça",
+        "Aumento de tamanho",
+        "Couro resistente",
+        "Cauda com espinhos"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#b07a4a"
     },
@@ -234,8 +378,16 @@
       "planeta": "Kylmyys",
       "corpo": "Ser semelhante a uma mariposa azul, com asas que viram um manto.",
       "descricao": "Congela tudo com seu sopro, fica intangível e invisível, e voa com facilidade, inclusive no espaço.",
-      "poderes": ["Sopro congelante", "Intangibilidade", "Invisibilidade", "Voo", "Sobrevive no espaço"],
-      "fraquezas": ["Calor intenso"],
+      "poderes": [
+        "Sopro congelante",
+        "Intangibilidade",
+        "Invisibilidade",
+        "Voo",
+        "Sobrevive no espaço"
+      ],
+      "fraquezas": [
+        "Calor intenso"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#5fc4ff"
     },
@@ -247,8 +399,15 @@
       "planeta": "Aeropela",
       "corpo": "Ser vermelho semelhante a uma arraia, com asas largas.",
       "descricao": "Voa em velocidades altíssimas, tanto no ar quanto debaixo da água, e dispara rajadas neurais.",
-      "poderes": ["Voo em alta velocidade", "Natação veloz", "Rajadas neurais", "Ferrão na cauda"],
-      "fraquezas": ["Pouca resistência física"],
+      "poderes": [
+        "Voo em alta velocidade",
+        "Natação veloz",
+        "Rajadas neurais",
+        "Ferrão na cauda"
+      ],
+      "fraquezas": [
+        "Pouca resistência física"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#e8435a"
     },
@@ -260,8 +419,15 @@
       "planeta": "Sonorosia",
       "corpo": "Pequeno ser branco que vive dentro de um traje com alto-falantes.",
       "descricao": "Emite gritos sônicos devastadores e cria cópias de si mesmo para amplificar o ataque.",
-      "poderes": ["Gritos sônicos", "Autoduplicação", "Ecolocalização"],
-      "fraquezas": ["Traje frágil", "Não consegue voar"],
+      "poderes": [
+        "Gritos sônicos",
+        "Autoduplicação",
+        "Ecolocalização"
+      ],
+      "fraquezas": [
+        "Traje frágil",
+        "Não consegue voar"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#f0f0f0"
     },
@@ -273,8 +439,15 @@
       "planeta": "Encephalonus IV",
       "corpo": "Crustáceo com um enorme cérebro exposto sob a carapaça.",
       "descricao": "Genial como Massa Cinzenta, mas com poder de ataque: controla eletricidade e cria campos de força.",
-      "poderes": ["Inteligência extraordinária", "Eletrocinese", "Campos de força", "Pinças fortes"],
-      "fraquezas": ["Pouca agilidade"],
+      "poderes": [
+        "Inteligência extraordinária",
+        "Eletrocinese",
+        "Campos de força",
+        "Pinças fortes"
+      ],
+      "fraquezas": [
+        "Pouca agilidade"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#d98a3a"
     },
@@ -286,8 +459,15 @@
       "planeta": "Aranhaschimmia",
       "corpo": "Macaco azul com quatro braços, seis olhos e cauda que dispara teias.",
       "descricao": "Extremamente ágil, sobe por qualquer superfície e prende os inimigos em teias.",
-      "poderes": ["Disparo de teias", "Escalada de paredes", "Agilidade", "Força acima da média"],
-      "fraquezas": ["Pouca resistência física"],
+      "poderes": [
+        "Disparo de teias",
+        "Escalada de paredes",
+        "Agilidade",
+        "Força acima da média"
+      ],
+      "fraquezas": [
+        "Pouca resistência física"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#4a6cd9"
     },
@@ -299,8 +479,15 @@
       "planeta": "Petropia",
       "corpo": "Ser de cristal roxo com placas pretas.",
       "descricao": "Absorve energia, inclusive ataques inimigos, e a dispara de volta como raios coloridos.",
-      "poderes": ["Absorção de energia", "Rajadas de energia", "Corpo cristalino resistente", "Voo"],
-      "fraquezas": ["Excesso de energia pode sobrecarregá-lo"],
+      "poderes": [
+        "Absorção de energia",
+        "Rajadas de energia",
+        "Corpo cristalino resistente",
+        "Voo"
+      ],
+      "fraquezas": [
+        "Excesso de energia pode sobrecarregá-lo"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#b05ce0"
     },
@@ -312,8 +499,15 @@
       "planeta": "Viscosia",
       "corpo": "Massa de gosma verde controlada por um pequeno disco antigravidade.",
       "descricao": "Muda de forma livremente e dispara ácido. Seu corpo depende do disco antigravitacional para se manter.",
-      "poderes": ["Mudança de forma", "Corpo maleável", "Ácido", "Imunidade a golpes físicos"],
-      "fraquezas": ["Se o disco for danificado, perde a forma"],
+      "poderes": [
+        "Mudança de forma",
+        "Corpo maleável",
+        "Ácido",
+        "Imunidade a golpes físicos"
+      ],
+      "fraquezas": [
+        "Se o disco for danificado, perde a forma"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#8be03a"
     },
@@ -325,10 +519,325 @@
       "planeta": "Forja da Criação",
       "corpo": "Humanoide negro com estrelas pelo corpo, como um céu noturno.",
       "descricao": "Praticamente onipotente, capaz de alterar a realidade. Porém só age quando suas personalidades internas, Bellicus e Serena, concordam com Ben.",
-      "poderes": ["Alteração da realidade", "Manipulação do tempo e do espaço", "Quase onipotência"],
-      "fraquezas": ["Fica paralisado até suas personalidades chegarem a um acordo"],
+      "poderes": [
+        "Alteração da realidade",
+        "Manipulação do tempo e do espaço",
+        "Quase onipotência"
+      ],
+      "fraquezas": [
+        "Fica paralisado até suas personalidades chegarem a um acordo"
+      ],
       "estreia": "forca-alienigena",
       "cor": "#c9cbe8"
+    },
+    {
+      "id": "water-hazard",
+      "nome": "Water Hazard",
+      "nomeBR": null,
+      "especie": "Orishan",
+      "planeta": "Orisha",
+      "corpo": "Humanoide com armadura de carapaça vermelha e furos nas palmas das mãos.",
+      "descricao": "Dispara jatos de água de alta pressão pelas mãos e usa a armadura natural para aguentar golpes pesados.",
+      "poderes": [
+        "Hidrocinese",
+        "Jatos de água de alta pressão",
+        "Armadura natural",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#2f7fd9"
+    },
+    {
+      "id": "nrg",
+      "nome": "NRG",
+      "nomeBR": null,
+      "especie": "Prypiatosian-B",
+      "planeta": "Prypiatos",
+      "corpo": "Pequeno ser de pura radiação, contido dentro de uma armadura de metal.",
+      "descricao": "Fora da armadura, é uma fonte de radiação intensa. Dentro dela, ainda dispara rajadas de energia e calor.",
+      "poderes": [
+        "Geração de radiação",
+        "Rajadas de energia",
+        "Calor extremo",
+        "Armadura de contenção resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#ff8a1f"
+    },
+    {
+      "id": "armodrillo",
+      "nome": "Armodrillo",
+      "nomeBR": null,
+      "especie": "Talpaedan",
+      "planeta": null,
+      "corpo": "Gigante de armadura amarela com britadeiras nos braços.",
+      "descricao": "Escava o chão com facilidade e provoca tremores de terra batendo os braços.",
+      "poderes": [
+        "Escavação",
+        "Tremores de terra",
+        "Superforça",
+        "Armadura resistente"
+      ],
+      "fraquezas": [
+        "Pouca agilidade"
+      ],
+      "estreia": "supremacia",
+      "cor": "#e6b422"
+    },
+    {
+      "id": "ampfibian",
+      "nome": "AmpFibian",
+      "nomeBR": null,
+      "especie": "Amperi",
+      "planeta": null,
+      "corpo": "Ser semelhante a uma água-viva azul, com tentáculos.",
+      "descricao": "Controla a eletricidade, atravessa objetos e se move tanto no ar quanto debaixo da água.",
+      "poderes": [
+        "Eletrocinese",
+        "Intangibilidade",
+        "Levitação",
+        "Respiração subaquática"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#3ac8e8"
+    },
+    {
+      "id": "terraspin",
+      "nome": "Terraspin",
+      "nomeBR": null,
+      "especie": "Geochelone Aerio",
+      "planeta": "Aldabra",
+      "corpo": "Tartaruga humanoide com hélices dentro do casco.",
+      "descricao": "Recolhe-se no casco e gira como uma turbina, gerando ventos fortes e conseguindo voar.",
+      "poderes": [
+        "Geração de ventos",
+        "Voo",
+        "Casco resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#7fb86a"
+    },
+    {
+      "id": "juryrigg",
+      "nome": "Juryrigg",
+      "nomeBR": null,
+      "especie": "Planchaküle",
+      "planeta": "Planchaküle",
+      "corpo": "Pequeno ser vermelho com chifres e dentes afiados.",
+      "descricao": "Desmonta qualquer máquina em segundos e a remonta de outro jeito, às vezes melhor que a original.",
+      "poderes": [
+        "Desmontar e remontar máquinas",
+        "Agilidade",
+        "Força acima do tamanho"
+      ],
+      "fraquezas": [
+        "Impulso incontrolável de desmontar coisas"
+      ],
+      "estreia": "supremacia",
+      "cor": "#d9452f"
+    },
+    {
+      "id": "eatle",
+      "nome": "Eatle",
+      "nomeBR": null,
+      "especie": "Oryctini",
+      "planeta": "Coleopterra",
+      "corpo": "Besouro humanoide grande com um chifre na cabeça.",
+      "descricao": "Come quase qualquer coisa e transforma o que comeu em raios de energia disparados pelo chifre.",
+      "poderes": [
+        "Digestão de quase qualquer matéria",
+        "Raio de energia pelo chifre",
+        "Superforça",
+        "Carapaça resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#5a7a3a"
+    },
+    {
+      "id": "clockwork",
+      "nome": "Clockwork",
+      "nomeBR": null,
+      "especie": "Chronosapien",
+      "planeta": null,
+      "corpo": "Humanoide mecânico de bronze, com uma chave de corda nas costas.",
+      "descricao": "Manipula o tempo: volta segundos, mostra o passado e até viaja no tempo.",
+      "poderes": [
+        "Manipulação do tempo",
+        "Viagem no tempo",
+        "Raios temporais"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "supremacia",
+      "cor": "#c99a4a"
+    },
+    {
+      "id": "chamalien",
+      "nome": "Chamalien",
+      "nomeBR": null,
+      "especie": "Merlinisapien",
+      "planeta": null,
+      "corpo": "Réptil humanoide de pele escura, com olhos grandes e cauda.",
+      "descricao": "Mestre da furtividade: fica invisível e se camufla no ambiente para se infiltrar sem ser notado.",
+      "poderes": [
+        "Invisibilidade",
+        "Camuflagem",
+        "Agilidade",
+        "Garras afiadas"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#6a5ab0"
+    },
+    {
+      "id": "fasttrack",
+      "nome": "Fasttrack",
+      "nomeBR": null,
+      "especie": "Citrakayah",
+      "planeta": "Chalybeas",
+      "corpo": "Humanoide esguio e musculoso, preto e azul, com uma máscara.",
+      "descricao": "Corre em velocidade altíssima, como o XLR8, mas com muito mais força física.",
+      "poderes": [
+        "Supervelocidade",
+        "Superforça",
+        "Agilidade"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "cor": "#2f9e8f"
+    },
+    {
+      "id": "feedback",
+      "nome": "Feedback",
+      "nomeBR": null,
+      "especie": "Conductoid",
+      "planeta": "Teslavorr",
+      "corpo": "Ser preto com um olho só, antenas e cauda terminadas em plugues.",
+      "descricao": "Absorve qualquer tipo de energia pelas antenas e pela cauda e a devolve em rajadas.",
+      "poderes": [
+        "Absorção de energia",
+        "Redirecionamento de energia",
+        "Eletrocinese"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#7a8cff"
+    },
+    {
+      "id": "bloxx",
+      "nome": "Bloxx",
+      "nomeBR": null,
+      "especie": "Segmentasapien",
+      "planeta": "Polyominus",
+      "corpo": "Corpo feito de blocos coloridos encaixados.",
+      "descricao": "Rearranja os próprios blocos para virar paredes, pontes, catapultas e qualquer outra forma.",
+      "poderes": [
+        "Mudança de forma com blocos",
+        "Elasticidade",
+        "Regeneração dos blocos",
+        "Resistência"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#e8c83a"
+    },
+    {
+      "id": "gravattack",
+      "nome": "Gravattack",
+      "nomeBR": null,
+      "especie": "Galilean",
+      "planeta": null,
+      "corpo": "Ser rochoso e esférico com um núcleo planetário no centro do corpo.",
+      "descricao": "Controla a gravidade: faz objetos flutuarem, orbitarem ao seu redor ou ficarem pesados demais para se mover.",
+      "poderes": [
+        "Controle da gravidade",
+        "Levitação de objetos",
+        "Corpo rochoso resistente"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "omniverse",
+      "cor": "#b8743a"
+    },
+    {
+      "id": "whampire",
+      "nome": "Whampire",
+      "nomeBR": null,
+      "especie": "Vladat",
+      "planeta": "Anur Vladias",
+      "corpo": "Humanoide preto e cinza parecido com um morcego, com asas.",
+      "descricao": "Hipnotiza inimigos, voa e lança criaturas de sombra que tomam controle de quem atingem.",
+      "poderes": [
+        "Hipnose",
+        "Voo",
+        "Criaturas de sombra que controlam alvos",
+        "Absorção de energia vital"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#9a2f5a"
+    },
+    {
+      "id": "bullfrag",
+      "nome": "Bullfrag",
+      "nomeBR": null,
+      "especie": "Incursean",
+      "planeta": null,
+      "corpo": "Sapo humanoide grande e musculoso, da mesma espécie dos vilões Incurseanos.",
+      "descricao": "Força bruta de sapo: língua longa que agarra inimigos e saltos enormes.",
+      "poderes": [
+        "Língua longa e preênsil",
+        "Grandes saltos",
+        "Superforça",
+        "Couro resistente"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#4f9a3a"
+    },
+    {
+      "id": "shocksquatch",
+      "nome": "Shocksquatch",
+      "nomeBR": null,
+      "especie": "Gimlinopithecus",
+      "planeta": null,
+      "corpo": "Criatura peluda e grande, parecida com um pé-grande, com o corpo carregado de eletricidade.",
+      "descricao": "Combina força bruta com eletricidade, disparando raios e golpes eletrificados.",
+      "poderes": [
+        "Eletrocinese",
+        "Superforça",
+        "Resistência"
+      ],
+      "fraquezas": [],
+      "estreia": "omniverse",
+      "cor": "#e8e05a"
+    },
+    {
+      "id": "pesky-dust",
+      "nome": "Pesky Dust",
+      "nomeBR": null,
+      "especie": "Nemuina",
+      "planeta": null,
+      "corpo": "Pequena fada alienígena com asas e antenas.",
+      "descricao": "Faz os inimigos dormirem e entra nos sonhos deles, podendo controlá-los.",
+      "poderes": [
+        "Indução de sono",
+        "Entrar e controlar sonhos",
+        "Voo",
+        "Tamanho minúsculo"
+      ],
+      "fraquezas": [
+        "Fisicamente frágil"
+      ],
+      "estreia": "omniverse",
+      "cor": "#e07ad9"
     }
   ]
 }
