@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dicionário Alien</title>
+  <meta name="description" content="Enciclopédia de fã com os aliens do Omnitrix: espécie, planeta, poderes e fraquezas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#verbetes">Pular para os verbetes</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <p class="eyebrow">Arquivo de xenobiologia · fã-projeto</p>
+      <h1 class="title">Dicionário<br><span>Alien</span></h1>
+      <p class="lede">Cada forma do Omnitrix catalogada: espécie, planeta natal, poderes e fraquezas.</p>
+    </div>
+    <dl class="stats" id="stats" aria-label="Resumo do arquivo"></dl>
+  </header>
+
+  <main class="layout">
+    <aside class="controls" aria-label="Busca e filtros">
+      <label class="field">
+        <span class="field__label">Buscar</span>
+        <input id="busca" type="search" placeholder="Nome, espécie ou planeta" autocomplete="off">
+      </label>
+
+      <fieldset class="field">
+        <legend class="field__label">Série de estreia</legend>
+        <div class="chips" id="filtro-series"></div>
+      </fieldset>
+
+      <nav class="letters" id="letras" aria-label="Ir para a letra"></nav>
+    </aside>
+
+    <section class="entries" id="verbetes" aria-live="polite">
+      <p class="result-count" id="contagem"></p>
+      <div id="lista"></div>
+    </section>
+  </main>
+
+  <dialog class="sheet" id="ficha" aria-labelledby="ficha-nome">
+    <div class="sheet__body" id="ficha-conteudo"></div>
+  </dialog>
+
+  <footer class="footer">
+    <p>Projeto de fã sem fins lucrativos. Ben 10 e seus personagens pertencem aos respectivos detentores de direitos.</p>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
