@@ -1,5 +1,5 @@
 /* =========================================================
-   Dicionário Alien — Omnitrix interativo
+   Enciclopédia Alien — Omnitrix interativo
    ========================================================= */
 const estado = {
   aliens: [], series: [], ranks: [], lista: [],

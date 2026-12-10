@@ -1,4 +1,4 @@
-# Dicionário Alien
+# Enciclopédia Alien
 
 Enciclopédia de fã com os aliens do Omnitrix (Ben 10, Força Alienígena, Supremacia Alienígena e Omniverse): espécie, planeta natal, corpo, poderes, fraquezas e série de estreia.
 
