@@ -103,6 +103,7 @@ function verbete(a, atraso) {
   const original = a.nomeBR && a.nomeBR !== a.nome ? ` · original <em>${escapar(a.nome)}</em>` : "";
   return `
     <button type="button" class="entry" data-id="${a.id}" style="--c:${a.cor}; animation-delay:${Math.min(atraso, 400)}ms">
+      <span class="entry__thumb" aria-hidden="true">${imagem(a, "")}</span>
       <span>
         <span class="entry__name">${escapar(nomeExibido(a))}</span>
         <span class="entry__alt">${escapar(especie(a))} · ${escapar(origem(a))}${original}</span>
@@ -112,6 +113,11 @@ function verbete(a, atraso) {
         <span class="tag">${escapar(nomeSerie(a.estreia).replace("Ben 10: ", "") )}</span>
       </span>
     </button>`;
+}
+
+function imagem(a, alt) {
+  if (!a.imagem) return "";
+  return `<img src="${escapar(a.imagem)}" alt="${escapar(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;
 }
 
 function abrirPeloHash() {
@@ -134,7 +140,11 @@ function abrirFicha(a) {
       <span class="eyebrow">Ficha ${a.codigo}</span>
       <button type="button" class="sheet__close" id="fechar">Fechar ✕</button>
     </div>
-    <div class="specimen" aria-hidden="true"><span>${escapar(nomeExibido(a)[0])}</span></div>
+    <figure class="specimen">
+      <span class="specimen__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
+      ${imagem(a, `Ilustração de ${nomeExibido(a)}`)}
+      ${a.creditoImagem ? `<figcaption><a href="${escapar(a.creditoImagem)}" target="_blank" rel="noopener">Imagem: Ben 10 Fandom Wiki</a></figcaption>` : ""}
+    </figure>
     <h2 id="ficha-nome">${escapar(nomeExibido(a))}</h2>
     <p class="sheet__sub">${sub}</p>
     <p class="sheet__desc">${escapar(a.descricao)}</p>

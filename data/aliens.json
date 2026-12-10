@@ -43,7 +43,9 @@
         "Frio intenso"
       ],
       "estreia": "classico",
-      "cor": "#ff6a2b"
+      "cor": "#ff6a2b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/20/Heatblast_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814111634",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Heatblast_(Classic)"
     },
     {
       "id": "wildmutt",
@@ -65,7 +67,9 @@
         "Não consegue falar"
       ],
       "estreia": "classico",
-      "cor": "#e8892c"
+      "cor": "#e8892c",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4f/Wildmutt_OV.png/revision/latest/scale-to-width-down/480?cb=20200509204106",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildmutt"
     },
     {
       "id": "diamondhead",
@@ -85,7 +89,9 @@
         "Vibrações sonoras de alta frequência"
       ],
       "estreia": "classico",
-      "cor": "#3fd9a0"
+      "cor": "#3fd9a0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Diamondhead_OV.png/revision/latest/scale-to-width-down/480?cb=20230814094606",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"
     },
     {
       "id": "xlr8",
@@ -106,7 +112,9 @@
         "Pouca força física"
       ],
       "estreia": "classico",
-      "cor": "#3a8dff"
+      "cor": "#3a8dff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/57/XLR8_OV2.png/revision/latest/scale-to-width-down/480?cb=20240223125033",
+      "creditoImagem": "https://ben10.fandom.com/wiki/XLR8_(Classic)"
     },
     {
       "id": "grey-matter",
@@ -126,7 +134,9 @@
         "Fisicamente frágil"
       ],
       "estreia": "classico",
-      "cor": "#9aa3ad"
+      "cor": "#9aa3ad",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/02/OmniverseGreyMatter.png/revision/latest/scale-to-width-down/480?cb=20140722160610",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"
     },
     {
       "id": "four-arms",
@@ -147,7 +157,9 @@
         "Pouca agilidade"
       ],
       "estreia": "classico",
-      "cor": "#e23b3b"
+      "cor": "#e23b3b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/b/bc/Four_Arms_OV_Model.png/revision/latest/scale-to-width-down/480?cb=20210515171133",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"
     },
     {
       "id": "stinkfly",
@@ -168,7 +180,9 @@
         "Asas molhadas ou grudadas impedem o voo"
       ],
       "estreia": "classico",
-      "cor": "#a8d93b"
+      "cor": "#a8d93b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/Stinkfly_OV.png/revision/latest/scale-to-width-down/480?cb=20200409100222",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"
     },
     {
       "id": "ripjaws",
@@ -188,7 +202,9 @@
         "Desidrata rapidamente fora da água"
       ],
       "estreia": "classico",
-      "cor": "#2fb3c8"
+      "cor": "#2fb3c8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/Ripjaws_OV.png/revision/latest/scale-to-width-down/480?cb=20150925140842",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"
     },
     {
       "id": "upgrade",
@@ -208,7 +224,9 @@
         "Pouco útil sem tecnologia por perto"
       ],
       "estreia": "classico",
-      "cor": "#2ee86b"
+      "cor": "#2ee86b",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/75/OV_Upgrade.png/revision/latest/scale-to-width-down/480?cb=20210105173649",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upgrade_(Classic)"
     },
     {
       "id": "ghostfreak",
@@ -228,7 +246,9 @@
         "Luz do sol"
       ],
       "estreia": "classico",
-      "cor": "#8e7ccf"
+      "cor": "#8e7ccf",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6d/Ghostfreak_ov_official.png/revision/latest/scale-to-width-down/480?cb=20261029053852",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ghostfreak"
     },
     {
       "id": "cannonbolt",
@@ -248,7 +268,9 @@
         "Difícil de controlar e parar"
       ],
       "estreia": "classico",
-      "cor": "#e0c23a"
+      "cor": "#e0c23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f0/Cannonbolt_true_colors.png/revision/latest/scale-to-width-down/480?cb=20240930175154",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Cannonbolt_(Classic)"
     },
     {
       "id": "wildvine",
@@ -268,7 +290,9 @@
         "Fogo"
       ],
       "estreia": "classico",
-      "cor": "#4caf50"
+      "cor": "#4caf50",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/23/OmniverseWildvine.png/revision/latest/scale-to-width-down/480?cb=20231208212714",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Wildvine_(Classic)"
     },
     {
       "id": "upchuck",
@@ -288,7 +312,9 @@
         "Alguns materiais são indigestos"
       ],
       "estreia": "classico",
-      "cor": "#6ccf3f"
+      "cor": "#6ccf3f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/71/Upchuck_tabber.png/revision/latest/scale-to-width-down/480?cb=20141129033205",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Upchuck"
     },
     {
       "id": "ditto",
@@ -307,7 +333,9 @@
         "Cada clone é fisicamente fraco"
       ],
       "estreia": "classico",
-      "cor": "#d8d8d8"
+      "cor": "#d8d8d8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/Ditto_16_year_old.png/revision/latest/scale-to-width-down/480?cb=20230918131411",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ditto"
     },
     {
       "id": "way-big",
@@ -328,7 +356,9 @@
       ],
       "estreia": "classico",
       "cor": "#c9302c",
-      "origem": "Nasce em tempestades cósmicas"
+      "origem": "Nasce em tempestades cósmicas",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d4/Way_Big_OV_Artwork.PNG/revision/latest/scale-to-width-down/480?cb=20231206011944",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Way_Big_(Classic)"
     },
     {
       "id": "swampfire",
@@ -348,7 +378,9 @@
         "Frio intenso"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#5fa83a"
+      "cor": "#5fa83a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fb/Swampfire_ov2.png/revision/latest/scale-to-width-down/480?cb=20230627075405",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Swampfire"
     },
     {
       "id": "humungousaur",
@@ -368,7 +400,9 @@
         "Lento"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#b07a4a"
+      "cor": "#b07a4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/41/Humungousaur_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052611",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Humungousaur_(Classic)"
     },
     {
       "id": "big-chill",
@@ -389,7 +423,9 @@
         "Calor intenso"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#5fc4ff"
+      "cor": "#5fc4ff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/9/9e/OV_BigChill.png/revision/latest/scale-to-width-down/480?cb=20200601030925",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Big_Chill_(Classic)"
     },
     {
       "id": "jetray",
@@ -409,7 +445,9 @@
         "Pouca resistência física"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#e8435a"
+      "cor": "#e8435a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/61/JetrayProfilePicture.png/revision/latest/scale-to-width-down/480?cb=20200921154751",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Jetray_(Classic)"
     },
     {
       "id": "echo-echo",
@@ -429,7 +467,9 @@
         "Não consegue voar"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#f0f0f0"
+      "cor": "#f0f0f0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/77/FullEchoEchoArt1.png/revision/latest/scale-to-width-down/480?cb=20210515172155",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Echo_Echo"
     },
     {
       "id": "brainstorm",
@@ -449,7 +489,9 @@
         "Pouca agilidade"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#d98a3a"
+      "cor": "#d98a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6c/Brainstorm_ov.png/revision/latest/scale-to-width-down/480?cb=20200531230656",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Brainstorm"
     },
     {
       "id": "spidermonkey",
@@ -469,7 +511,9 @@
         "Pouca resistência física"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#4a6cd9"
+      "cor": "#4a6cd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/Spidermonkey_omniverse_profile.png/revision/latest/scale-to-width-down/480?cb=20250228082305",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spidermonkey_(Classic)"
     },
     {
       "id": "chromastone",
@@ -489,7 +533,9 @@
         "Excesso de energia pode sobrecarregá-lo"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#b05ce0"
+      "cor": "#b05ce0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/3/3b/Chromastone_OV.png/revision/latest/scale-to-width-down/480?cb=20200912071313",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chromastone_(Classic)"
     },
     {
       "id": "goop",
@@ -509,7 +555,9 @@
         "Se o disco for danificado, perde a forma"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#8be03a"
+      "cor": "#8be03a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Goop_art.png/revision/latest/scale-to-width-down/480?cb=20250228082031",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Goop_(Classic)"
     },
     {
       "id": "alien-x",
@@ -528,7 +576,9 @@
         "Fica paralisado até suas personalidades chegarem a um acordo"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#c9cbe8"
+      "cor": "#c9cbe8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/3/38/OV_AlienX.png/revision/latest/scale-to-width-down/480?cb=20250402070958",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
     },
     {
       "id": "water-hazard",
@@ -546,7 +596,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#2f7fd9"
+      "cor": "#2f7fd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e7/Water_hazard_ov_crop.png/revision/latest/scale-to-width-down/480?cb=20200526123253",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Waterhazard"
     },
     {
       "id": "nrg",
@@ -564,7 +616,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#ff8a1f"
+      "cor": "#ff8a1f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a3/NRG_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20200515103605",
+      "creditoImagem": "https://ben10.fandom.com/wiki/NRG"
     },
     {
       "id": "armodrillo",
@@ -584,7 +638,9 @@
         "Pouca agilidade"
       ],
       "estreia": "supremacia",
-      "cor": "#e6b422"
+      "cor": "#e6b422",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/10/OV_Armodrillo_Stand.png/revision/latest/scale-to-width-down/480?cb=20250228082219",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Armodrillo"
     },
     {
       "id": "ampfibian",
@@ -602,7 +658,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#3ac8e8"
+      "cor": "#3ac8e8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2b/OV_AmpFibian.png/revision/latest/scale-to-width-down/480?cb=20210515173746",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ampfibian_(Classic)"
     },
     {
       "id": "terraspin",
@@ -619,7 +677,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#7fb86a"
+      "cor": "#7fb86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/88/OV_Terraspin_Stand.PNG/revision/latest/scale-to-width-down/480?cb=20210515162353",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Terraspin"
     },
     {
       "id": "juryrigg",
@@ -638,7 +698,9 @@
         "Impulso incontrolável de desmontar coisas"
       ],
       "estreia": "supremacia",
-      "cor": "#d9452f"
+      "cor": "#d9452f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Jury_rigg_ov_official.png/revision/latest/scale-to-width-down/480?cb=20260430134040",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Juryrigg"
     },
     {
       "id": "eatle",
@@ -656,7 +718,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#5a7a3a"
+      "cor": "#5a7a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/9/95/Eatle_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052438",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eatle"
     },
     {
       "id": "clockwork",
@@ -675,7 +739,9 @@
         "Lento"
       ],
       "estreia": "supremacia",
-      "cor": "#c99a4a"
+      "cor": "#c99a4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/6/6e/Clocky.png/revision/latest/scale-to-width-down/480?cb=20210515172447",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Clockwork"
     },
     {
       "id": "chamalien",
@@ -693,7 +759,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#6a5ab0"
+      "cor": "#6a5ab0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d3/UltimateAlienChamAlien.png/revision/latest/scale-to-width-down/480?cb=20261011125557",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Chamalien"
     },
     {
       "id": "fasttrack",
@@ -710,7 +778,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#2f9e8f"
+      "cor": "#2f9e8f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f4/FasttrackUAOfficial.png/revision/latest/scale-to-width-down/480?cb=20240512052124",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Fasttrack"
     },
     {
       "id": "feedback",
@@ -727,7 +797,9 @@
       ],
       "fraquezas": [],
       "estreia": "omniverse",
-      "cor": "#7a8cff"
+      "cor": "#7a8cff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f3/Teen_Feedback_Stand.png/revision/latest/scale-to-width-down/480?cb=20200522083458",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Feedback"
     },
     {
       "id": "bloxx",
@@ -745,7 +817,9 @@
       ],
       "fraquezas": [],
       "estreia": "omniverse",
-      "cor": "#e8c83a"
+      "cor": "#e8c83a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5b/Bloxx.png/revision/latest/scale-to-width-down/480?cb=20230814040045",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bloxx_(Classic)"
     },
     {
       "id": "gravattack",
@@ -764,7 +838,9 @@
         "Lento"
       ],
       "estreia": "omniverse",
-      "cor": "#b8743a"
+      "cor": "#b8743a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ed/Gravattack_Pose.png/revision/latest/scale-to-width-down/480?cb=20220802065601",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gravattack"
     },
     {
       "id": "whampire",
@@ -782,7 +858,9 @@
       ],
       "fraquezas": [],
       "estreia": "omniverse",
-      "cor": "#9a2f5a"
+      "cor": "#9a2f5a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/7a/Whampire_facebook_profileT.png/revision/latest/scale-to-width-down/480?cb=20171022040815",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Whampire"
     },
     {
       "id": "bullfrag",
@@ -800,7 +878,9 @@
       ],
       "fraquezas": [],
       "estreia": "omniverse",
-      "cor": "#4f9a3a"
+      "cor": "#4f9a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/26/Bullfrag_OV_4.png/revision/latest/scale-to-width-down/480?cb=20141129043410",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Bullfrag"
     },
     {
       "id": "shocksquatch",
@@ -817,7 +897,9 @@
       ],
       "fraquezas": [],
       "estreia": "supremacia",
-      "cor": "#e8e05a"
+      "cor": "#e8e05a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a6/Shocksquatch_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20210515162700",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Shocksquatch"
     },
     {
       "id": "pesky-dust",
@@ -837,7 +919,9 @@
         "Fisicamente frágil"
       ],
       "estreia": "omniverse",
-      "cor": "#e07ad9"
+      "cor": "#e07ad9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Pesky_Dust_2.png/revision/latest/scale-to-width-down/480?cb=20210730163745",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Pesky_Dust"
     },
     {
       "id": "arctiguana",
@@ -856,7 +940,9 @@
       ],
       "fraquezas": [],
       "estreia": "classico",
-      "cor": "#7fd3e8"
+      "cor": "#7fd3e8",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/e6/OV_Teen_Arctiguana.png/revision/latest/scale-to-width-down/480?cb=20200518004848",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Arctiguana"
     },
     {
       "id": "blitzwolfer",
@@ -878,7 +964,9 @@
         "Audição sensível a sons muito altos"
       ],
       "estreia": "classico",
-      "cor": "#8a9bb0"
+      "cor": "#8a9bb0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/Wolfy.png/revision/latest/scale-to-width-down/480?cb=20200522084648",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Blitzwolfer"
     },
     {
       "id": "buzzshock",
@@ -900,7 +988,9 @@
         "Tamanho pequeno"
       ],
       "estreia": "classico",
-      "cor": "#3ad97a"
+      "cor": "#3ad97a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/17/Buzzshock_official.png/revision/latest/scale-to-width-down/480?cb=20141129095705",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Buzzshock_(Classic)"
     },
     {
       "id": "eye-guy",
@@ -921,7 +1011,9 @@
         "Multiplica a visão do que ele teme"
       ],
       "estreia": "classico",
-      "cor": "#c8a86a"
+      "cor": "#c8a86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/ad/OmniverseEyeGuy.png/revision/latest/scale-to-width-down/480?cb=20230814031513",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Eye_Guy"
     },
     {
       "id": "frankenstrike",
@@ -943,7 +1035,9 @@
         "A energia pode ser drenada pelos geradores"
       ],
       "estreia": "classico",
-      "cor": "#5f8f6a"
+      "cor": "#5f8f6a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/d/d7/OmniverseFrankenstrike.png/revision/latest/scale-to-width-down/480?cb=20140404172804",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Frankenstrike"
     },
     {
       "id": "snare-oh",
@@ -965,7 +1059,9 @@
         "Pode se enrolar nas próprias faixas"
       ],
       "estreia": "classico",
-      "cor": "#c9b37a"
+      "cor": "#c9b37a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/ea/Ben-10-omniverse-ben-snare-oh.png/revision/latest/scale-to-width-down/480?cb=20141129032220",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Snare-Oh"
     },
     {
       "id": "spitter",
@@ -982,7 +1078,9 @@
       ],
       "fraquezas": [],
       "estreia": "classico",
-      "cor": "#7cbf4a"
+      "cor": "#7cbf4a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/fe/Spitter_Model.png/revision/latest/scale-to-width-down/480?cb=20250601101739",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Spitter"
     },
     {
       "id": "lodestar",
@@ -1004,7 +1102,9 @@
         "A cabeça solta é um ponto fraco"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#d9b23a"
+      "cor": "#d9b23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/09/Lodestar_OV_Stand.png/revision/latest/scale-to-width-down/480?cb=20230813232252",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Lodestar"
     },
     {
       "id": "nanomech",
@@ -1024,7 +1124,9 @@
         "Tamanho minúsculo"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#3ae0b0"
+      "cor": "#3ae0b0",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/5/5e/OmniverseNanomech.png/revision/latest/scale-to-width-down/480?cb=20131216030601",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Nanomech"
     },
     {
       "id": "rath",
@@ -1047,7 +1149,9 @@
         "Medo de água"
       ],
       "estreia": "forca-alienigena",
-      "cor": "#e8742a"
+      "cor": "#e8742a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/1/1d/Rath_luchador_official.png/revision/latest/scale-to-width-down/480?cb=20141129035447",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Rath_(Classic)"
     },
     {
       "id": "astrodactyl",
@@ -1067,7 +1171,9 @@
         "Eletricidade"
       ],
       "estreia": "omniverse",
-      "cor": "#d94a3a"
+      "cor": "#d94a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/a/a2/Astrodactyl_Wings.png/revision/latest/scale-to-width-down/480?cb=20200522084519",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Astrodactyl"
     },
     {
       "id": "atomix",
@@ -1088,7 +1194,9 @@
         "Excesso de confiança"
       ],
       "estreia": "omniverse",
-      "cor": "#4fe85a"
+      "cor": "#4fe85a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/c/c5/OmniverseAtomix.png/revision/latest/scale-to-width-down/480?cb=20200601012256",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Atomix"
     },
     {
       "id": "ball-weevil",
@@ -1109,7 +1217,9 @@
         "Tamanho pequeno"
       ],
       "estreia": "omniverse",
-      "cor": "#e8d23a"
+      "cor": "#e8d23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2c/Ball_weevil_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20220727052729",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ball_Weevil"
     },
     {
       "id": "crashhopper",
@@ -1129,7 +1239,9 @@
         "Corpo menos resistente do que parece"
       ],
       "estreia": "omniverse",
-      "cor": "#7bcf3a"
+      "cor": "#7bcf3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/43/OV_Crashhopper.png/revision/latest/scale-to-width-down/480?cb=20200613085908",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Crashhopper"
     },
     {
       "id": "gutrot",
@@ -1149,7 +1261,9 @@
         "O vento pode espalhar o gás sobre aliados"
       ],
       "estreia": "omniverse",
-      "cor": "#8a6ad9"
+      "cor": "#8a6ad9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/e/eb/Gutrot_official.png/revision/latest/scale-to-width-down/480?cb=20141129043754",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Gutrot"
     },
     {
       "id": "kickin-hawk",
@@ -1170,7 +1284,9 @@
         "Distrai-se com alpiste"
       ],
       "estreia": "omniverse",
-      "cor": "#b0702f"
+      "cor": "#b0702f",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Kicken_Hawk_Omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20230814035847",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Kickin'_Hawk"
     },
     {
       "id": "mole-stache",
@@ -1188,7 +1304,9 @@
       ],
       "fraquezas": [],
       "estreia": "omniverse",
-      "cor": "#d9b86a"
+      "cor": "#d9b86a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/70/Mole-Stache_official.png/revision/latest/scale-to-width-down/480?cb=20200603082802",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Mole-Stache"
     },
     {
       "id": "toepick",
@@ -1207,7 +1325,9 @@
         "Alguns seres não se assustam com ele"
       ],
       "estreia": "omniverse",
-      "cor": "#a8b03a"
+      "cor": "#a8b03a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0d/Toepick_art.png/revision/latest/scale-to-width-down/480?cb=20231208212716",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Toepick"
     },
     {
       "id": "walkatrout",
@@ -1226,7 +1346,9 @@
         "Muito pequeno e fraco para lutar"
       ],
       "estreia": "omniverse",
-      "cor": "#4a8fd9"
+      "cor": "#4a8fd9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/0/0c/Walky.png/revision/latest/scale-to-width-down/480?cb=20200522085205",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Walkatrout"
     },
     {
       "id": "the-worst",
@@ -1246,7 +1368,9 @@
         "Não tem ataques"
       ],
       "estreia": "omniverse",
-      "cor": "#e8c84a"
+      "cor": "#e8c84a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/OmniverseTheWorst.png/revision/latest/scale-to-width-down/480?cb=20230611221648",
+      "creditoImagem": "https://ben10.fandom.com/wiki/The_Worst"
     }
   ]
 }
