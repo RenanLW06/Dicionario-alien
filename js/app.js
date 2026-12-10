@@ -3,7 +3,7 @@
    ========================================================= */
 const estado = {
   aliens: [], series: [], ranks: [], lista: [],
-  busca: "", serie: "todas", visao: "ranking",
+  busca: "", serie: "todas", visao: "ranking", supremas: true,
   indice: 0, giro: 0, atual: null,
 };
 
@@ -40,9 +40,36 @@ const som = {
     osc.start(t);
     osc.stop(t + dur);
   },
-  clique() { this.tocar(1400, 0.035, "square", 0.025); },
-  transformar() { this.tocar(180, 0.5, "sawtooth", 0.05, 1600); setTimeout(() => this.tocar(880, 0.25, "triangle", 0.05, 1760), 180); },
-  abrir() { this.tocar(520, 0.12, "triangle", 0.04, 1040); },
+  ruido(dur = 0.05, vol = 0.05, freq = 3000, q = 1) {
+    if (!this.ligado) return;
+    this.ctx ??= new (window.AudioContext || window.webkitAudioContext)();
+    const t = this.ctx.currentTime;
+    const buf = this.ctx.createBuffer(1, Math.ceil(this.ctx.sampleRate * dur), this.ctx.sampleRate);
+    const dados = buf.getChannelData(0);
+    for (let i = 0; i < dados.length; i++) dados[i] = (Math.random() * 2 - 1) * (1 - i / dados.length);
+    const src = this.ctx.createBufferSource();
+    const filtro = this.ctx.createBiquadFilter();
+    const gain = this.ctx.createGain();
+    src.buffer = buf;
+    filtro.type = "bandpass"; filtro.frequency.value = freq; filtro.Q.value = q;
+    gain.gain.setValueAtTime(vol, t);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(filtro).connect(gain).connect(this.ctx.destination);
+    src.start(t);
+  },
+  // Engrenagem: estalo metálico curto + tom agudo
+  clique() { this.ruido(0.03, 0.09, 4200, 6); this.tocar(2100, 0.025, "square", 0.012); },
+  // Carga crescente, estouro e brilho
+  transformar() {
+    this.tocar(90, 0.55, "sawtooth", 0.035, 900);
+    this.tocar(180, 0.55, "square", 0.015, 1800);
+    setTimeout(() => {
+      this.ruido(0.35, 0.12, 1200, 0.7);
+      this.tocar(1320, 0.35, "triangle", 0.05, 660);
+      this.tocar(1980, 0.3, "sine", 0.03, 2640);
+    }, 420);
+  },
+  abrir() { this.tocar(660, 0.09, "triangle", 0.035, 990); setTimeout(() => this.tocar(990, 0.12, "triangle", 0.03, 1320), 70); },
 };
 
 /* ---------- Início ---------- */
@@ -65,6 +92,12 @@ async function iniciar() {
   renderStats();
   renderFiltros();
   ligarVisao();
+  $("#supremas").addEventListener("click", (e) => {
+    estado.supremas = !estado.supremas;
+    e.currentTarget.setAttribute("aria-pressed", estado.supremas);
+    som.clique();
+    aplicarFiltros();
+  });
   ligarSom();
   ligarOmnitrix();
   aplicarFiltros();
@@ -134,6 +167,7 @@ function renderFiltros() {
 function aplicarFiltros() {
   const termo = normalizar(estado.busca.trim());
   estado.lista = estado.aliens.filter((a) => {
+    if (!estado.supremas && a.suprema) return false;
     if (estado.serie !== "todas" && a.estreia !== estado.serie) return false;
     if (!termo) return true;
     return [a.nome, a.nomeBR, a.especie, a.planeta].some((c) => normalizar(c).includes(termo));
@@ -188,12 +222,13 @@ function renderGrade() {
 function cartao(a, i) {
   const r = rankDe(a);
   return `
-    <button type="button" class="card${a.rank === "X" ? " card--x" : ""}" data-id="${a.id}" style="--c:${a.cor}; --t:${r?.cor ?? "var(--omni)"}; animation-delay:${Math.min(i * 30, 600)}ms" aria-label="${escapar(nomeExibido(a))}, ${escapar(r?.nome ?? "")}, ${escapar(serieCurta(a.estreia))}">
-      <span class="card__media${a.imagem ? "" : " no-img"}">
+    <button type="button" class="card${a.rank === "X" ? " card--x" : ""}${a.suprema ? " card--suprema" : ""}" data-id="${a.id}" style="--c:${a.cor}; --t:${r?.cor ?? "var(--omni)"}; animation-delay:${Math.min(i * 30, 600)}ms" aria-label="${escapar(nomeExibido(a))}, ${escapar(r?.nome ?? "")}${a.suprema ? ", forma Suprema" : ""}, ${escapar(serieCurta(a.estreia))}">
+      <span class="card__media${a.imagem ? "" : " no-img"}${a.imagemComFundo ? " card__media--fundo" : ""}">
         ${imagem(a)}
         <span class="card__letter" aria-hidden="true">${escapar(nomeExibido(a)[0])}</span>
         <span class="card__scan" aria-hidden="true"></span>
         ${r ? `<span class="card__rank" aria-hidden="true">${escapar(r.id)}</span>` : ""}
+        ${a.suprema ? `<span class="card__suprema" aria-hidden="true">Supremo</span>` : ""}
       </span>
       <span class="card__body" aria-hidden="true">
         <span class="card__code">${a.codigo}</span>
@@ -305,7 +340,7 @@ function atualizarMostrador() {
   }
   face.disabled = false;
   $("#transformar").disabled = false;
-  holo.innerHTML = a.imagem ? imagem(a, "", false) : `<span class="omni__letter">${escapar(nomeExibido(a)[0])}</span>`;
+  holo.innerHTML = a.imagem && !a.imagemComFundo ? imagem(a, "", false) : `<span class="omni__letter">${escapar(nomeExibido(a)[0])}</span>`;
   const img = holo.querySelector("img");
   img?.addEventListener("error", () => { holo.innerHTML = `<span class="omni__letter">${escapar(nomeExibido(a)[0])}</span>`; }, { once: true });
   face.classList.remove("is-scanning");
@@ -466,6 +501,7 @@ function mostrarFicha(a) {
       ${pills(a.poderes, "")}
       <h3 class="weak">Fraquezas</h3>
       ${pills(a.fraquezas, "pills--weak")}
+      ${formaRelacionada(a)}
       <div class="info__nav">
         <button type="button" class="btn btn--ghost" id="ficha-ant" aria-label="Alien anterior: ${escapar(nomeExibido(anterior))}"><span>‹ ${escapar(nomeExibido(anterior))}</span></button>
         <button type="button" class="btn btn--ghost" id="ficha-prox" aria-label="Próximo alien: ${escapar(nomeExibido(proximo))}"><span>${escapar(nomeExibido(proximo))} ›</span></button>
@@ -475,10 +511,31 @@ function mostrarFicha(a) {
   ficha.querySelector(".stage img")?.addEventListener("error", (e) => e.target.remove(), { once: true });
   $("#fechar").addEventListener("click", fecharFicha);
   $("#ficha-ant").addEventListener("click", () => navegarFicha(-1));
+  ficha.querySelector("[data-ir]")?.addEventListener("click", (e) => {
+    const alvo = estado.aliens.find((x) => x.id === e.currentTarget.dataset.ir);
+    if (!alvo) return;
+    som.transformar();
+    history.replaceState(null, "", "#" + alvo.id);
+    mostrarFicha(alvo);
+  });
   $("#ficha-prox").addEventListener("click", () => navegarFicha(1));
   ficha.querySelector(".info").scrollTop = 0;
   if (!ficha.open) { ficha.showModal(); som.abrir(); }
   $("#fechar").focus();
+}
+
+function formaRelacionada(a) {
+  const alvo = a.suprema
+    ? estado.aliens.find((x) => x.id === a.base)
+    : estado.aliens.find((x) => x.suprema && x.base === a.id);
+  if (!alvo) return "";
+  const rotulo = a.suprema ? "Forma base" : "Forma Suprema";
+  const texto = a.suprema ? "Voltar à forma original" : "Evoluir no Ultimatrix";
+  return `
+      <button type="button" class="evolve${a.suprema ? "" : " evolve--up"}" data-ir="${alvo.id}" style="--c2:${alvo.cor}">
+        <span class="evolve__img" aria-hidden="true">${imagem(alvo, "", false)}</span>
+        <span class="evolve__txt"><small>${rotulo}</small><strong>${escapar(nomeExibido(alvo))}</strong><span>${texto} ›</span></span>
+      </button>`;
 }
 
 function fecharFicha() {

@@ -1491,6 +1491,203 @@
       "imagem": "https://static.wikia.nocookie.net/ben10/images/8/8a/OmniverseTheWorst.png/revision/latest/scale-to-width-down/480?cb=20230611221648",
       "creditoImagem": "https://ben10.fandom.com/wiki/The_Worst",
       "rank": "D"
+    },
+    {
+      "id": "ultimate-humungousaur",
+      "nome": "Ultimate Humungousaur",
+      "nomeBR": "Enormossauro Supremo",
+      "especie": "Ultimate Vaxasaurian",
+      "planeta": "Terradino",
+      "corpo": "Versão evoluída e azulada do Humungousaur, com carapaça de tartaruga e espinhos.",
+      "descricao": "Evoluído no Ultimatrix para sobreviver a um ambiente hostil, transforma as mãos em lançadores de mísseis ósseos.",
+      "poderes": [
+        "Mãos lança-mísseis",
+        "Superforça",
+        "Ondas de choque",
+        "Couro extremamente resistente",
+        "Cauda com maça"
+      ],
+      "fraquezas": [
+        "Lento"
+      ],
+      "estreia": "forca-alienigena",
+      "rank": "S",
+      "cor": "#3f6fd1",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/3/34/UHUA.png/revision/latest/scale-to-width-down/480?cb=20250415101531",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Humungousaur",
+      "suprema": true,
+      "base": "humungousaur"
+    },
+    {
+      "id": "ultimate-swampfire",
+      "nome": "Ultimate Swampfire",
+      "nomeBR": "Fogo Fátuo Supremo",
+      "especie": "Ultimate Methanosian",
+      "planeta": "Methanos",
+      "corpo": "Versão evoluída do Swampfire, com corpo de raízes e pele mais escura.",
+      "descricao": "Seu fogo fica azul e muito mais quente. Cria bombas de fogo e controla plantas com mais força.",
+      "poderes": [
+        "Fogo azul",
+        "Bombas de fogo",
+        "Controle de plantas",
+        "Regeneração",
+        "Fogo debaixo da água"
+      ],
+      "fraquezas": [],
+      "estreia": "forca-alienigena",
+      "rank": "S",
+      "cor": "#3a8f6a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4e/Alien-gallery_ultimate_swampfire.png/revision/latest/scale-to-width-down/480?cb=20210314025221",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Swampfire",
+      "suprema": true,
+      "base": "swampfire"
+    },
+    {
+      "id": "ultimate-big-chill",
+      "nome": "Ultimate Big Chill",
+      "nomeBR": "Friagem Supremo",
+      "especie": "Ultimate Necrofriggian",
+      "planeta": "Kylmyys",
+      "corpo": "Versão evoluída do Big Chill, vermelha e azul, com chamas geladas.",
+      "descricao": "Solta um fogo frio: chamas que congelam tudo o que tocam, além de continuar intangível e invisível.",
+      "poderes": [
+        "Chamas congelantes",
+        "Absorção de calor",
+        "Intangibilidade",
+        "Invisibilidade",
+        "Voo"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "rank": "S",
+      "cor": "#d94a3a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/4/4b/Ultimate_Big_Chill_Uncloaked_Shaded.png/revision/latest/scale-to-width-down/480?cb=20210319231126",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Big_Chill",
+      "suprema": true,
+      "base": "big-chill"
+    },
+    {
+      "id": "ultimate-cannonbolt",
+      "nome": "Ultimate Cannonbolt",
+      "nomeBR": "Bala de Canhão Supremo",
+      "especie": "Ultimate Arburian Pelarota",
+      "planeta": "Arburia",
+      "corpo": "Versão evoluída do Cannonbolt, com uma carapaça coberta de espinhos.",
+      "descricao": "Rola em alta velocidade como uma bola de demolição espinhosa e dispara os próprios espinhos.",
+      "poderes": [
+        "Forma de esfera espinhosa",
+        "Carapaça quase indestrutível",
+        "Disparo de espinhos",
+        "Ondas de choque"
+      ],
+      "fraquezas": [
+        "Difícil de controlar e parar"
+      ],
+      "estreia": "supremacia",
+      "rank": "A",
+      "cor": "#c9a23a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/20/Ultimate_Cannonbolt_Model.png/revision/latest/scale-to-width-down/480?cb=20210314024839",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Cannonbolt",
+      "suprema": true,
+      "base": "cannonbolt"
+    },
+    {
+      "id": "ultimate-echo-echo",
+      "nome": "Ultimate Echo Echo",
+      "nomeBR": "Eco Eco Supremo",
+      "especie": "Ultimate Sonorosian",
+      "planeta": "Sonorosia",
+      "corpo": "Versão evoluída do Echo Echo, com um traje maior e discos sônicos.",
+      "descricao": "Lança discos sônicos que se multiplicam e explodem, criando muralhas de som e campos de força.",
+      "poderes": [
+        "Discos sônicos",
+        "Ondas sônicas",
+        "Campos de força sônicos",
+        "Voo",
+        "Sobrevive no espaço"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "rank": "S",
+      "cor": "#6ad0ff",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/f/f3/Ultimate_Echo_Echo_omniverse_official.png/revision/latest/scale-to-width-down/480?cb=20141129023003",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Echo_Echo",
+      "suprema": true,
+      "base": "echo-echo"
+    },
+    {
+      "id": "ultimate-spidermonkey",
+      "nome": "Ultimate Spidermonkey",
+      "nomeBR": "Macaco-Aranha Supremo",
+      "especie": "Ultimate Arachnachimp",
+      "planeta": "Aranhascimmia",
+      "corpo": "Versão evoluída do Spidermonkey: um gorila-aranha gigante com patas de aranha nas costas.",
+      "descricao": "Muito maior e mais forte, usa as patas de aranha das costas para escalar e atacar.",
+      "poderes": [
+        "Disparo de teias",
+        "Patas de aranha afiadas",
+        "Superforça",
+        "Escalada de paredes"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "rank": "A",
+      "cor": "#5a52c9",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/9/92/UA_UltimateSpidermonkey.png/revision/latest/scale-to-width-down/480?cb=20250414142736",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Spidermonkey",
+      "suprema": true,
+      "base": "spidermonkey"
+    },
+    {
+      "id": "ultimate-wildmutt",
+      "nome": "Ultimate Wildmutt",
+      "nomeBR": "Besta Suprema",
+      "especie": "Ultimate Vulpimancer",
+      "planeta": "Vulpin",
+      "corpo": "Versão evoluída do Wildmutt, maior, com cauda espinhosa e pelos como espinhos.",
+      "descricao": "Mais feroz, forte e resistente, continua sentindo o ambiente sem enxergar.",
+      "poderes": [
+        "Percepção do ambiente sem visão",
+        "Olfato e audição aguçados",
+        "Cauda espinhosa",
+        "Superforça"
+      ],
+      "fraquezas": [
+        "Não enxerga"
+      ],
+      "estreia": "supremacia",
+      "rank": "A",
+      "cor": "#d9742a",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/2/2a/UltimateWildmuttOfficial.png/revision/latest/scale-to-width-down/480?cb=20180824092906",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Wildmutt",
+      "suprema": true,
+      "base": "wildmutt"
+    },
+    {
+      "id": "ultimate-way-big",
+      "nome": "Ultimate Way Big",
+      "nomeBR": "Gigante Supremo",
+      "especie": "Ultimate To'kustar",
+      "planeta": null,
+      "origem": "Nasce em tempestades cósmicas",
+      "corpo": "Versão evoluída do Way Big, com armadura e lâminas nos braços.",
+      "descricao": "Usada uma única vez, dispara raios cósmicos e gira em alta velocidade com serras de energia.",
+      "poderes": [
+        "Tamanho colossal",
+        "Raios cósmicos",
+        "Serras cósmicas",
+        "Voo",
+        "Superforça"
+      ],
+      "fraquezas": [],
+      "estreia": "supremacia",
+      "rank": "S+",
+      "cor": "#b8302c",
+      "imagem": "https://static.wikia.nocookie.net/ben10/images/7/74/Ultimate_way_big.png/revision/latest/scale-to-width-down/480?cb=20241118154403",
+      "creditoImagem": "https://ben10.fandom.com/wiki/Ultimate_Way_Big",
+      "suprema": true,
+      "base": "way-big",
+      "imagemComFundo": true
     }
   ]
 }
